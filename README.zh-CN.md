@@ -18,10 +18,10 @@
 
 </div>
 
-https://github.com/user-attachments/assets/73f71cdd-530d-442b-92e3-57961720110e
+https://github.com/user-attachments/assets/bcd7dd99-fa3d-4079-85f9-09326bc74687
 
 <p align="center">
-  <sub>▲ 38 秒看懂仓库作用，并以 <a href="https://yuzhiqiang1993.github.io/antigravity-themes/#yuzhiqiang1993/dev-evolution"><b>「码农进化论」</b></a> 演示日夜工位、PM/QA 围观吐槽与三阶发量进化</sub>
+  <sub>▲ 约 2 分钟中文语音讲解：看懂仓库作用，并以 <a href="https://yuzhiqiang1993.github.io/antigravity-themes/#yuzhiqiang1993/dev-evolution"><b>「码农进化论」</b></a> 演示日夜工位、PM/QA 围观吐槽与三阶发量进化</sub>
 </p>
 
 ## 这是什么？

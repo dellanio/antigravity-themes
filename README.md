@@ -18,10 +18,10 @@
 
 </div>
 
-https://github.com/user-attachments/assets/73f71cdd-530d-442b-92e3-57961720110e
+https://github.com/user-attachments/assets/adf1aef3-bc00-415b-bb73-827fc4805a6a
 
 <p align="center">
-  <sub>▲ 38-second overview featuring <a href="https://yuzhiqiang1993.github.io/antigravity-themes/#yuzhiqiang1993/dev-evolution"><b>Dev Evolution</b></a>: day/night desk wipe, PM &amp; QA hecklers, and 3-stage hairline evolution</sub>
+  <sub>▲ 2-minute narrated tour featuring <a href="https://yuzhiqiang1993.github.io/antigravity-themes/#yuzhiqiang1993/dev-evolution"><b>Dev Evolution</b></a>: day/night desk wipe, PM &amp; QA hecklers, and 3-stage hairline evolution</sub>
 </p>
 
 ## What is this?
