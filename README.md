@@ -1,15 +1,90 @@
 <div align="center">
 
+<a href="https://yuzhiqiang1993.github.io/antigravity-themes/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/media/hero-banner-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="docs/media/hero-banner-light.svg">
+    <img src="docs/media/hero-banner-dark.svg" width="100%" alt="Antigravity Themes — Community Theme Registry for Antigravity App">
+  </picture>
+</a>
+
 # Antigravity Themes
 
-Community themes for Antigravity App. Pure theme packs—install via an AI agent or manual unzip, or pair with [Antigravity Studio](https://github.com/yuzhiqiang1993/antigravity-studio/blob/main/README.en.md) for one-click install, live tuning, and interactive pixel pets.
+**Official community theme registry for Antigravity App** — pure declarative packs with Light & Dark palettes, animated SVG wallpapers, and zero-JS interactive Composer Pets.
 
 **English** · [简体中文](README.zh-CN.md)
 
-[Theme Showcase](https://yuzhiqiang1993.github.io/antigravity-themes/) · [Gallery](#theme-gallery) · [Install](#install) · [Contribute](#contribute) · [Creators](#creators) · [Antigravity Studio](https://github.com/yuzhiqiang1993/antigravity-studio/blob/main/README.en.md)
+[Theme Showcase](https://yuzhiqiang1993.github.io/antigravity-themes/) · [How to Use](#install) · [Dev Evolution](#dev-evolution) · [Gallery](#theme-gallery) · [Contribute](#contribute) · [Creators](#creators) · [Antigravity Studio](https://github.com/yuzhiqiang1993/antigravity-studio/blob/main/README.en.md)
 
 </div>
 
+https://github.com/user-attachments/assets/73f71cdd-530d-442b-92e3-57961720110e
+
+<p align="center">
+  <sub>▲ 38-second overview featuring <a href="https://yuzhiqiang1993.github.io/antigravity-themes/#yuzhiqiang1993/dev-evolution"><b>Dev Evolution</b></a>: day/night desk wipe, PM &amp; QA hecklers, and 3-stage hairline evolution</sub>
+</p>
+
+## What is this?
+
+- **Pure native packs, zero scripts**: Standard Antigravity plugin archives (`.agtheme`) containing Light & Dark UI colors, 18 Prism syntax tokens, and animated SVG wallpapers—validated by CI for WCAG AA contrast and SVG safety.
+- **Interactive Composer Pets (zero JS)**: Pair with [Antigravity Studio](https://github.com/yuzhiqiang1993/antigravity-studio/blob/main/README.en.md) to bring sprite companions above your prompt bar that react live to thinking, tools, subagents, and errors.
+- **Open creator ecosystem**: No frontend code needed. Let an AI agent package and open a PR via [AGENTS.md](AGENTS.md)—CI posts a contrast preview card, publishes on merge, and ranks you on the creator wall.
+
+<a name="install-a-theme"></a>
+
+## Install
+
+Ready in 30 seconds:
+
+### 1. With Antigravity Studio (recommended, unlocks Composer Pets)
+
+1. Open [Antigravity Studio](https://github.com/yuzhiqiang1993/antigravity-studio/blob/main/README.en.md) → **Customize → Themes → Discover**, pick a theme, and click **Install** (or **Preview & Tune** to remix and export `.agtheme`).
+2. Click **Apply Now** under **Installed**, then turn on **Composer HUD** to activate bundled pets.
+
+### 2. Let an AI agent install it
+
+Send this to Antigravity (or any coding agent with local file access); it follows [AGENTS.md](AGENTS.md) to verify SHA-256 and install:
+
+```text
+Read AGENTS.md in https://github.com/yuzhiqiang1993/antigravity-themes and install Dev Evolution (or recommend a dark theme first).
+```
+
+<details>
+<summary>3. Manual install (<code>.agtheme</code>)</summary>
+
+1. Download a `.agtheme` from the [gallery](#theme-gallery) or [Theme Showcase](https://yuzhiqiang1993.github.io/antigravity-themes/) and verify its `sha256` against [registry.json](registry.json) (e.g. `shasum -a 256 dev-evolution-*.agtheme`). Stop on mismatch.
+2. Extract the ZIP to `~/.gemini/config/plugins/<id>/` (`<id>` is the filename without `.agtheme`, with `plugin.json` directly inside).
+3. Select it in Antigravity App under **Settings → Appearance → Preset**.
+
+</details>
+
+<a name="dev-evolution"></a>
+
+## Featured: Dev Evolution (`dev-evolution`)
+
+<table>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <a href="https://yuzhiqiang1993.github.io/antigravity-themes/#yuzhiqiang1993/dev-evolution">
+        <img src="themes/yuzhiqiang1993/dev-evolution/assets/home-light.svg" width="100%" alt="Dev Evolution Light Mode Desk"/>
+      </a><br/>
+      <sub><b>☀️ Light Mode</b> — Crisp paper desk while PM waves a PRD asking for “colorful black”</sub>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="https://yuzhiqiang1993.github.io/antigravity-themes/#yuzhiqiang1993/dev-evolution">
+        <img src="themes/yuzhiqiang1993/dev-evolution/assets/home-dark.svg" width="100%" alt="Dev Evolution Dark Mode Late-Night Desk"/>
+      </a><br/>
+      <sub><b>🌙 Dark Mode</b> — Deep slate + warm desk lamp while QA hunts for P0 bugs</sub>
+    </td>
+  </tr>
+</table>
+
+- **3-stage context evolution**: `0–39%` **Junior** (full hair + bubble tea) → `40–69%` **Mid** (3 strands + iced coffee + 1:1 subagent squad) → `70%+` **Senior** (plaid shirt + thermos + **wig pops off on error**: *“…Freeze, catch my wig”*).
+- **Explore**: [Try Dev Evolution live →](https://yuzhiqiang1993.github.io/antigravity-themes/#yuzhiqiang1993/dev-evolution) · [View source](themes/yuzhiqiang1993/dev-evolution) · [Composer Pet Spec](docs/COMPOSER_PET_SPEC.en.md)
+
+<details>
+<summary>See real Antigravity App recordings (Octo’s on Break · Live states &amp; 1:1 subagent squad)</summary>
+<br/>
 <table>
   <tr>
     <td width="50%" align="center">
@@ -22,6 +97,7 @@ Community themes for Antigravity App. Pure theme packs—install via an AI agent
     </td>
   </tr>
 </table>
+</details>
 
 ## Theme gallery
 
@@ -46,58 +122,24 @@ Featuring 6 of **17** dual-mode themes · **[Browse, filter & live-preview all 1
 <p align="center"><a href="https://yuzhiqiang1993.github.io/antigravity-themes/"><strong>Explore 11 more themes on the interactive Theme Showcase →</strong></a></p>
 <!-- AUTO:GALLERY_EN:END -->
 
-<a name="install-a-theme"></a>
-
-## Install
-
-Every theme uses Antigravity's native plugin format—no extra software required. Pick any option:
-
-### 1. Let an AI agent install it
-
-Send this to Antigravity (or any coding agent with local file access); it follows [AGENTS.md](AGENTS.md) to pick, verify, and install:
-
-```text
-Read AGENTS.md in https://github.com/yuzhiqiang1993/antigravity-themes, recommend a dark theme, and install it after I pick one.
-```
-
-### 2. Manual install (`.agtheme`)
-
-1. Download a `.agtheme` from the [gallery](#theme-gallery) and verify its `sha256` against [registry.json](registry.json) (e.g. `shasum -a 256 antigravity-studio-4a215d63.agtheme`). Stop on mismatch.
-2. Extract the ZIP to `~/.gemini/config/plugins/<id>/` (`<id>` is the filename without `.agtheme`, with `plugin.json` directly inside).
-3. Select it in Antigravity App under **Settings → Appearance → Preset**.
-
-### 3. With Antigravity Studio (recommended, unlocks pixel pets)
-
-[Antigravity Studio](https://github.com/yuzhiqiang1993/antigravity-studio/blob/main/README.en.md) handles checksum verification, one-click updates, visual theme editing, and activates bundled `composerPet` companions:
-
-1. Open **Customize → Themes → Discover** and click **Install** (or **Preview & Tune** to tweak colors/wallpapers and export `.agtheme`).
-2. Click **Apply Now** under **Installed**. Turn on **Composer HUD** to bring pixel pets like *Octo's on Break* and *Forest Calico* to life above your Antigravity input bar.
-
 <a name="share-a-theme"></a>
 
 ## Contribute
 
-**Open a Pull Request first**—CI automatically validates ownership boundaries, SVG safety, and WCAG contrast, posts a side-by-side preview card, packages and publishes your theme on merge, credits you as a GitHub Contributor, and makes future `version` bumps effortless.
+**Open a Pull Request first**—CI runs safety and WCAG contrast checks, posts a side-by-side preview card, and auto-publishes on merge.
 
-### 1. Let an AI agent build / package and open the PR (recommended)
+- **Let an AI agent handle it (recommended)**: Send this to Antigravity / Claude Code / Codex / Cursor (works from scratch or with an exported `.agtheme`):
+  ```text
+  Read AGENTS.md in https://github.com/yuzhiqiang1993/antigravity-themes, put this theme (or my exported .agtheme) under themes/<my-github-handle>/<theme-slug>/, make sure `node scripts/build-registry.mjs --check` passes, then fork and open a PR.
+  ```
+- **Manual PR**: Place both Light and Dark variants under `themes/<github-handle>/<theme-slug>/`, preview with `node scripts/preview-local.mjs`, validate with `node scripts/build-registry.mjs --check`, and open a PR (see [CONTRIBUTING.en.md](CONTRIBUTING.en.md)).
 
-Whether you are **designing from scratch** or **submitting a `.agtheme` exported from Studio**, send this to Antigravity (or Claude Code / Codex / Cursor); it follows [AGENTS.md](AGENTS.md) end to end:
+<details>
+<summary>Fallback: Issue submission (only if you cannot use Git or an AI agent)</summary>
 
-```text
-Read AGENTS.md in https://github.com/yuzhiqiang1993/antigravity-themes, put this theme (or my exported .agtheme) under themes/<my-github-handle>/<theme-slug>/, make sure `node scripts/build-registry.mjs --check` passes, then fork and open a PR.
-```
+Issue submissions skip automated CI checks and preview cards. Only if you cannot open a PR, use the [fallback issue form](https://github.com/yuzhiqiang1993/antigravity-themes/issues/new?template=submit-theme.yml) to upload an exported `.agtheme` (rename to `.agtheme.zip`) or link a public repo.
 
-### 2. Open a Pull Request manually
-
-Add your theme under your own `themes/<github-handle>/<theme-slug>/` folder (both light and dark modes required; touch only your own folder), run the local validator, and submit a PR (see [CONTRIBUTING.en.md](CONTRIBUTING.en.md)):
-
-```sh
-node scripts/build-registry.mjs --check
-```
-
-### Fallback: Issue submission (not recommended — only if you cannot use Git or an AI agent)
-
-Issue submissions bypass automated CI validation and preview cards, require manual maintainer handling, and make future version updates cumbersome—**not recommended**. Only if you genuinely cannot open a PR, use the [fallback issue form](https://github.com/yuzhiqiang1993/antigravity-themes/issues/new?template=submit-theme.yml) to attach an exported `.agtheme` (rename to `.agtheme.zip` for GitHub upload) or link a public repo.
+</details>
 
 ## Popular themes
 
@@ -139,11 +181,11 @@ Issue submissions bypass automated CI validation and preview cards, require manu
 
 ## Companion App: Antigravity Studio
 
-Want one-click installs, live wallpaper/palette tuning, and animated pixel pets—plus desktop multi-account scheduling for Antigravity? Check out **[Antigravity Studio](https://github.com/yuzhiqiang1993/antigravity-studio/blob/main/README.en.md)** (purely local, zero telemetry, macOS / Windows / Linux):
+Local desktop companion by the same author **[Antigravity Studio](https://github.com/yuzhiqiang1993/antigravity-studio/blob/main/README.en.md)** (zero telemetry, macOS / Windows / Linux):
 
-- **Theme workshop & Composer HUD**: Browse, install, update, and remix themes from this registry, and run theme-bundled pixel pets alongside a live quota/speed bar above the chat input.
-- **Multi-account pool & BYOK proxy**: Connects Antigravity App, IDE, CLI, and VS Code automatically, rotates Google accounts on rate limits, and routes 30+ custom/local model presets (OpenAI, Anthropic, DeepSeek, Vertex AI, Ollama, and more).
-- **Subagent routing & local analytics**: Route research/review subagents to cheaper models, browse cross-client sessions, track local token spend, and sync configs across devices.
+- **Theme workshop & Composer HUD**: One-click installs/updates, visual palette/wallpaper editing, and live interactive Composer Pets above your prompt bar.
+- **Multi-account pool & BYOK proxy**: Auto-connects App / IDE / CLI / VS Code, rotates accounts on rate limits, and routes 30+ custom/local model presets.
+- **Subagent routing & local analytics**: Route subagents to lighter models, browse cross-client history, track local token spend, and sync encrypted configs.
 
 [Download latest release](https://github.com/yuzhiqiang1993/antigravity-studio/releases/latest) · [User Guide](https://yuzhiqiang1993.github.io/antigravity-studio/)
 

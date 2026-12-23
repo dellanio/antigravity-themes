@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-label="Antigravity Themes — Community Theme &amp; Composer Pet Registry">
+  <defs>
+    <linearGradient id="bgL" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f7f9fc"/>
+      <stop offset="55%" stop-color="#f0f5ff"/>
+      <stop offset="100%" stop-color="#eef8f5"/>
+    </linearGradient>
+    <radialGradient id="glowBlueL" cx="16%" cy="20%" r="52%">
+      <stop offset="0%" stop-color="#3b82f6" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#3b82f6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowMintL" cx="86%" cy="84%" r="48%">
+      <stop offset="0%" stop-color="#14b8a6" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#14b8a6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="logoBgL" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f1c33"/>
+      <stop offset="100%" stop-color="#173054"/>
+    </linearGradient>
+    <linearGradient id="accentBarL" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#2e6be6"/>
+      <stop offset="52%" stop-color="#0ea5e9"/>
+      <stop offset="100%" stop-color="#14b8a6"/>
+    </linearGradient>
+    <pattern id="gridL" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1e293b" stroke-opacity="0.045" stroke-width="1"/>
+    </pattern>
+    <clipPath id="frameL">
+      <rect x="1" y="1" width="1198" height="258" rx="22"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#frameL)">
+    <rect width="1200" height="260" fill="url(#bgL)"/>
+    <rect width="1200" height="260" fill="url(#gridL)"/>
+    <rect width="1200" height="260" fill="url(#glowBlueL)"/>
+    <rect width="1200" height="260" fill="url(#glowMintL)"/>
+    <rect x="0" y="0" width="1200" height="4" fill="url(#accentBarL)"/>
+
+    <!-- Brand mark & main title -->
+    <g transform="translate(52, 54)">
+      <rect width="62" height="62" rx="16" fill="url(#logoBgL)"/>
+      <rect x="0.75" y="0.75" width="60.5" height="60.5" rx="15.25" fill="none" stroke="#5adfff" stroke-opacity="0.35" stroke-width="1.5"/>
+      <path d="M31 14 L47 48 H39.6 L36.6 41.2 H25.4 L22.4 48 H15 L31 14 Z M31 25.4 L27.6 34.4 H34.4 L31 25.4 Z" fill="#5adfff"/>
+
+      <g transform="translate(82, 4)">
+        <rect x="0" y="0" width="234" height="24" rx="12" fill="#2e6be6" fill-opacity="0.10" stroke="#2e6be6" stroke-opacity="0.28"/>
+        <circle cx="13" cy="12" r="3.5" fill="#2e6be6"/>
+        <text x="24" y="16" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11" font-weight="700" letter-spacing="0.8" fill="#1d4ed8">COMMUNITY THEME REGISTRY</text>
+      </g>
+
+      <text x="82" y="64" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="40" font-weight="800" letter-spacing="-1" fill="#0f172a">Antigravity Themes</text>
+    </g>
+
+    <text x="54" y="156" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="17" font-weight="500" fill="#475569">Dual-mode palettes, animated SVG wallpapers &amp; zero-JS interactive Composer Pets</text>
+
+    <!-- Feature capsules -->
+    <g transform="translate(54, 182)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="13" font-weight="600">
+      <rect x="0" y="0" width="144" height="32" rx="16" fill="#ffffff" stroke="#cbd5e1"/>
+      <circle cx="18" cy="16" r="4" fill="#2e6be6"/>
+      <text x="30" y="20.5" fill="#1e293b">Light &amp; Dark Dual</text>
+
+      <rect x="156" y="0" width="152" height="32" rx="16" fill="#ffffff" stroke="#cbd5e1"/>
+      <circle cx="174" cy="16" r="4" fill="#0d9488"/>
+      <text x="186" y="20.5" fill="#1e293b">18-Token Syntax</text>
+
+      <rect x="320" y="0" width="158" height="32" rx="16" fill="#ffffff" stroke="#cbd5e1"/>
+      <circle cx="338" cy="16" r="4" fill="#0284c7"/>
+      <text x="350" y="20.5" fill="#1e293b">Zero-JS Pet HUD</text>
+
+      <rect x="490" y="0" width="150" height="32" rx="16" fill="#ffffff" stroke="#cbd5e1"/>
+      <circle cx="508" cy="16" r="4" fill="#16a34a"/>
+      <text x="520" y="20.5" fill="#1e293b">WCAG AA Guard</text>
+    </g>
+
+    <!-- Right showcase palette deck -->
+    <g transform="translate(766, 36)">
+      <!-- Card 1: Dev Evolution (Dark/Light split) -->
+      <rect x="0" y="0" width="382" height="86" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+      <rect x="12" y="12" width="58" height="62" rx="9" fill="#16181d"/>
+      <rect x="12" y="12" width="29" height="62" rx="9" fill="#f7f8fa"/>
+      <rect x="38" y="12" width="3" height="62" fill="#2e6be6"/>
+      <circle cx="26" cy="43" r="8" fill="#2e6be6" fill-opacity="0.22"/>
+      <circle cx="56" cy="43" r="8" fill="#5fb8a8" fill-opacity="0.32"/>
+      <text x="84" y="34" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="15" font-weight="800" fill="#0f172a">码农进化论 · Dev Evolution</text>
+      <text x="84" y="54" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="12" fill="#64748b">3-Stage Hairline Pet · PM &amp; QA Desk</text>
+      <g transform="translate(84, 64)">
+        <rect x="0" y="0" width="22" height="8" rx="4" fill="#2e6be6"/>
+        <rect x="27" y="0" width="22" height="8" rx="4" fill="#5fb8a8"/>
+        <rect x="54" y="0" width="22" height="8" rx="4" fill="#db8f86"/>
+        <rect x="81" y="0" width="22" height="8" rx="4" fill="#dbb16b"/>
+        <rect x="108" y="0" width="22" height="8" rx="4" fill="#82b8e8"/>
+      </g>
+
+      <!-- Card 2: Octo & Forest Calico -->
+      <rect x="0" y="100" width="184" height="88" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+      <text x="16" y="128" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="14" font-weight="700" fill="#0f172a">小章爱划水</text>
+      <text x="16" y="147" font-family="ui-monospace, Menlo, monospace" font-size="11" fill="#64748b">Octo's on Break</text>
+      <g transform="translate(16, 162)">
+        <rect x="0" y="0" width="28" height="10" rx="5" fill="#0284c7"/>
+        <rect x="34" y="0" width="28" height="10" rx="5" fill="#5adfff"/>
+        <rect x="68" y="0" width="28" height="10" rx="5" fill="#0c1528"/>
+        <rect x="102" y="0" width="28" height="10" rx="5" fill="#e0f2fe"/>
+      </g>
+
+      <rect x="198" y="100" width="184" height="88" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+      <text x="214" y="128" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="14" font-weight="700" fill="#0f172a">幽林三花 &amp; 更多</text>
+      <text x="214" y="147" font-family="ui-monospace, Menlo, monospace" font-size="11" fill="#64748b">Community Theme Packs</text>
+      <g transform="translate(214, 162)">
+        <rect x="0" y="0" width="28" height="10" rx="5" fill="#588157"/>
+        <rect x="34" y="0" width="28" height="10" rx="5" fill="#d97706"/>
+        <rect x="68" y="0" width="28" height="10" rx="5" fill="#c084fc"/>
+        <rect x="102" y="0" width="28" height="10" rx="5" fill="#f472b6"/>
+      </g>
+    </g>
+  </g>
+
+  <rect x="1" y="1" width="1198" height="258" rx="22" fill="none" stroke="#cbd5e1" stroke-width="1.5"/>
+</svg>

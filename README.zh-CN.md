@@ -1,15 +1,90 @@
 <div align="center">
 
+<a href="https://yuzhiqiang1993.github.io/antigravity-themes/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/media/hero-banner-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="docs/media/hero-banner-light.svg">
+    <img src="docs/media/hero-banner-dark.svg" width="100%" alt="Antigravity Themes — Antigravity App 社区主题库">
+  </picture>
+</a>
+
 # Antigravity Themes
 
-Antigravity App 社区主题库。纯主题包，直接装进 Antigravity 就能用；搭配 [Antigravity Studio](https://github.com/yuzhiqiang1993/antigravity-studio) 可一键预览安装、实时调色，并解锁主题自带的输入框像素宠物。
+**Antigravity App 官方社区主题库** — 纯声明式主题包，一键换上日夜双色配色、动态 SVG 壁纸与零 JS 输入框互动宠物。
 
 [English](README.md) · **简体中文**
 
-[在线主题广场](https://yuzhiqiang1993.github.io/antigravity-themes/) · [画廊](#主题画廊) · [安装](#安装) · [投稿](#投稿) · [创作者](#创作者) · [Antigravity Studio](https://github.com/yuzhiqiang1993/antigravity-studio)
+[在线主题广场](https://yuzhiqiang1993.github.io/antigravity-themes/) · [怎么用](#安装) · [码农进化论](#码农进化论) · [主题画廊](#主题画廊) · [投稿](#投稿) · [创作者](#创作者) · [Antigravity Studio](https://github.com/yuzhiqiang1993/antigravity-studio)
 
 </div>
 
+https://github.com/user-attachments/assets/73f71cdd-530d-442b-92e3-57961720110e
+
+<p align="center">
+  <sub>▲ 38 秒看懂仓库作用，并以 <a href="https://yuzhiqiang1993.github.io/antigravity-themes/#yuzhiqiang1993/dev-evolution"><b>「码农进化论」</b></a> 演示日夜工位、PM/QA 围观吐槽与三阶发量进化</sub>
+</p>
+
+## 这是什么？
+
+- **纯主题包，开箱即用**：原生兼容 Antigravity 插件格式（`.agtheme`），零脚本无侵入；一套包同时更新日夜双色界面、18 项代码语法高亮与动态 SVG 壁纸。
+- **护眼，也更好玩**：CI 强校验 WCAG AA 对比度与 SVG 安全红线；搭配 [Antigravity Studio](https://github.com/yuzhiqiang1993/antigravity-studio) 开启 **Composer HUD** 后，输入框上沿的互动伙伴会随思考、工具调用、子代理与报错实时演戏。
+- **开源共创生态**：不用写前端代码，按 [AGENTS.md](AGENTS.md) 让 AI 协助打包提 PR，CI 自动生成对比度预览卡，合入即全网发版并登上创作者榜。
+
+<a name="安装主题"></a>
+
+## 安装
+
+不用折腾环境，30 秒就能用上：
+
+### 方式一：Antigravity Studio 一键装（推荐，解锁像素宠物）
+
+1. 在 [Antigravity Studio](https://github.com/yuzhiqiang1993/antigravity-studio) 打开 **应用定制 → 外观主题 → 主题广场**，选好主题点 **安装**（也可点 **预览编辑** 改配色/壁纸并导出 `.agtheme`）。
+2. 到 **已安装** 点 **立即应用**；开启 **Composer HUD** 即可在输入框上沿激活互动宠物。
+
+### 方式二：让 AI 助手一句话装好
+
+直接发给 Antigravity（或任何可读写本地文件的编码助手），它会按 [AGENTS.md](AGENTS.md) 自动校验 SHA-256 并安装：
+
+```text
+读一下 https://github.com/yuzhiqiang1993/antigravity-themes 的 AGENTS.md，帮我安装「码农进化论」（或推荐一套暗色主题）。
+```
+
+<details>
+<summary>方式三：手动下载 <code>.agtheme</code> 解压安装</summary>
+
+1. 从下方[主题画廊](#主题画廊)或[在线主题广场](https://yuzhiqiang1993.github.io/antigravity-themes/)下载 `.agtheme`，对照 [registry.json](registry.json) 核对 `sha256`（如 `shasum -a 256 dev-evolution-*.agtheme`），不一致就停。
+2. 当作 ZIP 解压到 `~/.gemini/config/plugins/<id>/`（`<id>` 为去掉 `.agtheme` 的文件名，使 `plugin.json` 直接位于该目录下）。
+3. 在 Antigravity App 的 **设置 → 外观 → 预设** 选中即可。
+
+</details>
+
+<a name="码农进化论"></a>
+
+## 招牌示例：码农进化论 (`dev-evolution`)
+
+<table>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <a href="https://yuzhiqiang1993.github.io/antigravity-themes/#yuzhiqiang1993/dev-evolution">
+        <img src="themes/yuzhiqiang1993/dev-evolution/assets/home-light.svg" width="100%" alt="码农进化论白天写码工位"/>
+      </a><br/>
+      <sub><b>☀️ 白天模式</b> — 云白清爽工位，PM 举着 PRD 催改「五彩斑斓的黑」</sub>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="https://yuzhiqiang1993.github.io/antigravity-themes/#yuzhiqiang1993/dev-evolution">
+        <img src="themes/yuzhiqiang1993/dev-evolution/assets/home-dark.svg" width="100%" alt="码农进化论深夜加班工位"/>
+      </a><br/>
+      <sub><b>🌙 深夜模式</b> — 深墨护眼 + 暖黄台灯光束，QA 拿着放大镜随时抓 P0</sub>
+    </td>
+  </tr>
+</table>
+
+- **三阶上下文进化**：`0–39%` **新人**（浓密黑发 + 珍珠奶茶）→ `40–69%` **骨干**（三根毛 + 冰美式 + 1:1 子代理小队）→ `70%+` **老炮**（格子衫 + 保温杯 + **报错假发弹飞**：“……别动，我扶下假发”）。
+- **直达体验**：[在线实时试玩码农进化论 →](https://yuzhiqiang1993.github.io/antigravity-themes/#yuzhiqiang1993/dev-evolution) · [查看源码](themes/yuzhiqiang1993/dev-evolution) · [零 JS 宠物开发规范](docs/COMPOSER_PET_SPEC.md)
+
+<details>
+<summary>查看真实 Antigravity App 宿主实录（小章爱划水 · 状态联动 &amp; 1:1 子代理小队）</summary>
+<br/>
 <table>
   <tr>
     <td width="50%" align="center">
@@ -22,6 +97,7 @@ Antigravity App 社区主题库。纯主题包，直接装进 Antigravity 就能
     </td>
   </tr>
 </table>
+</details>
 
 ## 主题画廊
 
@@ -46,58 +122,24 @@ Antigravity App 社区主题库。纯主题包，直接装进 Antigravity 就能
 <p align="center"><a href="https://yuzhiqiang1993.github.io/antigravity-themes/"><strong>查看其余 11 套主题 · 前往在线主题广场搜索、筛选与实时预览 →</strong></a></p>
 <!-- AUTO:GALLERY_ZH:END -->
 
-<a name="安装主题"></a>
-
-## 安装
-
-所有主题都是 Antigravity 原生插件格式，不用装额外软件，任选下面一种方式即可：
-
-### 方式一：让 AI 助手直接装
-
-直接在 Antigravity（或任何支持本地文件的 AI 助手）里发一句，它会按 [AGENTS.md](AGENTS.md) 挑选、校验并安装：
-
-```text
-读一下 https://github.com/yuzhiqiang1993/antigravity-themes 的 AGENTS.md，帮我挑一套暗色主题并安装。
-```
-
-### 方式二：手动下载 `.agtheme`
-
-1. 从[主题画廊](#主题画廊)下载 `.agtheme`，核对 [registry.json](registry.json) 里对应的 `sha256`（如 `shasum -a 256 antigravity-studio-4a215d63.agtheme`），不一致就停。
-2. 当作 ZIP 解压到 `~/.gemini/config/plugins/<id>/`（`<id>` 为去掉 `.agtheme` 的文件名，使 `plugin.json` 位于该目录下）。
-3. 到 Antigravity App 的 **设置 → 外观 → 预设** 选中。
-
-### 方式三：用 Antigravity Studio 一键装（推荐，支持像素宠物）
-
-[Antigravity Studio](https://github.com/yuzhiqiang1993/antigravity-studio) 是配套的桌面端工具，装上后不用手动解压和核对哈希，还能启用主题自带的 `composerPet` 像素宠物：
-
-1. 打开 **应用定制 → 外观主题 → 主题广场**，选好主题点 **安装**（或点 **预览编辑** 直接改配色、壁纸并导出 `.agtheme`），有新版时自动提醒更新。
-2. 到 **已安装** 点 **立即应用**；开启 **Composer HUD** 后，「小章爱划水」「幽林三花」等主题里的像素宠物就会出现在 Antigravity 输入框上沿，跟着思考、调用工具和输出速率实时互动。
-
 <a name="分享你的主题"></a>
 
 ## 投稿
 
-**优先通过 Pull Request 投稿**——仓库会自动运行权限边界、SVG 安全与 WCAG 对比度校验，并生成双模式可视化评审卡片；合并后自动打包上架、更新创作者榜并归属 GitHub Contributors，后续升级 `version` 也更省事。
+**优先提 Pull Request**——CI 自动完成安全扫描、对比度校验并生成双模式预览卡片，合并后自动上架并计入创作者榜。
 
-### 方式一：让 AI 助手一键生成 / 整理并提 PR（最推荐）
+- **让 AI 助手代劳（最推荐）**：把下面这句发给 Antigravity / Claude Code / Codex / Cursor（从零设计或提交 Studio 导出的 `.agtheme` 均可）：
+  ```text
+  读一下 https://github.com/yuzhiqiang1993/antigravity-themes 的 AGENTS.md，帮我把这套主题（或这个 .agtheme 文件）按规范整理到 themes/<我的GitHub用户名>/<主题名>/，跑通 node scripts/build-registry.mjs --check 后直接 Fork 并提 PR。
+  ```
+- **手动提 PR**：放到 `themes/<github-handle>/<theme-slug>/`（须含日夜双模式，仅改动自己目录），本地运行 `node scripts/preview-local.mjs` 预览并跑通 `node scripts/build-registry.mjs --check` 后提交（完整说明见 [CONTRIBUTING.md](CONTRIBUTING.md)）。
 
-无论是**从零设计主题**，还是**提交你在 Studio 导出的 `.agtheme`**，直接把下面这句发给 Antigravity（或 Claude Code / Codex / Cursor 等编程助手），它会按 [AGENTS.md](AGENTS.md) 全程代劳并跑通自动化校验：
+<details>
+<summary>无法使用 Git / AI 助手时的兜底方式（提 Issue，不推荐）</summary>
 
-```text
-读一下 https://github.com/yuzhiqiang1993/antigravity-themes 的 AGENTS.md，帮我把这套主题（或这个 .agtheme 文件）按规范整理到 themes/<我的GitHub用户名>/<主题名>/，跑通 node scripts/build-registry.mjs --check 后直接 Fork 并提 PR。
-```
+Issue 投稿不触发自动校验与预览卡，且后续升级版本较麻烦。仅当无法走 PR 时，可通过 [Issue 兜底表单](https://github.com/yuzhiqiang1993/antigravity-themes/issues/new?template=submit-theme.yml) 上传 `.agtheme`（改为 `.agtheme.zip`）或贴出公开仓库链接。
 
-### 方式二：手动提 PR
-
-把主题放到自己用户名下的 `themes/<github-handle>/<theme-slug>/`（须同时包含浅色和暗色双模式，且仅改动该目录），本地跑通校验后提交（完整规范见 [CONTRIBUTING.md](CONTRIBUTING.md)）：
-
-```sh
-node scripts/build-registry.mjs --check
-```
-
-### 兜底方式：提 Issue（不推荐，仅限无法使用 Git / AI 助手）
-
-该方式无法触发自动校验与预览卡片，且需维护者人工核验代收、后续升级版本也较麻烦，**不推荐使用**。仅当确实无法走 PR 时，可通过 [Issue 兜底表单](https://github.com/yuzhiqiang1993/antigravity-themes/issues/new?template=submit-theme.yml) 上传 `.agtheme`（需先改为 `.agtheme.zip`）或贴出公开仓库链接。
+</details>
 
 <a name="ai-助手使用与贡献指南"></a>
 
@@ -143,11 +185,11 @@ node scripts/build-registry.mjs --check
 
 ## 配套工具：Antigravity Studio
 
-想要一键管理这里的社区主题、实时编辑壁纸配色并跑起输入框像素宠物，或者顺手解决 Antigravity 日常多号与模型调度，可以看看同作者维护的桌面端配套工具 **[Antigravity Studio](https://github.com/yuzhiqiang1993/antigravity-studio)**（纯本地运行、无遥测，支持 macOS / Windows / Linux）：
+同作者维护的纯本地桌面端工具 **[Antigravity Studio](https://github.com/yuzhiqiang1993/antigravity-studio)**（无遥测，支持 macOS / Windows / Linux）：
 
-- **主题工坊与 Composer HUD**：内置本仓库主题广场一键安装/更新、可视化调色导出，以及挂在输入框上方的状态栏与像素互动宠物。
-- **多账号池与 BYOK 代理**：自动接入 App / IDE / CLI / VS Code 四个客户端，多 Google 账号撞限流自动切号，支持自带 Key 接 OpenAI / Anthropic / DeepSeek / Vertex AI / Ollama 等 30+ 模型预设。
-- **子代理分流与本地统计**：按子代理角色分流模型省主力额度，跨端汇总会话记录、本地核算 Token 用量与多机加密同步。
+- **主题工坊 & Composer HUD**：一键安装/更新本仓库主题、实时调色导出，并在输入框上沿跑起互动宠物与速率状态条。
+- **多账号池 & BYOK 代理**：自动接入 App / IDE / CLI / VS Code，撞限流自动切号，支持自带 Key 接 30+ 模型预设。
+- **子代理分流 & 本地统计**：按子代理角色分流省主力额度，跨端汇总会话记录、本地核算用量与加密同步。
 
 [下载最新版本](https://github.com/yuzhiqiang1993/antigravity-studio/releases/latest) · [在线使用指南](https://yuzhiqiang1993.github.io/antigravity-studio/)
 
