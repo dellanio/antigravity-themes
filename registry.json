@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-23T10:32:17.149Z",
+  "generated_at": "2026-12-23T13:37:52.853Z",
   "repository": "https://github.com/yuzhiqiang1993/antigravity-themes",
   "available_locales": [
     "zh-CN"
@@ -58,6 +58,24 @@
       "rank": 3,
       "community_rank": 2,
       "is_official": false,
+      "id": "lyh4123",
+      "name": "YoungRhine",
+      "github": "lyh4123",
+      "url": "https://github.com/lyh4123",
+      "avatar_url": "https://avatars.githubusercontent.com/lyh4123?s=64",
+      "theme_count": 1,
+      "downloads": 0,
+      "likes": 0,
+      "favorites": 0,
+      "score": 160,
+      "themes": [
+        "dragon-palace-azure-629003d8"
+      ]
+    },
+    {
+      "rank": 4,
+      "community_rank": 3,
+      "is_official": false,
       "id": "dellanio",
       "name": "Dellanio",
       "github": "dellanio",
@@ -70,6 +88,24 @@
       "score": 128,
       "themes": [
         "spacetime-d98e96ec"
+      ]
+    },
+    {
+      "rank": 5,
+      "community_rank": 4,
+      "is_official": false,
+      "id": "kkenny0",
+      "name": "KKenny0",
+      "github": "kkenny0",
+      "url": "https://github.com/kkenny0",
+      "avatar_url": "https://avatars.githubusercontent.com/kkenny0?s=64",
+      "theme_count": 1,
+      "downloads": 0,
+      "likes": 0,
+      "favorites": 0,
+      "score": 125,
+      "themes": [
+        "kami-theme-f1469184"
       ]
     }
   ],
@@ -1207,6 +1243,197 @@
             "sidebar": "#e4eaff",
             "primary": "#0369a1",
             "foreground": "#131a2e"
+          }
+        }
+      ]
+    },
+    {
+      "id": "kami-theme-f1469184",
+      "uid": "kkenny0/kami-theme",
+      "slug": "kami-theme",
+      "author_key": "kkenny0",
+      "source_path": "themes/kkenny0/kami-theme",
+      "name": "kami-theme-f1469184",
+      "display_name": "Kami",
+      "display_name_zh": "Kami · 紙与墨",
+      "description": "Warm paper and charcoal palettes with a bilingual quotation, a vermilion seal and subtle paper grain on the home screen.",
+      "description_zh": "浅色以暖纸为底，深色以炭灰为底。首页配有双语引文、朱砂印章和渐隐纸纹。",
+      "i18n": {
+        "en": {
+          "displayName": "Kami",
+          "description": "Warm paper and charcoal palettes with a bilingual quotation, a vermilion seal and subtle paper grain on the home screen.",
+          "labels": {
+            "dark": "Kami · Ink",
+            "light": "Kami · Paper"
+          }
+        },
+        "zh-CN": {
+          "displayName": "Kami · 紙与墨",
+          "description": "浅色以暖纸为底，深色以炭灰为底。首页配有双语引文、朱砂印章和渐隐纸纹。",
+          "labels": {
+            "dark": "Kami · 墨",
+            "light": "Kami · 紙"
+          }
+        }
+      },
+      "version": "1.2.0",
+      "author": {
+        "name": "KKenny0",
+        "url": "https://github.com/kkenny0",
+        "github": "kkenny0",
+        "avatar": "https://avatars.githubusercontent.com/kkenny0?s=64"
+      },
+      "homepage": "https://github.com/yuzhiqiang1993/antigravity-themes/tree/main/themes/kkenny0/kami-theme",
+      "repository": "https://github.com/yuzhiqiang1993/antigravity-themes",
+      "tags": [
+        "dual",
+        "light",
+        "dark",
+        "paper",
+        "ink"
+      ],
+      "has_light": true,
+      "has_dark": true,
+      "has_wallpaper": true,
+      "has_composer_pet": false,
+      "cover_path": "themes/kkenny0/kami-theme/assets/paper-light.svg",
+      "cover_rendering": "auto",
+      "cover_background": "#F5F4ED",
+      "cover_light_path": "themes/kkenny0/kami-theme/assets/paper-light.svg",
+      "cover_light_background": "#F5F4ED",
+      "cover_dark_path": "themes/kkenny0/kami-theme/assets/paper-dark.svg",
+      "cover_dark_background": "#1E1F1C",
+      "archive_path": "dist/kami-theme-f1469184.agtheme",
+      "sha256": "9555b4fbd7bd8f620a8f33a4e1d73764223f7e1af7009de9bdb54fa24225dd31",
+      "size_bytes": 12852,
+      "downloads": 0,
+      "published_at": "2026-12-23T13:37:33.000Z",
+      "updated_at": "2026-12-23T13:37:33.000Z",
+      "variants": [
+        {
+          "id": "kami-dark-f1469184",
+          "label": "Kami · Ink",
+          "label_zh": "Kami · 墨",
+          "mode": "dark",
+          "has_wallpaper": true,
+          "preview": {
+            "background": "#1E1F1C",
+            "surface": "#282925",
+            "sidebar": "#191A18",
+            "primary": "#A4C1E2",
+            "foreground": "#DDDCD3"
+          }
+        },
+        {
+          "id": "kami-light-f1469184",
+          "label": "Kami · Paper",
+          "label_zh": "Kami · 紙",
+          "mode": "light",
+          "has_wallpaper": true,
+          "preview": {
+            "background": "#F5F4ED",
+            "surface": "#FCFBF7",
+            "sidebar": "#ECEAE1",
+            "primary": "#1B365D",
+            "foreground": "#252521"
+          }
+        }
+      ]
+    },
+    {
+      "id": "dragon-palace-azure-629003d8",
+      "uid": "lyh4123/dragon-palace-azure",
+      "slug": "dragon-palace-azure",
+      "author_key": "lyh4123",
+      "source_path": "themes/lyh4123/dragon-palace-azure",
+      "name": "dragon-palace-azure-629003d8",
+      "display_name": "Dragon Palace Azure",
+      "display_name_zh": "龙宫小青龙",
+      "description": "Sunlit jade eaves and moonlit abyss frame a serene undersea dragon palace while a chubby chibi azure dragon naps with a pearl and soars whenever you start working.",
+      "description_zh": "晨光碧瓦与月夜深澜映照海底龙宫，一只圆滚滚的 Q 版小青龙抱珠打盹，开工时晃着小尾巴腾云踏浪。",
+      "i18n": {
+        "en": {
+          "displayName": "Dragon Palace Azure",
+          "description": "Sunlit jade eaves and moonlit abyss frame a serene undersea dragon palace while a chubby chibi azure dragon naps with a pearl and soars whenever you start working.",
+          "labels": {
+            "dark": "Dragon Palace Azure",
+            "light": "Dragon Palace Azure"
+          }
+        },
+        "zh-CN": {
+          "displayName": "龙宫小青龙",
+          "description": "晨光碧瓦与月夜深澜映照海底龙宫，一只圆滚滚的 Q 版小青龙抱珠打盹，开工时晃着小尾巴腾云踏浪。",
+          "labels": {
+            "dark": "龙宫小青龙",
+            "light": "龙宫小青龙"
+          }
+        }
+      },
+      "version": "1.0.0",
+      "author": {
+        "name": "YoungRhine",
+        "url": "https://github.com/lyh4123",
+        "github": "lyh4123",
+        "avatar": "https://avatars.githubusercontent.com/lyh4123?s=64"
+      },
+      "homepage": "https://github.com/yuzhiqiang1993/antigravity-themes/tree/main/themes/lyh4123/dragon-palace-azure",
+      "repository": "https://github.com/yuzhiqiang1993/antigravity-themes",
+      "tags": [
+        "dual",
+        "light",
+        "dark",
+        "palace",
+        "underwater",
+        "dragon",
+        "azure",
+        "pixel-art",
+        "cozy",
+        "animated"
+      ],
+      "has_light": true,
+      "has_dark": true,
+      "has_wallpaper": true,
+      "has_composer_pet": true,
+      "cover_path": "themes/lyh4123/dragon-palace-azure/assets/home-light.jpg",
+      "cover_rendering": "auto",
+      "cover_background": "#eff4ee",
+      "cover_light_path": "themes/lyh4123/dragon-palace-azure/assets/home-light.jpg",
+      "cover_light_background": "#eff4ee",
+      "cover_dark_path": "themes/lyh4123/dragon-palace-azure/assets/home-dark.jpg",
+      "cover_dark_background": "#132026",
+      "archive_path": "dist/dragon-palace-azure-629003d8.agtheme",
+      "sha256": "a5a7c979fc031b691a494869231eb39afb9364d7b533d52237ae33f8055915ac",
+      "size_bytes": 216840,
+      "downloads": 0,
+      "published_at": "2026-12-23T13:37:28.000Z",
+      "updated_at": "2026-12-23T13:37:28.000Z",
+      "variants": [
+        {
+          "id": "dragon-palace-azure-dark-629003d8",
+          "label": "Dragon Palace Azure",
+          "label_zh": "龙宫小青龙",
+          "mode": "dark",
+          "has_wallpaper": true,
+          "preview": {
+            "background": "#132026",
+            "surface": "#1b2b33f0",
+            "sidebar": "#0f191eeb",
+            "primary": "#69c8d8",
+            "foreground": "#eaf4f6"
+          }
+        },
+        {
+          "id": "dragon-palace-azure-light-629003d8",
+          "label": "Dragon Palace Azure",
+          "label_zh": "龙宫小青龙",
+          "mode": "light",
+          "has_wallpaper": true,
+          "preview": {
+            "background": "#eff4ee",
+            "surface": "#f8fcf9f2",
+            "sidebar": "#e2ece7ee",
+            "primary": "#1d6f72",
+            "foreground": "#1e3030"
           }
         }
       ]

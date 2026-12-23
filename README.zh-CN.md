@@ -26,24 +26,24 @@ Antigravity App 社区主题库。纯主题包，直接装进 Antigravity 就能
 ## 主题画廊
 
 <!-- AUTO:GALLERY_ZH:START -->
-精选展示 6 / 共 **15** 套双模式主题 · **[打开在线主题广场，筛选并实时预览全部 15 套 →](https://yuzhiqiang1993.github.io/antigravity-themes/)**
+精选展示 6 / 共 **17** 套双模式主题 · **[打开在线主题广场，筛选并实时预览全部 17 套 →](https://yuzhiqiang1993.github.io/antigravity-themes/)**
 
 <table>
   <tr>
     <td width="50%" valign="top"><a href="https://yuzhiqiang1993.github.io/antigravity-themes/#yuzhiqiang1993/antigravity-studio"><img src="themes/yuzhiqiang1993/antigravity-studio/assets/home-light.svg" width="420" alt="小章爱划水"/></a><br/><strong><a href="themes/yuzhiqiang1993/antigravity-studio">小章爱划水</a></strong> · 日夜双模式 · 互动宠物<br/>本来想看看代码写完没，结果盯着输入框上那只章鱼游了三个来回。<br/><a href="https://yuzhiqiang1993.github.io/antigravity-themes/#yuzhiqiang1993/antigravity-studio">实时预览</a> · <a href="dist/antigravity-studio-4a215d63.agtheme">下载 v1.2.6</a> · <a href="https://github.com/yuzhiqiang1993">@yuzhiqiang1993</a></td>
-    <td width="50%" valign="top"><a href="https://yuzhiqiang1993.github.io/antigravity-themes/#dellanio/spacetime"><img src="themes/dellanio/spacetime/assets/home-spacetime.svg" width="420" alt="时空 Spacetime"/></a><br/><strong><a href="themes/dellanio/spacetime">时空 Spacetime</a></strong> · 日夜双模式<br/>深色动态宇宙主题：青色到紫色的时空漏斗、引力漩涡、发光粒子与漂移的小行星，动画 SVG 壁纸，支持减少动态效果。<br/><a href="https://yuzhiqiang1993.github.io/antigravity-themes/#dellanio/spacetime">实时预览</a> · <a href="dist/spacetime-d98e96ec.agtheme">下载 v1.0.0</a> · <a href="https://github.com/dellanio">@dellanio</a></td>
+    <td width="50%" valign="top"><a href="https://yuzhiqiang1993.github.io/antigravity-themes/#kkenny0/kami-theme"><img src="themes/kkenny0/kami-theme/assets/paper-light.svg" width="420" alt="Kami · 紙与墨"/></a><br/><strong><a href="themes/kkenny0/kami-theme">Kami · 紙与墨</a></strong> · 日夜双模式<br/>浅色以暖纸为底，深色以炭灰为底。首页配有双语引文、朱砂印章和渐隐纸纹。<br/><a href="https://yuzhiqiang1993.github.io/antigravity-themes/#kkenny0/kami-theme">实时预览</a> · <a href="dist/kami-theme-f1469184.agtheme">下载 v1.2.0</a> · <a href="https://github.com/kkenny0">@kkenny0</a></td>
   </tr>
   <tr>
+    <td width="50%" valign="top"><a href="https://yuzhiqiang1993.github.io/antigravity-themes/#lyh4123/dragon-palace-azure"><img src="themes/lyh4123/dragon-palace-azure/assets/home-light.jpg" width="420" alt="龙宫小青龙"/></a><br/><strong><a href="themes/lyh4123/dragon-palace-azure">龙宫小青龙</a></strong> · 日夜双模式 · 互动宠物<br/>晨光碧瓦与月夜深澜映照海底龙宫，一只圆滚滚的 Q 版小青龙抱珠打盹，开工时晃着小尾巴腾云踏浪。<br/><a href="https://yuzhiqiang1993.github.io/antigravity-themes/#lyh4123/dragon-palace-azure">实时预览</a> · <a href="dist/dragon-palace-azure-629003d8.agtheme">下载 v1.0.0</a> · <a href="https://github.com/lyh4123">@lyh4123</a></td>
     <td width="50%" valign="top"><a href="https://yuzhiqiang1993.github.io/antigravity-themes/#msynannan/forest-calico"><img src="themes/msynannan/forest-calico/assets/home-light.svg" width="420" alt="幽林三花"/></a><br/><strong><a href="themes/msynannan/forest-calico">幽林三花</a></strong> · 日夜双模式 · 互动宠物<br/>晨光与月色掠过青苔小桥，配三阶养成像素三花猫：随上下文从顶嫩芽的小奶猫长成翻肚皮大肥猫，再到披青苔斗篷的提灯大猫带小猫巡游，压缩上下文即可回春。<br/><a href="https://yuzhiqiang1993.github.io/antigravity-themes/#msynannan/forest-calico">实时预览</a> · <a href="dist/forest-calico-c9be0801.agtheme">下载 v1.1.0</a> · <a href="https://github.com/msynannan">@msynannan</a></td>
-    <td width="50%" valign="top"><a href="https://yuzhiqiang1993.github.io/antigravity-themes/#yuzhiqiang1993/sakura-washi"><img src="themes/yuzhiqiang1993/sakura-washi/assets/home.webp" width="420" alt="樱雪和纸"/></a><br/><strong><a href="themes/yuzhiqiang1993/sakura-washi">樱雪和纸</a></strong> · 日夜双模式<br/>Rosé Pine 风格的日夜樱花主题：白天是暖白宣纸与水彩樱枝，夜里是墨紫月幕与飘落夜樱。<br/><a href="https://yuzhiqiang1993.github.io/antigravity-themes/#yuzhiqiang1993/sakura-washi">实时预览</a> · <a href="dist/sakura-washi-ca7795f4.agtheme">下载 v1.1.0</a> · <a href="https://github.com/yuzhiqiang1993">@yuzhiqiang1993</a></td>
   </tr>
   <tr>
-    <td width="50%" valign="top"><a href="https://yuzhiqiang1993.github.io/antigravity-themes/#yuzhiqiang1993/matcha-mist"><img src="themes/yuzhiqiang1993/matcha-mist/assets/home.webp" width="420" alt="抹茶晨雾"/></a><br/><strong><a href="themes/yuzhiqiang1993/matcha-mist">抹茶晨雾</a></strong> · 日夜双模式<br/>Everforest 风格的日夜竹林主题：白天是米白宣纸与晨雾青竹，夜里是深森灰绿与月影流萤。<br/><a href="https://yuzhiqiang1993.github.io/antigravity-themes/#yuzhiqiang1993/matcha-mist">实时预览</a> · <a href="dist/matcha-mist-0c0fa1f6.agtheme">下载 v1.1.0</a> · <a href="https://github.com/yuzhiqiang1993">@yuzhiqiang1993</a></td>
-    <td width="50%" valign="top"><a href="https://yuzhiqiang1993.github.io/antigravity-themes/#yuzhiqiang1993/latte-cloud"><img src="themes/yuzhiqiang1993/latte-cloud/assets/home.webp" width="420" alt="拿铁云窗"/></a><br/><strong><a href="themes/yuzhiqiang1993/latte-cloud">拿铁云窗</a></strong> · 日夜双模式<br/>Catppuccin 风格的日夜云窗主题：白天是雾灰蓝天与晴日积云，夜里是深靛星月与柔云。<br/><a href="https://yuzhiqiang1993.github.io/antigravity-themes/#yuzhiqiang1993/latte-cloud">实时预览</a> · <a href="dist/latte-cloud-4fc6a70a.agtheme">下载 v1.1.0</a> · <a href="https://github.com/yuzhiqiang1993">@yuzhiqiang1993</a></td>
+    <td width="50%" valign="top"><a href="https://yuzhiqiang1993.github.io/antigravity-themes/#dellanio/spacetime"><img src="themes/dellanio/spacetime/assets/home-spacetime.svg" width="420" alt="时空 Spacetime"/></a><br/><strong><a href="themes/dellanio/spacetime">时空 Spacetime</a></strong> · 日夜双模式<br/>深色动态宇宙主题：青色到紫色的时空漏斗、引力漩涡、发光粒子与漂移的小行星，动画 SVG 壁纸，支持减少动态效果。<br/><a href="https://yuzhiqiang1993.github.io/antigravity-themes/#dellanio/spacetime">实时预览</a> · <a href="dist/spacetime-d98e96ec.agtheme">下载 v1.0.0</a> · <a href="https://github.com/dellanio">@dellanio</a></td>
+    <td width="50%" valign="top"><a href="https://yuzhiqiang1993.github.io/antigravity-themes/#yuzhiqiang1993/sakura-washi"><img src="themes/yuzhiqiang1993/sakura-washi/assets/home.webp" width="420" alt="樱雪和纸"/></a><br/><strong><a href="themes/yuzhiqiang1993/sakura-washi">樱雪和纸</a></strong> · 日夜双模式<br/>Rosé Pine 风格的日夜樱花主题：白天是暖白宣纸与水彩樱枝，夜里是墨紫月幕与飘落夜樱。<br/><a href="https://yuzhiqiang1993.github.io/antigravity-themes/#yuzhiqiang1993/sakura-washi">实时预览</a> · <a href="dist/sakura-washi-ca7795f4.agtheme">下载 v1.1.0</a> · <a href="https://github.com/yuzhiqiang1993">@yuzhiqiang1993</a></td>
   </tr>
 </table>
 
-<p align="center"><a href="https://yuzhiqiang1993.github.io/antigravity-themes/"><strong>查看其余 9 套主题 · 前往在线主题广场搜索、筛选与实时预览 →</strong></a></p>
+<p align="center"><a href="https://yuzhiqiang1993.github.io/antigravity-themes/"><strong>查看其余 11 套主题 · 前往在线主题广场搜索、筛选与实时预览 →</strong></a></p>
 <!-- AUTO:GALLERY_ZH:END -->
 
 <a name="安装主题"></a>
@@ -121,14 +121,18 @@ node scripts/build-registry.mjs --check
 <table>
   <tr>
     <td align="center" width="150"><a href="https://github.com/msynannan"><img src="https://avatars.githubusercontent.com/msynannan?s=128" width="58" height="58" alt="@msynannan"/><br/><sub><b>@msynannan</b></sub></a><br/><sub>🥇 #1 · 190 分</sub></td>
-    <td align="center" width="150"><a href="https://github.com/dellanio"><img src="https://avatars.githubusercontent.com/dellanio?s=128" width="58" height="58" alt="@dellanio"/><br/><sub><b>@dellanio</b></sub></a><br/><sub>🥈 #2 · 128 分</sub></td>
+    <td align="center" width="150"><a href="https://github.com/lyh4123"><img src="https://avatars.githubusercontent.com/lyh4123?s=128" width="58" height="58" alt="@lyh4123"/><br/><sub><b>@lyh4123</b></sub></a><br/><sub>🥈 #2 · 160 分</sub></td>
+    <td align="center" width="150"><a href="https://github.com/dellanio"><img src="https://avatars.githubusercontent.com/dellanio?s=128" width="58" height="58" alt="@dellanio"/><br/><sub><b>@dellanio</b></sub></a><br/><sub>🥉 #3 · 128 分</sub></td>
+    <td align="center" width="150"><a href="https://github.com/kkenny0"><img src="https://avatars.githubusercontent.com/kkenny0?s=128" width="58" height="58" alt="@kkenny0"/><br/><sub><b>@kkenny0</b></sub></a><br/><sub>#4 · 125 分</sub></td>
   </tr>
 </table>
 
 | 排名 | 创作者 | 主题 | 安装 | 积分 | 代表作 |
 | :--- | :--- | :---: | :---: | :---: | :--- |
 | 1 | [@msynannan](https://github.com/msynannan) | 1 | 12 | 190 | `forest-calico` |
-| 2 | [@dellanio](https://github.com/dellanio) | 1 | 3 | 128 | `spacetime` |
+| 2 | [@lyh4123](https://github.com/lyh4123) | 1 | 0 | 160 | `dragon-palace-azure` |
+| 3 | [@dellanio](https://github.com/dellanio) | 1 | 3 | 128 | `spacetime` |
+| 4 | [@kkenny0](https://github.com/kkenny0) | 1 | 0 | 125 | `kami-theme` |
 
 ### 维护者
 

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "locale": "zh-CN",
-  "generated_at": "2026-12-23T10:32:17.140Z",
+  "generated_at": "2026-12-23T13:37:52.852Z",
   "themes": {
     "dellanio/spacetime": {
       "displayName": "时空 Spacetime",
@@ -9,6 +9,22 @@
       "labels": {
         "dark": "时空 Spacetime",
         "light": "时空 Spacetime"
+      }
+    },
+    "kkenny0/kami-theme": {
+      "displayName": "Kami · 紙与墨",
+      "description": "浅色以暖纸为底，深色以炭灰为底。首页配有双语引文、朱砂印章和渐隐纸纹。",
+      "labels": {
+        "dark": "Kami · 墨",
+        "light": "Kami · 紙"
+      }
+    },
+    "lyh4123/dragon-palace-azure": {
+      "displayName": "龙宫小青龙",
+      "description": "晨光碧瓦与月夜深澜映照海底龙宫，一只圆滚滚的 Q 版小青龙抱珠打盹，开工时晃着小尾巴腾云踏浪。",
+      "labels": {
+        "dark": "龙宫小青龙",
+        "light": "龙宫小青龙"
       }
     },
     "msynannan/forest-calico": {

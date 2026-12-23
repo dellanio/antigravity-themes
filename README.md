@@ -26,24 +26,24 @@ Community themes for Antigravity App. Pure theme packs—install via an AI agent
 ## Theme gallery
 
 <!-- AUTO:GALLERY_EN:START -->
-Featuring 6 of **15** dual-mode themes · **[Browse, filter & live-preview all 15 themes →](https://yuzhiqiang1993.github.io/antigravity-themes/)**
+Featuring 6 of **17** dual-mode themes · **[Browse, filter & live-preview all 17 themes →](https://yuzhiqiang1993.github.io/antigravity-themes/)**
 
 <table>
   <tr>
     <td width="50%" valign="top"><a href="https://yuzhiqiang1993.github.io/antigravity-themes/#yuzhiqiang1993/antigravity-studio"><img src="themes/yuzhiqiang1993/antigravity-studio/assets/home-light.svg" width="420" alt="Octo’s on Break"/></a><br/><strong><a href="themes/yuzhiqiang1993/antigravity-studio">Octo’s on Break</a></strong> · Light & Dark · Pet<br/>I went to check on the build and ended up watching Octo swim three laps.<br/><a href="https://yuzhiqiang1993.github.io/antigravity-themes/#yuzhiqiang1993/antigravity-studio">Live preview</a> · <a href="dist/antigravity-studio-4a215d63.agtheme">Download v1.2.6</a> · <a href="https://github.com/yuzhiqiang1993">@yuzhiqiang1993</a></td>
-    <td width="50%" valign="top"><a href="https://yuzhiqiang1993.github.io/antigravity-themes/#dellanio/spacetime"><img src="themes/dellanio/spacetime/assets/home-spacetime.svg" width="420" alt="Spacetime"/></a><br/><strong><a href="themes/dellanio/spacetime">Spacetime</a></strong> · Light & Dark<br/>Dark animated cosmic theme: curved cyan-to-violet spacetime funnel, vortices, glowing particles and drifting asteroids as animated SVG wallpapers, with reduced-motion support.<br/><a href="https://yuzhiqiang1993.github.io/antigravity-themes/#dellanio/spacetime">Live preview</a> · <a href="dist/spacetime-d98e96ec.agtheme">Download v1.0.0</a> · <a href="https://github.com/dellanio">@dellanio</a></td>
+    <td width="50%" valign="top"><a href="https://yuzhiqiang1993.github.io/antigravity-themes/#kkenny0/kami-theme"><img src="themes/kkenny0/kami-theme/assets/paper-light.svg" width="420" alt="Kami"/></a><br/><strong><a href="themes/kkenny0/kami-theme">Kami</a></strong> · Light & Dark<br/>Warm paper and charcoal palettes with a bilingual quotation, a vermilion seal and subtle paper grain on the home screen.<br/><a href="https://yuzhiqiang1993.github.io/antigravity-themes/#kkenny0/kami-theme">Live preview</a> · <a href="dist/kami-theme-f1469184.agtheme">Download v1.2.0</a> · <a href="https://github.com/kkenny0">@kkenny0</a></td>
   </tr>
   <tr>
+    <td width="50%" valign="top"><a href="https://yuzhiqiang1993.github.io/antigravity-themes/#lyh4123/dragon-palace-azure"><img src="themes/lyh4123/dragon-palace-azure/assets/home-light.jpg" width="420" alt="Dragon Palace Azure"/></a><br/><strong><a href="themes/lyh4123/dragon-palace-azure">Dragon Palace Azure</a></strong> · Light & Dark · Pet<br/>Sunlit jade eaves and moonlit abyss frame a serene undersea dragon palace while a chubby chibi azure dragon naps with a pearl and soars whenever you start working.<br/><a href="https://yuzhiqiang1993.github.io/antigravity-themes/#lyh4123/dragon-palace-azure">Live preview</a> · <a href="dist/dragon-palace-azure-629003d8.agtheme">Download v1.0.0</a> · <a href="https://github.com/lyh4123">@lyh4123</a></td>
     <td width="50%" valign="top"><a href="https://yuzhiqiang1993.github.io/antigravity-themes/#msynannan/forest-calico"><img src="themes/msynannan/forest-calico/assets/home-light.svg" width="420" alt="Forest Calico"/></a><br/><strong><a href="themes/msynannan/forest-calico">Forest Calico</a></strong> · Light & Dark · Pet<br/>Morning sun and moonlight drift across a mossy bridge with a 3-stage pixel calico—evolving from a sprout-topped kitten to a chubby belly-rolling cat and a cloaked lantern elder who leads kitten subagents and resets after compacting.<br/><a href="https://yuzhiqiang1993.github.io/antigravity-themes/#msynannan/forest-calico">Live preview</a> · <a href="dist/forest-calico-c9be0801.agtheme">Download v1.1.0</a> · <a href="https://github.com/msynannan">@msynannan</a></td>
-    <td width="50%" valign="top"><a href="https://yuzhiqiang1993.github.io/antigravity-themes/#yuzhiqiang1993/sakura-washi"><img src="themes/yuzhiqiang1993/sakura-washi/assets/home.webp" width="420" alt="Sakura Washi"/></a><br/><strong><a href="themes/yuzhiqiang1993/sakura-washi">Sakura Washi</a></strong> · Light & Dark<br/>Rosé Pine inspired Light &amp; Dark sakura pair: warm washi paper by day, moonlit ink-plum blossoms by night.<br/><a href="https://yuzhiqiang1993.github.io/antigravity-themes/#yuzhiqiang1993/sakura-washi">Live preview</a> · <a href="dist/sakura-washi-ca7795f4.agtheme">Download v1.1.0</a> · <a href="https://github.com/yuzhiqiang1993">@yuzhiqiang1993</a></td>
   </tr>
   <tr>
-    <td width="50%" valign="top"><a href="https://yuzhiqiang1993.github.io/antigravity-themes/#yuzhiqiang1993/matcha-mist"><img src="themes/yuzhiqiang1993/matcha-mist/assets/home.webp" width="420" alt="Matcha Mist"/></a><br/><strong><a href="themes/yuzhiqiang1993/matcha-mist">Matcha Mist</a></strong> · Light & Dark<br/>Everforest-inspired Light &amp; Dark bamboo pair: warm cream paper and morning mist by day, forest-green moonlit bamboo by night.<br/><a href="https://yuzhiqiang1993.github.io/antigravity-themes/#yuzhiqiang1993/matcha-mist">Live preview</a> · <a href="dist/matcha-mist-0c0fa1f6.agtheme">Download v1.1.0</a> · <a href="https://github.com/yuzhiqiang1993">@yuzhiqiang1993</a></td>
-    <td width="50%" valign="top"><a href="https://yuzhiqiang1993.github.io/antigravity-themes/#yuzhiqiang1993/latte-cloud"><img src="themes/yuzhiqiang1993/latte-cloud/assets/home.webp" width="420" alt="Latte Cloud"/></a><br/><strong><a href="themes/yuzhiqiang1993/latte-cloud">Latte Cloud</a></strong> · Light & Dark<br/>Catppuccin-inspired Light &amp; Dark cloud pair: misty sky and cumulus clouds by day, moonlit indigo clouds by night.<br/><a href="https://yuzhiqiang1993.github.io/antigravity-themes/#yuzhiqiang1993/latte-cloud">Live preview</a> · <a href="dist/latte-cloud-4fc6a70a.agtheme">Download v1.1.0</a> · <a href="https://github.com/yuzhiqiang1993">@yuzhiqiang1993</a></td>
+    <td width="50%" valign="top"><a href="https://yuzhiqiang1993.github.io/antigravity-themes/#dellanio/spacetime"><img src="themes/dellanio/spacetime/assets/home-spacetime.svg" width="420" alt="Spacetime"/></a><br/><strong><a href="themes/dellanio/spacetime">Spacetime</a></strong> · Light & Dark<br/>Dark animated cosmic theme: curved cyan-to-violet spacetime funnel, vortices, glowing particles and drifting asteroids as animated SVG wallpapers, with reduced-motion support.<br/><a href="https://yuzhiqiang1993.github.io/antigravity-themes/#dellanio/spacetime">Live preview</a> · <a href="dist/spacetime-d98e96ec.agtheme">Download v1.0.0</a> · <a href="https://github.com/dellanio">@dellanio</a></td>
+    <td width="50%" valign="top"><a href="https://yuzhiqiang1993.github.io/antigravity-themes/#yuzhiqiang1993/sakura-washi"><img src="themes/yuzhiqiang1993/sakura-washi/assets/home.webp" width="420" alt="Sakura Washi"/></a><br/><strong><a href="themes/yuzhiqiang1993/sakura-washi">Sakura Washi</a></strong> · Light & Dark<br/>Rosé Pine inspired Light &amp; Dark sakura pair: warm washi paper by day, moonlit ink-plum blossoms by night.<br/><a href="https://yuzhiqiang1993.github.io/antigravity-themes/#yuzhiqiang1993/sakura-washi">Live preview</a> · <a href="dist/sakura-washi-ca7795f4.agtheme">Download v1.1.0</a> · <a href="https://github.com/yuzhiqiang1993">@yuzhiqiang1993</a></td>
   </tr>
 </table>
 
-<p align="center"><a href="https://yuzhiqiang1993.github.io/antigravity-themes/"><strong>Explore 9 more themes on the interactive Theme Showcase →</strong></a></p>
+<p align="center"><a href="https://yuzhiqiang1993.github.io/antigravity-themes/"><strong>Explore 11 more themes on the interactive Theme Showcase →</strong></a></p>
 <!-- AUTO:GALLERY_EN:END -->
 
 <a name="install-a-theme"></a>
@@ -117,14 +117,18 @@ Issue submissions bypass automated CI validation and preview cards, require manu
 <table>
   <tr>
     <td align="center" width="150"><a href="https://github.com/msynannan"><img src="https://avatars.githubusercontent.com/msynannan?s=128" width="58" height="58" alt="@msynannan"/><br/><sub><b>@msynannan</b></sub></a><br/><sub>🥇 #1 · 190 pts</sub></td>
-    <td align="center" width="150"><a href="https://github.com/dellanio"><img src="https://avatars.githubusercontent.com/dellanio?s=128" width="58" height="58" alt="@dellanio"/><br/><sub><b>@dellanio</b></sub></a><br/><sub>🥈 #2 · 128 pts</sub></td>
+    <td align="center" width="150"><a href="https://github.com/lyh4123"><img src="https://avatars.githubusercontent.com/lyh4123?s=128" width="58" height="58" alt="@lyh4123"/><br/><sub><b>@lyh4123</b></sub></a><br/><sub>🥈 #2 · 160 pts</sub></td>
+    <td align="center" width="150"><a href="https://github.com/dellanio"><img src="https://avatars.githubusercontent.com/dellanio?s=128" width="58" height="58" alt="@dellanio"/><br/><sub><b>@dellanio</b></sub></a><br/><sub>🥉 #3 · 128 pts</sub></td>
+    <td align="center" width="150"><a href="https://github.com/kkenny0"><img src="https://avatars.githubusercontent.com/kkenny0?s=128" width="58" height="58" alt="@kkenny0"/><br/><sub><b>@kkenny0</b></sub></a><br/><sub>#4 · 125 pts</sub></td>
   </tr>
 </table>
 
 | Rank | Creator | Themes | Installs | Score | Highlights |
 | :--- | :--- | :---: | :---: | :---: | :--- |
 | 1 | [@msynannan](https://github.com/msynannan) | 1 | 12 | 190 | `forest-calico` |
-| 2 | [@dellanio](https://github.com/dellanio) | 1 | 3 | 128 | `spacetime` |
+| 2 | [@lyh4123](https://github.com/lyh4123) | 1 | 0 | 160 | `dragon-palace-azure` |
+| 3 | [@dellanio](https://github.com/dellanio) | 1 | 3 | 128 | `spacetime` |
+| 4 | [@kkenny0](https://github.com/kkenny0) | 1 | 0 | 125 | `kami-theme` |
 
 ### Maintainers
 
