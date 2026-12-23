@@ -115,7 +115,7 @@ Featuring 6 of **17** dual-mode themes · **[Browse, filter & live-preview all 1
   </tr>
   <tr>
     <td width="50%" valign="top"><a href="https://yuzhiqiang1993.github.io/antigravity-themes/#dellanio/spacetime"><img src="themes/dellanio/spacetime/assets/home-spacetime.svg" width="420" alt="Spacetime"/></a><br/><strong><a href="themes/dellanio/spacetime">Spacetime</a></strong> · Light & Dark<br/>Dark animated cosmic theme: curved cyan-to-violet spacetime funnel, vortices, glowing particles and drifting asteroids as animated SVG wallpapers, with reduced-motion support.<br/><a href="https://yuzhiqiang1993.github.io/antigravity-themes/#dellanio/spacetime">Live preview</a> · <a href="dist/spacetime-d98e96ec.agtheme">Download v1.0.0</a> · <a href="https://github.com/dellanio">@dellanio</a></td>
-    <td width="50%" valign="top"><a href="https://yuzhiqiang1993.github.io/antigravity-themes/#yuzhiqiang1993/sakura-washi"><img src="themes/yuzhiqiang1993/sakura-washi/assets/home.webp" width="420" alt="Sakura Washi"/></a><br/><strong><a href="themes/yuzhiqiang1993/sakura-washi">Sakura Washi</a></strong> · Light & Dark<br/>Rosé Pine inspired Light &amp; Dark sakura pair: warm washi paper by day, moonlit ink-plum blossoms by night.<br/><a href="https://yuzhiqiang1993.github.io/antigravity-themes/#yuzhiqiang1993/sakura-washi">Live preview</a> · <a href="dist/sakura-washi-ca7795f4.agtheme">Download v1.1.0</a> · <a href="https://github.com/yuzhiqiang1993">@yuzhiqiang1993</a></td>
+    <td width="50%" valign="top"><a href="https://yuzhiqiang1993.github.io/antigravity-themes/#yuzhiqiang1993/dev-evolution"><img src="themes/yuzhiqiang1993/dev-evolution/assets/home-light.svg" width="420" alt="Dev Evolution"/></a><br/><strong><a href="themes/yuzhiqiang1993/dev-evolution">Dev Evolution</a></strong> · Light & Dark · Pet<br/>Day &amp; night coding desk with PM and QA hovering behind. Grind from rookie to veteran: hairline gone, skills maxed.<br/><a href="https://yuzhiqiang1993.github.io/antigravity-themes/#yuzhiqiang1993/dev-evolution">Live preview</a> · <a href="dist/dev-evolution-972f8faf.agtheme">Download v1.0.7</a> · <a href="https://github.com/yuzhiqiang1993">@yuzhiqiang1993</a></td>
   </tr>
 </table>
 
@@ -144,13 +144,13 @@ Issue submissions skip automated CI checks and preview cards. Only if you cannot
 ## Popular themes
 
 <!-- AUTO:HOT_EN:START -->
-| # | Theme | Installs |
-| :---: | :--- | ---: |
-| 1 | [Octo’s on Break](dist/antigravity-studio-4a215d63.agtheme) | 100 |
-| 2 | [Forest Calico](dist/forest-calico-c9be0801.agtheme) | 12 |
-| 3 | [Sakura Washi](dist/sakura-washi-ca7795f4.agtheme) | 34 |
-| 4 | [Matcha Mist](dist/matcha-mist-0c0fa1f6.agtheme) | 26 |
-| 5 | [Latte Cloud](dist/latte-cloud-4fc6a70a.agtheme) | 24 |
+| # | Theme | Installs | Likes |
+| :---: | :--- | ---: | ---: |
+| 1 | [Octo’s on Break](dist/antigravity-studio-4a215d63.agtheme) | 19 | 4 |
+| 2 | [Forest Calico](dist/forest-calico-c9be0801.agtheme) | 12 | 6 |
+| 3 | [Dev Evolution](dist/dev-evolution-972f8faf.agtheme) | 5 | 2 |
+| 4 | [Shiba on Duty](dist/shiba-on-duty-24370ed5.agtheme) | 4 | 2 |
+| 5 | [Sakura Washi](dist/sakura-washi-ca7795f4.agtheme) | 6 | 0 |
 <!-- AUTO:HOT_EN:END -->
 
 ## Creators
@@ -161,16 +161,16 @@ Issue submissions skip automated CI checks and preview cards. Only if you cannot
     <td align="center" width="150"><a href="https://github.com/msynannan"><img src="https://avatars.githubusercontent.com/msynannan?s=128" width="58" height="58" alt="@msynannan"/><br/><sub><b>@msynannan</b></sub></a><br/><sub>🥇 #1 · 190 pts</sub></td>
     <td align="center" width="150"><a href="https://github.com/lyh4123"><img src="https://avatars.githubusercontent.com/lyh4123?s=128" width="58" height="58" alt="@lyh4123"/><br/><sub><b>@lyh4123</b></sub></a><br/><sub>🥈 #2 · 160 pts</sub></td>
     <td align="center" width="150"><a href="https://github.com/dellanio"><img src="https://avatars.githubusercontent.com/dellanio?s=128" width="58" height="58" alt="@dellanio"/><br/><sub><b>@dellanio</b></sub></a><br/><sub>🥉 #3 · 128 pts</sub></td>
-    <td align="center" width="150"><a href="https://github.com/kkenny0"><img src="https://avatars.githubusercontent.com/kkenny0?s=128" width="58" height="58" alt="@kkenny0"/><br/><sub><b>@kkenny0</b></sub></a><br/><sub>#4 · 125 pts</sub></td>
+    <td align="center" width="150"><a href="https://github.com/kkenny0"><img src="https://avatars.githubusercontent.com/kkenny0?s=128" width="58" height="58" alt="@kkenny0"/><br/><sub><b>@kkenny0</b></sub></a><br/><sub>#4 · 126 pts</sub></td>
   </tr>
 </table>
 
-| Rank | Creator | Themes | Installs | Score | Highlights |
-| :--- | :--- | :---: | :---: | :---: | :--- |
-| 1 | [@msynannan](https://github.com/msynannan) | 1 | 12 | 190 | `forest-calico` |
-| 2 | [@lyh4123](https://github.com/lyh4123) | 1 | 0 | 160 | `dragon-palace-azure` |
-| 3 | [@dellanio](https://github.com/dellanio) | 1 | 3 | 128 | `spacetime` |
-| 4 | [@kkenny0](https://github.com/kkenny0) | 1 | 0 | 125 | `kami-theme` |
+| Rank | Creator | Themes | Installs | Likes | Score | Highlights |
+| :--- | :--- | :---: | :---: | :---: | :---: | :--- |
+| 1 | [@msynannan](https://github.com/msynannan) | 1 | 12 | 6 | 190 | `forest-calico` |
+| 2 | [@lyh4123](https://github.com/lyh4123) | 1 | 0 | 0 | 160 | `dragon-palace-azure` |
+| 3 | [@dellanio](https://github.com/dellanio) | 1 | 3 | 0 | 128 | `spacetime` |
+| 4 | [@kkenny0](https://github.com/kkenny0) | 1 | 1 | 0 | 126 | `kami-theme` |
 
 ### Maintainers
 

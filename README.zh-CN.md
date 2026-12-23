@@ -115,7 +115,7 @@ https://github.com/user-attachments/assets/73f71cdd-530d-442b-92e3-57961720110e
   </tr>
   <tr>
     <td width="50%" valign="top"><a href="https://yuzhiqiang1993.github.io/antigravity-themes/#dellanio/spacetime"><img src="themes/dellanio/spacetime/assets/home-spacetime.svg" width="420" alt="时空 Spacetime"/></a><br/><strong><a href="themes/dellanio/spacetime">时空 Spacetime</a></strong> · 日夜双模式<br/>深色动态宇宙主题：青色到紫色的时空漏斗、引力漩涡、发光粒子与漂移的小行星，动画 SVG 壁纸，支持减少动态效果。<br/><a href="https://yuzhiqiang1993.github.io/antigravity-themes/#dellanio/spacetime">实时预览</a> · <a href="dist/spacetime-d98e96ec.agtheme">下载 v1.0.0</a> · <a href="https://github.com/dellanio">@dellanio</a></td>
-    <td width="50%" valign="top"><a href="https://yuzhiqiang1993.github.io/antigravity-themes/#yuzhiqiang1993/sakura-washi"><img src="themes/yuzhiqiang1993/sakura-washi/assets/home.webp" width="420" alt="樱雪和纸"/></a><br/><strong><a href="themes/yuzhiqiang1993/sakura-washi">樱雪和纸</a></strong> · 日夜双模式<br/>Rosé Pine 风格的日夜樱花主题：白天是暖白宣纸与水彩樱枝，夜里是墨紫月幕与飘落夜樱。<br/><a href="https://yuzhiqiang1993.github.io/antigravity-themes/#yuzhiqiang1993/sakura-washi">实时预览</a> · <a href="dist/sakura-washi-ca7795f4.agtheme">下载 v1.1.0</a> · <a href="https://github.com/yuzhiqiang1993">@yuzhiqiang1993</a></td>
+    <td width="50%" valign="top"><a href="https://yuzhiqiang1993.github.io/antigravity-themes/#yuzhiqiang1993/dev-evolution"><img src="themes/yuzhiqiang1993/dev-evolution/assets/home-light.svg" width="420" alt="码农进化论"/></a><br/><strong><a href="themes/yuzhiqiang1993/dev-evolution">码农进化论</a></strong> · 日夜双模式 · 互动宠物<br/>日夜双色写码工位，背后 PM 和 QA 轮流施压。从新人一路熬成老炮，发量见底，实力拉满。<br/><a href="https://yuzhiqiang1993.github.io/antigravity-themes/#yuzhiqiang1993/dev-evolution">实时预览</a> · <a href="dist/dev-evolution-972f8faf.agtheme">下载 v1.0.7</a> · <a href="https://github.com/yuzhiqiang1993">@yuzhiqiang1993</a></td>
   </tr>
 </table>
 
@@ -146,13 +146,13 @@ Issue 投稿不触发自动校验与预览卡，且后续升级版本较麻烦�
 ## 热门主题
 
 <!-- AUTO:HOT_ZH:START -->
-| # | 主题 | 安装 |
-| :---: | :--- | ---: |
-| 1 | [小章爱划水](dist/antigravity-studio-4a215d63.agtheme) | 100 |
-| 2 | [幽林三花](dist/forest-calico-c9be0801.agtheme) | 12 |
-| 3 | [樱雪和纸](dist/sakura-washi-ca7795f4.agtheme) | 34 |
-| 4 | [抹茶晨雾](dist/matcha-mist-0c0fa1f6.agtheme) | 26 |
-| 5 | [拿铁云窗](dist/latte-cloud-4fc6a70a.agtheme) | 24 |
+| # | 主题 | 安装 | 点赞 |
+| :---: | :--- | ---: | ---: |
+| 1 | [小章爱划水](dist/antigravity-studio-4a215d63.agtheme) | 19 | 4 |
+| 2 | [幽林三花](dist/forest-calico-c9be0801.agtheme) | 12 | 6 |
+| 3 | [码农进化论](dist/dev-evolution-972f8faf.agtheme) | 5 | 2 |
+| 4 | [柴犬值班](dist/shiba-on-duty-24370ed5.agtheme) | 4 | 2 |
+| 5 | [樱雪和纸](dist/sakura-washi-ca7795f4.agtheme) | 6 | 0 |
 <!-- AUTO:HOT_ZH:END -->
 
 <a name="创作者贡献墙与排行榜"></a>
@@ -165,16 +165,16 @@ Issue 投稿不触发自动校验与预览卡，且后续升级版本较麻烦�
     <td align="center" width="150"><a href="https://github.com/msynannan"><img src="https://avatars.githubusercontent.com/msynannan?s=128" width="58" height="58" alt="@msynannan"/><br/><sub><b>@msynannan</b></sub></a><br/><sub>🥇 #1 · 190 分</sub></td>
     <td align="center" width="150"><a href="https://github.com/lyh4123"><img src="https://avatars.githubusercontent.com/lyh4123?s=128" width="58" height="58" alt="@lyh4123"/><br/><sub><b>@lyh4123</b></sub></a><br/><sub>🥈 #2 · 160 分</sub></td>
     <td align="center" width="150"><a href="https://github.com/dellanio"><img src="https://avatars.githubusercontent.com/dellanio?s=128" width="58" height="58" alt="@dellanio"/><br/><sub><b>@dellanio</b></sub></a><br/><sub>🥉 #3 · 128 分</sub></td>
-    <td align="center" width="150"><a href="https://github.com/kkenny0"><img src="https://avatars.githubusercontent.com/kkenny0?s=128" width="58" height="58" alt="@kkenny0"/><br/><sub><b>@kkenny0</b></sub></a><br/><sub>#4 · 125 分</sub></td>
+    <td align="center" width="150"><a href="https://github.com/kkenny0"><img src="https://avatars.githubusercontent.com/kkenny0?s=128" width="58" height="58" alt="@kkenny0"/><br/><sub><b>@kkenny0</b></sub></a><br/><sub>#4 · 126 分</sub></td>
   </tr>
 </table>
 
-| 排名 | 创作者 | 主题 | 安装 | 积分 | 代表作 |
-| :--- | :--- | :---: | :---: | :---: | :--- |
-| 1 | [@msynannan](https://github.com/msynannan) | 1 | 12 | 190 | `forest-calico` |
-| 2 | [@lyh4123](https://github.com/lyh4123) | 1 | 0 | 160 | `dragon-palace-azure` |
-| 3 | [@dellanio](https://github.com/dellanio) | 1 | 3 | 128 | `spacetime` |
-| 4 | [@kkenny0](https://github.com/kkenny0) | 1 | 0 | 125 | `kami-theme` |
+| 排名 | 创作者 | 主题 | 安装 | 点赞 | 积分 | 代表作 |
+| :--- | :--- | :---: | :---: | :---: | :---: | :--- |
+| 1 | [@msynannan](https://github.com/msynannan) | 1 | 12 | 6 | 190 | `forest-calico` |
+| 2 | [@lyh4123](https://github.com/lyh4123) | 1 | 0 | 0 | 160 | `dragon-palace-azure` |
+| 3 | [@dellanio](https://github.com/dellanio) | 1 | 3 | 0 | 128 | `spacetime` |
+| 4 | [@kkenny0](https://github.com/kkenny0) | 1 | 1 | 0 | 126 | `kami-theme` |
 
 ### 维护者
 
