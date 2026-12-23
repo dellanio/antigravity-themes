@@ -104,16 +104,16 @@ function renderCreatorWall(contributors, lang, submitUrl, siteUrl = DEFAULT_SITE
     lines.push('');
     // 社区创作者排行榜明细表（Top 10）
     if (lang === 'zh') {
-      lines.push('| 排名 | 创作者 | 主题 | 安装 | 积分 | 代表作 |');
-      lines.push('| :--- | :--- | :---: | :---: | :---: | :--- |');
+      lines.push('| 排名 | 创作者 | 主题 | 安装 | 点赞 | 积分 | 代表作 |');
+      lines.push('| :--- | :--- | :---: | :---: | :---: | :---: | :--- |');
     } else {
-      lines.push('| Rank | Creator | Themes | Installs | Score | Highlights |');
-      lines.push('| :--- | :--- | :---: | :---: | :---: | :--- |');
+      lines.push('| Rank | Creator | Themes | Installs | Likes | Score | Highlights |');
+      lines.push('| :--- | :--- | :---: | :---: | :---: | :---: | :--- |');
     }
     for (const c of visibleCommunity) {
       const topIds = (c.themes || []).slice(0, 3).map((id) => `\`${id.replace(/-[0-9a-f]{8}$/i, '')}\``).join(', ');
       lines.push(
-        `| ${c.community_rank} | ${authorLabel(c)} | ${c.theme_count} | ${formatCount(c.downloads)} | ${formatCount(c.score)} | ${topIds} |`,
+        `| ${c.community_rank} | ${authorLabel(c)} | ${c.theme_count} | ${formatCount(c.downloads)} | ${formatCount(c.likes)} | ${formatCount(c.score)} | ${topIds} |`,
       );
     }
     if (community.length > README_CREATOR_LIMIT) {
@@ -169,12 +169,12 @@ function renderHotRanking(themes, lang) {
     return themePublishedMs(b) - themePublishedMs(a) || a.slug.localeCompare(b.slug);
   });
   const lines = [
-    lang === 'zh' ? '| # | 主题 | 安装 |' : '| # | Theme | Installs |',
-    '| :---: | :--- | ---: |',
+    lang === 'zh' ? '| # | 主题 | 安装 | 点赞 |' : '| # | Theme | Installs | Likes |',
+    '| :---: | :--- | ---: | ---: |',
   ];
   ranked.slice(0, 5).forEach((t, idx) => {
     const title = escapeMd(lang === 'zh' && t.display_name_zh ? t.display_name_zh : t.display_name);
-    lines.push(`| ${idx + 1} | [${title}](${t.archive_path}) | ${formatCount(t.downloads)} |`);
+    lines.push(`| ${idx + 1} | [${title}](${t.archive_path}) | ${formatCount(t.downloads)} | ${formatCount(t.likes)} |`);
   });
   return lines.join('\n');
 }

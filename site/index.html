@@ -1535,6 +1535,8 @@
         loadMore: (left) => `Load more (${left} remaining)`,
         petMeta: 'Composer pet',
         installs: (n) => `${n} installs`,
+        likes: (n) => `${n} likes`,
+        favorites: (n) => `${n} saves`,
         creatorsTitle: 'Creators',
         creatorsSub: 'Click a creator to view their themes in the gallery above.',
         creatorOfficial: 'Maintainer',
@@ -1598,6 +1600,8 @@
         loadMore: (left) => `加载更多（还有 ${left} 套）`,
         petMeta: '含互动宠物',
         installs: (n) => `${n} 次安装`,
+        likes: (n) => `${n} 赞`,
+        favorites: (n) => `${n} 收藏`,
         creatorsTitle: '创作者',
         creatorsSub: '点击任意创作者，可直接在上方主题广场筛选 TA 的全部作品。',
         creatorOfficial: '维护者',
@@ -1945,6 +1949,12 @@
         if ((th.downloads || 0) > 0) {
           metaParts.push(`<span>${escapeHtml(t.installs(th.downloads))}</span>`);
         }
+        if ((th.likes || 0) > 0) {
+          metaParts.push(`<span>${escapeHtml(t.likes(th.likes))}</span>`);
+        }
+        if ((th.favorites || 0) > 0) {
+          metaParts.push(`<span>${escapeHtml(t.favorites(th.favorites))}</span>`);
+        }
 
         return `
           <button type="button" class="theme-card" data-uid="${escapeHtml(th.uid)}">
@@ -2170,7 +2180,10 @@
 
       const handle = theme.author?.github || theme.author_key || '';
       const authorDisplay = theme.author?.github ? `@${theme.author.github}` : (theme.author?.name || 'Community');
-      $('detailMetaLine').innerHTML = `${escapeHtml(t.byAuthor)} <button type="button" class="detail-author-btn" id="detailAuthorBtn">${escapeHtml(authorDisplay)}</button> · ${escapeHtml(t.installs(theme.downloads || 0))}`;
+      const detailStats = [t.installs(theme.downloads || 0)];
+      if ((theme.likes || 0) > 0) detailStats.push(t.likes(theme.likes));
+      if ((theme.favorites || 0) > 0) detailStats.push(t.favorites(theme.favorites));
+      $('detailMetaLine').innerHTML = `${escapeHtml(t.byAuthor)} <button type="button" class="detail-author-btn" id="detailAuthorBtn">${escapeHtml(authorDisplay)}</button> · ${escapeHtml(detailStats.join(' · '))}`;
       $('detailAuthorBtn').addEventListener('click', () => filterByAuthor(handle));
 
       const cleanTags = (theme.tags || []).filter((tg) => !NOISE_TAGS.has(String(tg).toLowerCase()));
@@ -2402,11 +2415,104 @@
       copyText(`shasum -a 256 ${theme.id}.agtheme`, I18N[state.lang].copiedVerify);
     });
 
+    const STUDIO_STATS_URL = 'https://studio.agycockpit.com/api/v1/themes/stats';
+
+    function applyLiveStudioStats(payload) {
+      if (!payload || typeof payload !== 'object') return false;
+      const themesMap = payload.themes && typeof payload.themes === 'object' ? payload.themes : null;
+      const recentMap = payload.recent_installs && typeof payload.recent_installs === 'object' ? payload.recent_installs : null;
+      const reactionsMap = payload.reactions && typeof payload.reactions === 'object' ? payload.reactions : null;
+      if (!themesMap && !reactionsMap) return false;
+
+      for (const th of state.themes) {
+        const uid = String(th.uid || '').trim().toLowerCase();
+        if (!uid) continue;
+        if (themesMap) th.downloads = Math.max(0, Math.round(Number(themesMap[uid] || 0)));
+        if (recentMap) th.recent_downloads = Math.max(0, Math.round(Number(recentMap[uid] || 0)));
+        if (reactionsMap) {
+          const r = reactionsMap[uid];
+          th.likes = Math.max(0, Math.round(Number(r?.likes || 0)));
+          th.favorites = Math.max(0, Math.round(Number(r?.favorites || 0)));
+        }
+      }
+
+      const prevMeta = new Map(state.contributors.map((c) => [String(c.id || '').toLowerCase(), c]));
+      const buckets = new Map();
+      for (const th of state.themes) {
+        const key = String(th.author_key || th.author?.github || th.author?.name || 'community').toLowerCase();
+        let b = buckets.get(key);
+        if (!b) {
+          const prev = prevMeta.get(key);
+          b = {
+            id: key,
+            name: th.author?.name || prev?.name || 'Community',
+            github: th.author?.github || prev?.github || '',
+            url: th.author?.url || prev?.url || '',
+            avatar_url: th.author?.avatar || prev?.avatar_url || '',
+            is_official: isOfficialTheme(th) || Boolean(prev?.is_official),
+            theme_count: 0, dual: 0, pet: 0, downloads: 0, likes: 0, favorites: 0, themes: [],
+          };
+          buckets.set(key, b);
+        }
+        b.theme_count += 1;
+        if (th.has_light && th.has_dark) b.dual += 1;
+        if (th.has_composer_pet) b.pet += 1;
+        b.downloads += Number(th.downloads || 0);
+        b.likes += Number(th.likes || 0);
+        b.favorites += Number(th.favorites || 0);
+        b.themes.push(th.id);
+      }
+      const nextContributors = Array.from(buckets.values()).map((b) => ({
+        rank: 0,
+        community_rank: 0,
+        is_official: b.is_official,
+        id: b.id,
+        name: b.name,
+        github: b.github,
+        url: b.url,
+        avatar_url: b.avatar_url,
+        theme_count: b.theme_count,
+        downloads: b.downloads,
+        likes: b.likes,
+        favorites: b.favorites,
+        score: b.theme_count * 100 + b.dual * 25 + b.pet * 35 + b.downloads + b.likes * 3 + b.favorites * 2,
+        themes: b.themes,
+      }));
+      nextContributors.sort((a, b) =>
+        (b.score - a.score) || (b.downloads - a.downloads) || (b.likes - a.likes) || (b.theme_count - a.theme_count) || a.name.localeCompare(b.name),
+      );
+      let communityCursor = 0;
+      nextContributors.forEach((c, idx) => {
+        c.rank = idx + 1;
+        if (!c.is_official) {
+          communityCursor += 1;
+          c.community_rank = communityCursor;
+        }
+      });
+      state.contributors = nextContributors;
+      return true;
+    }
+
+    async function fetchLiveStudioStats() {
+      const controller = new AbortController();
+      const timer = setTimeout(() => controller.abort(), 2500);
+      try {
+        const res = await fetch(STUDIO_STATS_URL, { signal: controller.signal });
+        if (!res.ok) return null;
+        return await res.json();
+      } catch {
+        return null;
+      } finally {
+        clearTimeout(timer);
+      }
+    }
+
     async function init() {
       const pre = parseHashParts();
       if (pre.mode) state.mode = pre.mode;
       if (pre.scene) state.scene = pre.scene;
       applyLocaleStatic();
+      const liveStatsPromise = fetchLiveStudioStats();
       const reg = await fetchJsonc('./registry.json');
       state.themes = (reg.themes || []).map((th, idx) => ({ ...th, _index: idx }));
       state.contributors = reg.contributors || [];
@@ -2415,6 +2521,13 @@
       renderGallery();
       renderCreators();
       handleHashRoute(true);
+
+      const liveStats = await liveStatsPromise;
+      if (applyLiveStudioStats(liveStats)) {
+        renderGallery();
+        renderCreators();
+        if (state.activeUid) renderPreviewModal();
+      }
     }
 
     init().catch((err) => {

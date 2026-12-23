@@ -36,7 +36,6 @@ const REPO_SLUG = 'yuzhiqiang1993/antigravity-themes';
 const REPO_URL = `https://github.com/${REPO_SLUG}`;
 const SITE_URL = 'https://yuzhiqiang1993.github.io/antigravity-themes/';
 const SUBMIT_URL = `${REPO_URL}/blob/main/CONTRIBUTING.md`;
-const JSDELIVR_STATS_URL = `https://data.jsdelivr.com/v1/stats/packages/gh/${REPO_SLUG}@main/files?period=year`;
 const STUDIO_STATS_URL = process.env.ANTIGRAVITY_STUDIO_STATS_URL || 'https://studio.agycockpit.com/api/v1/themes/stats';
 
 const CHECK_ONLY = process.argv.includes('--check');
@@ -977,39 +976,10 @@ function discoverThemeCandidates() {
   return candidates;
 }
 
-async function fetchJsDelivrDownloads() {
-  const map = new Map();
-  if (SKIP_STATS) return map;
-  const controller = new AbortController();
-  const timer = setTimeout(() => controller.abort(), 5000);
-  try {
-    const resp = await fetch(JSDELIVR_STATS_URL, {
-      signal: controller.signal,
-      headers: { 'User-Agent': 'antigravity-themes-registry-builder' },
-    });
-    if (!resp.ok) return map;
-    const rows = await resp.json();
-    if (!Array.isArray(rows)) return map;
-    for (const row of rows) {
-      const name = String(row?.name || '');
-      const m = name.match(/^\/?dist\/([a-z0-9-]+)\.agtheme$/i);
-      const total = Number(row?.hits?.total || 0);
-      if (m && Number.isFinite(total) && total > 0) {
-        map.set(m[1].toLowerCase(), Math.round(total));
-      }
-    }
-  } catch {
-    // 统计接口不可达时静默降级为 0，不阻断索引生成
-  } finally {
-    clearTimeout(timer);
-  }
-  return map;
-}
-
 async function fetchStudioThemeStats() {
-  const empty = { themes: new Map(), recentInstalls: new Map(), reactions: new Map() };
+  const result = { ok: false, themes: new Map(), recentInstalls: new Map(), reactions: new Map() };
   if (SKIP_STATS || !STUDIO_STATS_URL || ['off', 'none', 'false', '0'].includes(STUDIO_STATS_URL.toLowerCase())) {
-    return empty;
+    return result;
   }
   const controller = new AbortController();
   const timer = setTimeout(() => controller.abort(), 5000);
@@ -1018,8 +988,9 @@ async function fetchStudioThemeStats() {
       signal: controller.signal,
       headers: { 'User-Agent': 'antigravity-themes-registry-builder' },
     });
-    if (!resp.ok) return empty;
+    if (!resp.ok) return result;
     const payload = await resp.json();
+    if (!payload || typeof payload !== 'object') return result;
     const fillCountMap = (rows, target) => {
       if (!rows || typeof rows !== 'object') return;
       for (const [uid, count] of Object.entries(rows)) {
@@ -1029,26 +1000,27 @@ async function fetchStudioThemeStats() {
         }
       }
     };
-    fillCountMap(payload?.themes, empty.themes);
-    fillCountMap(payload?.recent_installs, empty.recentInstalls);
+    fillCountMap(payload?.themes, result.themes);
+    fillCountMap(payload?.recent_installs, result.recentInstalls);
     if (payload?.reactions && typeof payload.reactions === 'object') {
       for (const [uid, row] of Object.entries(payload.reactions)) {
         const likes = Math.max(0, Math.round(Number(row?.likes || 0)));
         const favorites = Math.max(0, Math.round(Number(row?.favorites || 0)));
         if (likes > 0 || favorites > 0) {
-          empty.reactions.set(String(uid).trim().toLowerCase(), { likes, favorites });
+          result.reactions.set(String(uid).trim().toLowerCase(), { likes, favorites });
         }
       }
     }
+    result.ok = true;
   } catch {
     // 实时统计接口不可达时静默降级，不阻断索引构建
   } finally {
     clearTimeout(timer);
   }
-  return empty;
+  return result;
 }
 
-function readExistingRegistryTimestamps() {
+function readExistingRegistryMeta() {
   const out = new Map();
   if (!fs.existsSync(REGISTRY_PATH)) return out;
   try {
@@ -1059,6 +1031,10 @@ function readExistingRegistryTimestamps() {
       out.set(uid, {
         publishedAt: normalizeIsoTimestamp(row?.published_at),
         updatedAt: normalizeIsoTimestamp(row?.updated_at),
+        downloads: Math.max(0, Math.round(Number(row?.downloads || 0))),
+        recentDownloads: Math.max(0, Math.round(Number(row?.recent_downloads || 0))),
+        likes: Math.max(0, Math.round(Number(row?.likes || 0))),
+        favorites: Math.max(0, Math.round(Number(row?.favorites || 0))),
       });
     }
   } catch {
@@ -1186,7 +1162,7 @@ function buildContributorsLeaderboard(themes) {
   return list;
 }
 
-function parseThemeCandidate(candidate, downloadStats, studioStats, existingTimestamps, fallbackNowIso) {
+function parseThemeCandidate(candidate, studioStats, existingMeta, fallbackNowIso) {
   const { packDir, sourcePath, slug, dirAuthor, isLegacyFlat } = candidate;
   const errors = [];
   if (isLegacyFlat || !dirAuthor) {
@@ -1409,19 +1385,21 @@ function parseThemeCandidate(candidate, downloadStats, studioStats, existingTime
       ? manifest.repository
       : manifest.repository?.url || REPO_URL;
 
-  const currentDl = downloadStats.get(identity.installId.toLowerCase()) || 0;
-  const legacyDl =
-    identity.legacyId && identity.legacyId.toLowerCase() !== identity.installId.toLowerCase()
-      ? downloadStats.get(identity.legacyId.toLowerCase()) || 0
-      : 0;
   const uidLower = identity.uid.toLowerCase();
-  const studioDl = studioStats.themes.get(uidLower) || 0;
-  const downloads = Math.max(currentDl + legacyDl, studioDl);
-  const recentDownloads = studioStats.recentInstalls.get(uidLower) || 0;
-  const react = studioStats.reactions.get(uidLower) || { likes: 0, favorites: 0 };
+  const prevMeta = existingMeta.get(uidLower);
+  // 统计口径统一以 Studio 服务端去重数据为准；仅在服务端不可达时沿用现有 registry.json 数值避免清零。
+  const downloads = studioStats.ok
+    ? (studioStats.themes.get(uidLower) || 0)
+    : (prevMeta?.downloads || 0);
+  const recentDownloads = studioStats.ok
+    ? (studioStats.recentInstalls.get(uidLower) || 0)
+    : (prevMeta?.recentDownloads || 0);
+  const react = studioStats.ok
+    ? (studioStats.reactions.get(uidLower) || { likes: 0, favorites: 0 })
+    : { likes: prevMeta?.likes || 0, favorites: prevMeta?.favorites || 0 };
   const { publishedAt, updatedAt } = resolveThemeTimestamps(
     sourcePath,
-    existingTimestamps.get(uidLower),
+    prevMeta,
     fallbackNowIso,
   );
 
@@ -1685,10 +1663,7 @@ async function main() {
     console.error('Missing themes/ directory');
     process.exit(1);
   }
-  const [downloadStats, studioStats] = await Promise.all([
-    fetchJsDelivrDownloads(),
-    fetchStudioThemeStats(),
-  ]);
+  const studioStats = await fetchStudioThemeStats();
   const candidates = discoverThemeCandidates();
 
   const parsedPacks = [];
@@ -1725,10 +1700,10 @@ async function main() {
     process.exit(1);
   };
 
-  const existingTimestamps = readExistingRegistryTimestamps();
+  const existingMeta = readExistingRegistryMeta();
   const fallbackNowIso = new Date().toISOString();
   for (const candidate of candidates) {
-    const res = parseThemeCandidate(candidate, downloadStats, studioStats, existingTimestamps, fallbackNowIso);
+    const res = parseThemeCandidate(candidate, studioStats, existingMeta, fallbackNowIso);
     if (res.errors.length > 0) {
       hasFailure = true;
       failureEntries.push({ sourcePath: candidate.sourcePath, errors: res.errors });
