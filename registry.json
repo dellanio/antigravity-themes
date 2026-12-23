@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-23T15:18:49.608Z",
+  "generated_at": "2026-12-23T16:04:08.620Z",
   "repository": "https://github.com/yuzhiqiang1993/antigravity-themes",
   "available_locales": [
     "zh-CN"
@@ -64,10 +64,10 @@
       "url": "https://github.com/lyh4123",
       "avatar_url": "https://avatars.githubusercontent.com/lyh4123?s=64",
       "theme_count": 1,
-      "downloads": 0,
+      "downloads": 1,
       "likes": 0,
       "favorites": 0,
-      "score": 160,
+      "score": 161,
       "themes": [
         "dragon-palace-azure-629003d8"
       ]
@@ -1405,7 +1405,8 @@
       "archive_path": "dist/dragon-palace-azure-629003d8.agtheme",
       "sha256": "a5a7c979fc031b691a494869231eb39afb9364d7b533d52237ae33f8055915ac",
       "size_bytes": 216840,
-      "downloads": 0,
+      "downloads": 1,
+      "recent_downloads": 1,
       "published_at": "2026-12-23T13:37:28.000Z",
       "updated_at": "2026-12-23T13:37:28.000Z",
       "variants": [

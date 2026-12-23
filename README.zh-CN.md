@@ -163,7 +163,7 @@ Issue 投稿不触发自动校验与预览卡，且后续升级版本较麻烦�
 <table>
   <tr>
     <td align="center" width="150"><a href="https://github.com/msynannan"><img src="https://avatars.githubusercontent.com/msynannan?s=128" width="58" height="58" alt="@msynannan"/><br/><sub><b>@msynannan</b></sub></a><br/><sub>🥇 #1 · 190 分</sub></td>
-    <td align="center" width="150"><a href="https://github.com/lyh4123"><img src="https://avatars.githubusercontent.com/lyh4123?s=128" width="58" height="58" alt="@lyh4123"/><br/><sub><b>@lyh4123</b></sub></a><br/><sub>🥈 #2 · 160 分</sub></td>
+    <td align="center" width="150"><a href="https://github.com/lyh4123"><img src="https://avatars.githubusercontent.com/lyh4123?s=128" width="58" height="58" alt="@lyh4123"/><br/><sub><b>@lyh4123</b></sub></a><br/><sub>🥈 #2 · 161 分</sub></td>
     <td align="center" width="150"><a href="https://github.com/dellanio"><img src="https://avatars.githubusercontent.com/dellanio?s=128" width="58" height="58" alt="@dellanio"/><br/><sub><b>@dellanio</b></sub></a><br/><sub>🥉 #3 · 128 分</sub></td>
     <td align="center" width="150"><a href="https://github.com/kkenny0"><img src="https://avatars.githubusercontent.com/kkenny0?s=128" width="58" height="58" alt="@kkenny0"/><br/><sub><b>@kkenny0</b></sub></a><br/><sub>#4 · 126 分</sub></td>
   </tr>
@@ -172,7 +172,7 @@ Issue 投稿不触发自动校验与预览卡，且后续升级版本较麻烦�
 | 排名 | 创作者 | 主题 | 安装 | 点赞 | 积分 | 代表作 |
 | :--- | :--- | :---: | :---: | :---: | :---: | :--- |
 | 1 | [@msynannan](https://github.com/msynannan) | 1 | 12 | 6 | 190 | `forest-calico` |
-| 2 | [@lyh4123](https://github.com/lyh4123) | 1 | 0 | 0 | 160 | `dragon-palace-azure` |
+| 2 | [@lyh4123](https://github.com/lyh4123) | 1 | 1 | 0 | 161 | `dragon-palace-azure` |
 | 3 | [@dellanio](https://github.com/dellanio) | 1 | 3 | 0 | 128 | `spacetime` |
 | 4 | [@kkenny0](https://github.com/kkenny0) | 1 | 1 | 0 | 126 | `kami-theme` |
 
