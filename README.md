@@ -133,7 +133,7 @@ Featuring 6 of **18** dual-mode themes · **[Browse, filter & live-preview all 1
 
 <table>
   <tr>
-    <td width="50%" valign="top"><a href="https://yuzhiqiang1993.github.io/antigravity-themes/#yuzhiqiang1993/antigravity-studio"><img src="themes/yuzhiqiang1993/antigravity-studio/assets/home-light.svg" width="420" alt="Octo’s on Break"/></a><br/><strong><a href="themes/yuzhiqiang1993/antigravity-studio">Octo’s on Break</a></strong> · Light & Dark · Sprite<br/>I went to check on the build and ended up watching Octo swim three laps.<br/><a href="https://yuzhiqiang1993.github.io/antigravity-themes/#yuzhiqiang1993/antigravity-studio">Live preview</a> · <a href="dist/antigravity-studio-4a215d63.agtheme">Download v1.2.6</a> · <a href="https://github.com/yuzhiqiang1993">@yuzhiqiang1993</a></td>
+    <td width="50%" valign="top"><a href="https://yuzhiqiang1993.github.io/antigravity-themes/#yuzhiqiang1993/dev-evolution"><img src="themes/yuzhiqiang1993/dev-evolution/assets/home-light.en.svg" width="420" alt="Dev Evolution"/></a><br/><strong><a href="themes/yuzhiqiang1993/dev-evolution">Dev Evolution</a></strong> · Light & Dark · Sprite<br/>The PM changes the specs on your left. QA files bugs on your right. From rookie to pro, you gain skills and lose hair.<br/><a href="https://yuzhiqiang1993.github.io/antigravity-themes/#yuzhiqiang1993/dev-evolution">Live preview</a> · <a href="dist/dev-evolution-972f8faf.agtheme">Download v1.0.9</a> · <a href="https://github.com/yuzhiqiang1993">@yuzhiqiang1993</a></td>
     <td width="50%" valign="top"><a href="https://yuzhiqiang1993.github.io/antigravity-themes/#msynannan/neon-night-city"><img src="themes/msynannan/neon-night-city/assets/home-light.svg" width="420" alt="Neon Night City"/></a><br/><strong><a href="themes/msynannan/neon-night-city">Neon Night City</a></strong> · Light & Dark · Sprite<br/>Neon rainy rooftops and lunar cliffs with a 3-stage pixel crew: dual-gunner, monowire netrunner, and cyber sprinter.<br/><a href="https://yuzhiqiang1993.github.io/antigravity-themes/#msynannan/neon-night-city">Live preview</a> · <a href="dist/neon-night-city-8b53c14a.agtheme">Download v1.0.0</a> · <a href="https://github.com/msynannan">@msynannan</a></td>
   </tr>
   <tr>
@@ -142,7 +142,7 @@ Featuring 6 of **18** dual-mode themes · **[Browse, filter & live-preview all 1
   </tr>
   <tr>
     <td width="50%" valign="top"><a href="https://yuzhiqiang1993.github.io/antigravity-themes/#lyh4123/dragon-palace-azure"><img src="themes/lyh4123/dragon-palace-azure/assets/home-light.jpg" width="420" alt="Dragon Palace Azure"/></a><br/><strong><a href="themes/lyh4123/dragon-palace-azure">Dragon Palace Azure</a></strong> · Light & Dark · Sprite<br/>Sunlit jade eaves and moonlit abyss frame a serene undersea dragon palace while a chubby chibi azure dragon evolves through three stages—from hatchling to royal dragon lord—as your conversation grows.<br/><a href="https://yuzhiqiang1993.github.io/antigravity-themes/#lyh4123/dragon-palace-azure">Live preview</a> · <a href="dist/dragon-palace-azure-629003d8.agtheme">Download v1.1.0</a> · <a href="https://github.com/lyh4123">@lyh4123</a></td>
-    <td width="50%" valign="top"><a href="https://yuzhiqiang1993.github.io/antigravity-themes/#yuzhiqiang1993/dev-evolution"><img src="themes/yuzhiqiang1993/dev-evolution/assets/home-light.svg" width="420" alt="Dev Evolution"/></a><br/><strong><a href="themes/yuzhiqiang1993/dev-evolution">Dev Evolution</a></strong> · Light & Dark · Sprite<br/>The PM changes the specs on your left. QA files bugs on your right. From rookie to pro, you gain skills and lose hair.<br/><a href="https://yuzhiqiang1993.github.io/antigravity-themes/#yuzhiqiang1993/dev-evolution">Live preview</a> · <a href="dist/dev-evolution-972f8faf.agtheme">Download v1.0.8</a> · <a href="https://github.com/yuzhiqiang1993">@yuzhiqiang1993</a></td>
+    <td width="50%" valign="top"><a href="https://yuzhiqiang1993.github.io/antigravity-themes/#yuzhiqiang1993/antigravity-studio"><img src="themes/yuzhiqiang1993/antigravity-studio/assets/home-light.svg" width="420" alt="Octo’s on Break"/></a><br/><strong><a href="themes/yuzhiqiang1993/antigravity-studio">Octo’s on Break</a></strong> · Light & Dark · Sprite<br/>I went to check on the build and ended up watching Octo swim three laps.<br/><a href="https://yuzhiqiang1993.github.io/antigravity-themes/#yuzhiqiang1993/antigravity-studio">Live preview</a> · <a href="dist/antigravity-studio-4a215d63.agtheme">Download v1.2.6</a> · <a href="https://github.com/yuzhiqiang1993">@yuzhiqiang1993</a></td>
   </tr>
 </table>
 
@@ -174,9 +174,9 @@ Issue submissions skip automated CI checks and preview cards. Only if you cannot
 <!-- AUTO:HOT_EN:START -->
 | # | Theme | Installs | Likes |
 | :---: | :--- | ---: | ---: |
-| 1 | [Octo’s on Break](dist/antigravity-studio-4a215d63.agtheme) | 20 | 4 |
-| 2 | [Forest Calico](dist/forest-calico-c9be0801.agtheme) | 13 | 6 |
-| 3 | [Dev Evolution](dist/dev-evolution-972f8faf.agtheme) | 6 | 2 |
+| 1 | [Octo’s on Break](dist/antigravity-studio-4a215d63.agtheme) | 20 | 5 |
+| 2 | [Forest Calico](dist/forest-calico-c9be0801.agtheme) | 14 | 7 |
+| 3 | [Dev Evolution](dist/dev-evolution-972f8faf.agtheme) | 7 | 2 |
 | 4 | [Shiba on Duty](dist/shiba-on-duty-24370ed5.agtheme) | 4 | 2 |
 | 5 | [Sakura Washi](dist/sakura-washi-ca7795f4.agtheme) | 7 | 0 |
 <!-- AUTO:HOT_EN:END -->
@@ -186,7 +186,7 @@ Issue submissions skip automated CI checks and preview cards. Only if you cannot
 <!-- AUTO:CREATORS_EN:START -->
 <table>
   <tr>
-    <td align="center" width="150"><a href="https://github.com/msynannan"><img src="https://avatars.githubusercontent.com/msynannan?s=128" width="58" height="58" alt="@msynannan"/><br/><sub><b>@msynannan</b></sub></a><br/><sub>🥇 #1 · 351 pts</sub></td>
+    <td align="center" width="150"><a href="https://github.com/msynannan"><img src="https://avatars.githubusercontent.com/msynannan?s=128" width="58" height="58" alt="@msynannan"/><br/><sub><b>@msynannan</b></sub></a><br/><sub>🥇 #1 · 357 pts</sub></td>
     <td align="center" width="150"><a href="https://github.com/lyh4123"><img src="https://avatars.githubusercontent.com/lyh4123?s=128" width="58" height="58" alt="@lyh4123"/><br/><sub><b>@lyh4123</b></sub></a><br/><sub>🥈 #2 · 169 pts</sub></td>
     <td align="center" width="150"><a href="https://github.com/dellanio"><img src="https://avatars.githubusercontent.com/dellanio?s=128" width="58" height="58" alt="@dellanio"/><br/><sub><b>@dellanio</b></sub></a><br/><sub>🥉 #3 · 129 pts</sub></td>
     <td align="center" width="150"><a href="https://github.com/kkenny0"><img src="https://avatars.githubusercontent.com/kkenny0?s=128" width="58" height="58" alt="@kkenny0"/><br/><sub><b>@kkenny0</b></sub></a><br/><sub>#4 · 127 pts</sub></td>
@@ -195,7 +195,7 @@ Issue submissions skip automated CI checks and preview cards. Only if you cannot
 
 | Rank | Creator | Themes | Installs | Likes | Score | Highlights |
 | :--- | :--- | :---: | :---: | :---: | :---: | :--- |
-| 1 | [@msynannan](https://github.com/msynannan) | 2 | 13 | 6 | 351 | `forest-calico`, `neon-night-city` |
+| 1 | [@msynannan](https://github.com/msynannan) | 2 | 14 | 7 | 357 | `forest-calico`, `neon-night-city` |
 | 2 | [@lyh4123](https://github.com/lyh4123) | 1 | 3 | 2 | 169 | `dragon-palace-azure` |
 | 3 | [@dellanio](https://github.com/dellanio) | 1 | 4 | 0 | 129 | `spacetime` |
 | 4 | [@kkenny0](https://github.com/kkenny0) | 1 | 2 | 0 | 127 | `kami-theme` |

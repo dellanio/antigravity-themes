@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-24T07:58:54.370Z",
+  "generated_at": "2026-12-24T11:52:38.241Z",
   "repository": "https://github.com/yuzhiqiang1993/antigravity-themes",
   "available_locales": [
     "zh-CN"
@@ -16,10 +16,10 @@
       "url": "https://github.com/yuzhiqiang1993",
       "avatar_url": "https://avatars.githubusercontent.com/yuzhiqiang1993?s=64",
       "theme_count": 13,
-      "downloads": 63,
-      "likes": 8,
+      "downloads": 64,
+      "likes": 9,
       "favorites": 5,
-      "score": 1827,
+      "score": 1831,
       "themes": [
         "antigravity-studio-4a215d63",
         "sakura-washi-ca7795f4",
@@ -46,10 +46,10 @@
       "url": "https://github.com/msynannan",
       "avatar_url": "https://avatars.githubusercontent.com/msynannan?s=64",
       "theme_count": 2,
-      "downloads": 13,
-      "likes": 6,
-      "favorites": 0,
-      "score": 351,
+      "downloads": 14,
+      "likes": 7,
+      "favorites": 1,
+      "score": 357,
       "themes": [
         "forest-calico-c9be0801",
         "neon-night-city-8b53c14a"
@@ -174,7 +174,7 @@
       "size_bytes": 127759,
       "downloads": 20,
       "recent_downloads": 20,
-      "likes": 4,
+      "likes": 5,
       "favorites": 1,
       "published_at": "2026-12-21T01:24:23.000Z",
       "updated_at": "2026-12-22T05:45:21.000Z",
@@ -1504,9 +1504,10 @@
       "archive_path": "dist/forest-calico-c9be0801.agtheme",
       "sha256": "7ea18607dbf4d81dd6fe8e6689e5ead77084a6d7e5977da9032b28f7f33c2f15",
       "size_bytes": 304141,
-      "downloads": 13,
-      "recent_downloads": 13,
-      "likes": 6,
+      "downloads": 14,
+      "recent_downloads": 14,
+      "likes": 7,
+      "favorites": 1,
       "published_at": "2026-12-21T12:43:32.000Z",
       "updated_at": "2026-12-24T03:24:59.000Z",
       "variants": [
@@ -1654,6 +1655,16 @@
           "labels": {
             "dark": "Dev Evolution",
             "light": "Dev Evolution"
+          },
+          "wallpapers": {
+            "dark": {
+              "chat": "assets/chat-dark.en.svg",
+              "home": "assets/home-dark.en.svg"
+            },
+            "light": {
+              "chat": "assets/chat-light.en.svg",
+              "home": "assets/home-light.en.svg"
+            }
           }
         },
         "zh-CN": {
@@ -1662,10 +1673,20 @@
           "labels": {
             "dark": "码农进化论",
             "light": "码农进化论"
+          },
+          "wallpapers": {
+            "dark": {
+              "chat": "assets/chat-dark.svg",
+              "home": "assets/home-dark.svg"
+            },
+            "light": {
+              "chat": "assets/chat-light.svg",
+              "home": "assets/home-light.svg"
+            }
           }
         }
       },
-      "version": "1.0.8",
+      "version": "1.0.9",
       "author": {
         "name": "yuzhiqiang1993",
         "url": "https://github.com/yuzhiqiang1993",
@@ -1687,22 +1708,22 @@
       "has_dark": true,
       "has_wallpaper": true,
       "has_composer_pet": true,
-      "cover_path": "themes/yuzhiqiang1993/dev-evolution/assets/home-light.svg",
+      "cover_path": "themes/yuzhiqiang1993/dev-evolution/assets/home-light.auto.svg",
       "cover_rendering": "auto",
       "cover_background": "#ffffff",
-      "cover_light_path": "themes/yuzhiqiang1993/dev-evolution/assets/home-light.svg",
+      "cover_light_path": "themes/yuzhiqiang1993/dev-evolution/assets/home-light.auto.svg",
       "cover_light_background": "#ffffff",
-      "cover_dark_path": "themes/yuzhiqiang1993/dev-evolution/assets/home-dark.svg",
+      "cover_dark_path": "themes/yuzhiqiang1993/dev-evolution/assets/home-dark.auto.svg",
       "cover_dark_background": "#16181d",
       "archive_path": "dist/dev-evolution-972f8faf.agtheme",
-      "sha256": "ce53413a6357f421e7543b64ba53583ddf7ed041786ff2549b7932b885f0917c",
-      "size_bytes": 596322,
-      "downloads": 6,
-      "recent_downloads": 6,
+      "sha256": "973c5fc0d358b86e136b98b244324438e96839aa00ec1bbfaf66bac4140d4c00",
+      "size_bytes": 745061,
+      "downloads": 7,
+      "recent_downloads": 7,
       "likes": 2,
       "favorites": 2,
       "published_at": "2026-12-22T08:28:58.000Z",
-      "updated_at": "2026-12-24T07:54:26.000Z",
+      "updated_at": "2026-12-24T11:52:20.000Z",
       "variants": [
         {
           "id": "dev-evolution-dark-972f8faf",

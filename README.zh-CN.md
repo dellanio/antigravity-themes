@@ -133,7 +133,7 @@ https://github.com/user-attachments/assets/bcd7dd99-fa3d-4079-85f9-09326bc74687
 
 <table>
   <tr>
-    <td width="50%" valign="top"><a href="https://yuzhiqiang1993.github.io/antigravity-themes/#yuzhiqiang1993/antigravity-studio"><img src="themes/yuzhiqiang1993/antigravity-studio/assets/home-light.svg" width="420" alt="小章爱划水"/></a><br/><strong><a href="themes/yuzhiqiang1993/antigravity-studio">小章爱划水</a></strong> · 日夜双模式 · 互动精灵<br/>本来想看看代码写完没，结果盯着输入框上那只章鱼游了三个来回。<br/><a href="https://yuzhiqiang1993.github.io/antigravity-themes/#yuzhiqiang1993/antigravity-studio">实时预览</a> · <a href="dist/antigravity-studio-4a215d63.agtheme">下载 v1.2.6</a> · <a href="https://github.com/yuzhiqiang1993">@yuzhiqiang1993</a></td>
+    <td width="50%" valign="top"><a href="https://yuzhiqiang1993.github.io/antigravity-themes/#yuzhiqiang1993/dev-evolution"><img src="themes/yuzhiqiang1993/dev-evolution/assets/home-light.svg" width="420" alt="码农进化论"/></a><br/><strong><a href="themes/yuzhiqiang1993/dev-evolution">码农进化论</a></strong> · 日夜双模式 · 互动精灵<br/>左边产品改需求，右边测试提 Bug。从初出茅庐到独当一面，技术越来越强，头发越来越少。<br/><a href="https://yuzhiqiang1993.github.io/antigravity-themes/#yuzhiqiang1993/dev-evolution">实时预览</a> · <a href="dist/dev-evolution-972f8faf.agtheme">下载 v1.0.9</a> · <a href="https://github.com/yuzhiqiang1993">@yuzhiqiang1993</a></td>
     <td width="50%" valign="top"><a href="https://yuzhiqiang1993.github.io/antigravity-themes/#msynannan/neon-night-city"><img src="themes/msynannan/neon-night-city/assets/home-light.svg" width="420" alt="霓虹夜城"/></a><br/><strong><a href="themes/msynannan/neon-night-city">霓虹夜城</a></strong> · 日夜双模式 · 互动精灵<br/>霓虹雨夜天台与白昼月面悬崖，配三阶赛博像素小队：双枪炮手、单分子线黑客与残影冲刺接力登场。<br/><a href="https://yuzhiqiang1993.github.io/antigravity-themes/#msynannan/neon-night-city">实时预览</a> · <a href="dist/neon-night-city-8b53c14a.agtheme">下载 v1.0.0</a> · <a href="https://github.com/msynannan">@msynannan</a></td>
   </tr>
   <tr>
@@ -142,7 +142,7 @@ https://github.com/user-attachments/assets/bcd7dd99-fa3d-4079-85f9-09326bc74687
   </tr>
   <tr>
     <td width="50%" valign="top"><a href="https://yuzhiqiang1993.github.io/antigravity-themes/#lyh4123/dragon-palace-azure"><img src="themes/lyh4123/dragon-palace-azure/assets/home-light.jpg" width="420" alt="龙宫小青龙"/></a><br/><strong><a href="themes/lyh4123/dragon-palace-azure">龙宫小青龙</a></strong> · 日夜双模式 · 互动精灵<br/>晨光碧瓦与月夜深澜映照海底龙宫，一只 Q 版小青龙随对话成长三阶段（幼鳞小龙 → 碧渊青龙 → 金角龙王），抱珠打盹、腾云踏浪、举爪等你确认。<br/><a href="https://yuzhiqiang1993.github.io/antigravity-themes/#lyh4123/dragon-palace-azure">实时预览</a> · <a href="dist/dragon-palace-azure-629003d8.agtheme">下载 v1.1.0</a> · <a href="https://github.com/lyh4123">@lyh4123</a></td>
-    <td width="50%" valign="top"><a href="https://yuzhiqiang1993.github.io/antigravity-themes/#yuzhiqiang1993/dev-evolution"><img src="themes/yuzhiqiang1993/dev-evolution/assets/home-light.svg" width="420" alt="码农进化论"/></a><br/><strong><a href="themes/yuzhiqiang1993/dev-evolution">码农进化论</a></strong> · 日夜双模式 · 互动精灵<br/>左边产品改需求，右边测试提 Bug。从初出茅庐到独当一面，技术越来越强，头发越来越少。<br/><a href="https://yuzhiqiang1993.github.io/antigravity-themes/#yuzhiqiang1993/dev-evolution">实时预览</a> · <a href="dist/dev-evolution-972f8faf.agtheme">下载 v1.0.8</a> · <a href="https://github.com/yuzhiqiang1993">@yuzhiqiang1993</a></td>
+    <td width="50%" valign="top"><a href="https://yuzhiqiang1993.github.io/antigravity-themes/#yuzhiqiang1993/antigravity-studio"><img src="themes/yuzhiqiang1993/antigravity-studio/assets/home-light.svg" width="420" alt="小章爱划水"/></a><br/><strong><a href="themes/yuzhiqiang1993/antigravity-studio">小章爱划水</a></strong> · 日夜双模式 · 互动精灵<br/>本来想看看代码写完没，结果盯着输入框上那只章鱼游了三个来回。<br/><a href="https://yuzhiqiang1993.github.io/antigravity-themes/#yuzhiqiang1993/antigravity-studio">实时预览</a> · <a href="dist/antigravity-studio-4a215d63.agtheme">下载 v1.2.6</a> · <a href="https://github.com/yuzhiqiang1993">@yuzhiqiang1993</a></td>
   </tr>
 </table>
 
@@ -176,9 +176,9 @@ Issue 投稿不触发自动校验与预览卡，且后续升级版本较麻烦�
 <!-- AUTO:HOT_ZH:START -->
 | # | 主题 | 安装 | 点赞 |
 | :---: | :--- | ---: | ---: |
-| 1 | [小章爱划水](dist/antigravity-studio-4a215d63.agtheme) | 20 | 4 |
-| 2 | [幽林三花](dist/forest-calico-c9be0801.agtheme) | 13 | 6 |
-| 3 | [码农进化论](dist/dev-evolution-972f8faf.agtheme) | 6 | 2 |
+| 1 | [小章爱划水](dist/antigravity-studio-4a215d63.agtheme) | 20 | 5 |
+| 2 | [幽林三花](dist/forest-calico-c9be0801.agtheme) | 14 | 7 |
+| 3 | [码农进化论](dist/dev-evolution-972f8faf.agtheme) | 7 | 2 |
 | 4 | [柴犬值班](dist/shiba-on-duty-24370ed5.agtheme) | 4 | 2 |
 | 5 | [樱雪和纸](dist/sakura-washi-ca7795f4.agtheme) | 7 | 0 |
 <!-- AUTO:HOT_ZH:END -->
@@ -190,7 +190,7 @@ Issue 投稿不触发自动校验与预览卡，且后续升级版本较麻烦�
 <!-- AUTO:CREATORS_ZH:START -->
 <table>
   <tr>
-    <td align="center" width="150"><a href="https://github.com/msynannan"><img src="https://avatars.githubusercontent.com/msynannan?s=128" width="58" height="58" alt="@msynannan"/><br/><sub><b>@msynannan</b></sub></a><br/><sub>🥇 #1 · 351 分</sub></td>
+    <td align="center" width="150"><a href="https://github.com/msynannan"><img src="https://avatars.githubusercontent.com/msynannan?s=128" width="58" height="58" alt="@msynannan"/><br/><sub><b>@msynannan</b></sub></a><br/><sub>🥇 #1 · 357 分</sub></td>
     <td align="center" width="150"><a href="https://github.com/lyh4123"><img src="https://avatars.githubusercontent.com/lyh4123?s=128" width="58" height="58" alt="@lyh4123"/><br/><sub><b>@lyh4123</b></sub></a><br/><sub>🥈 #2 · 169 分</sub></td>
     <td align="center" width="150"><a href="https://github.com/dellanio"><img src="https://avatars.githubusercontent.com/dellanio?s=128" width="58" height="58" alt="@dellanio"/><br/><sub><b>@dellanio</b></sub></a><br/><sub>🥉 #3 · 129 分</sub></td>
     <td align="center" width="150"><a href="https://github.com/kkenny0"><img src="https://avatars.githubusercontent.com/kkenny0?s=128" width="58" height="58" alt="@kkenny0"/><br/><sub><b>@kkenny0</b></sub></a><br/><sub>#4 · 127 分</sub></td>
@@ -199,7 +199,7 @@ Issue 投稿不触发自动校验与预览卡，且后续升级版本较麻烦�
 
 | 排名 | 创作者 | 主题 | 安装 | 点赞 | 积分 | 代表作 |
 | :--- | :--- | :---: | :---: | :---: | :---: | :--- |
-| 1 | [@msynannan](https://github.com/msynannan) | 2 | 13 | 6 | 351 | `forest-calico`, `neon-night-city` |
+| 1 | [@msynannan](https://github.com/msynannan) | 2 | 14 | 7 | 357 | `forest-calico`, `neon-night-city` |
 | 2 | [@lyh4123](https://github.com/lyh4123) | 1 | 3 | 2 | 169 | `dragon-palace-azure` |
 | 3 | [@dellanio](https://github.com/dellanio) | 1 | 4 | 0 | 129 | `spacetime` |
 | 4 | [@kkenny0](https://github.com/kkenny0) | 1 | 2 | 0 | 127 | `kami-theme` |
