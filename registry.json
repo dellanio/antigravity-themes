@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-24T05:30:23.307Z",
+  "generated_at": "2026-12-24T07:24:32.386Z",
   "repository": "https://github.com/yuzhiqiang1993/antigravity-themes",
   "available_locales": [
     "zh-CN"
@@ -1351,12 +1351,12 @@
       "name": "dragon-palace-azure-629003d8",
       "display_name": "Dragon Palace Azure",
       "display_name_zh": "龙宫小青龙",
-      "description": "Sunlit jade eaves and moonlit abyss frame a serene undersea dragon palace while a chubby chibi azure dragon naps with a pearl and soars whenever you start working.",
-      "description_zh": "晨光碧瓦与月夜深澜映照海底龙宫，一只圆滚滚的 Q 版小青龙抱珠打盹，开工时晃着小尾巴腾云踏浪。",
+      "description": "Sunlit jade eaves and moonlit abyss frame a serene undersea dragon palace while a chubby chibi azure dragon evolves through three stages—from hatchling to royal dragon lord—as your conversation grows.",
+      "description_zh": "晨光碧瓦与月夜深澜映照海底龙宫，一只 Q 版小青龙随对话成长三阶段（幼鳞小龙 → 碧渊青龙 → 金角龙王），抱珠打盹、腾云踏浪、举爪等你确认。",
       "i18n": {
         "en": {
           "displayName": "Dragon Palace Azure",
-          "description": "Sunlit jade eaves and moonlit abyss frame a serene undersea dragon palace while a chubby chibi azure dragon naps with a pearl and soars whenever you start working.",
+          "description": "Sunlit jade eaves and moonlit abyss frame a serene undersea dragon palace while a chubby chibi azure dragon evolves through three stages—from hatchling to royal dragon lord—as your conversation grows.",
           "labels": {
             "dark": "Dragon Palace Azure",
             "light": "Dragon Palace Azure"
@@ -1364,14 +1364,14 @@
         },
         "zh-CN": {
           "displayName": "龙宫小青龙",
-          "description": "晨光碧瓦与月夜深澜映照海底龙宫，一只圆滚滚的 Q 版小青龙抱珠打盹，开工时晃着小尾巴腾云踏浪。",
+          "description": "晨光碧瓦与月夜深澜映照海底龙宫，一只 Q 版小青龙随对话成长三阶段（幼鳞小龙 → 碧渊青龙 → 金角龙王），抱珠打盹、腾云踏浪、举爪等你确认。",
           "labels": {
             "dark": "龙宫小青龙",
             "light": "龙宫小青龙"
           }
         }
       },
-      "version": "1.0.0",
+      "version": "1.1.0",
       "author": {
         "name": "YoungRhine",
         "url": "https://github.com/lyh4123",
@@ -1404,13 +1404,13 @@
       "cover_dark_path": "themes/lyh4123/dragon-palace-azure/assets/home-dark.jpg",
       "cover_dark_background": "#132026",
       "archive_path": "dist/dragon-palace-azure-629003d8.agtheme",
-      "sha256": "a5a7c979fc031b691a494869231eb39afb9364d7b533d52237ae33f8055915ac",
-      "size_bytes": 216840,
+      "sha256": "849e47cf6d19f99bf6aeeee63d831e04d49f514a30ebcda3f2694eed9bef2b9e",
+      "size_bytes": 229594,
       "downloads": 3,
       "recent_downloads": 3,
       "likes": 2,
       "published_at": "2026-12-23T13:37:28.000Z",
-      "updated_at": "2026-12-23T13:37:28.000Z",
+      "updated_at": "2026-12-24T07:24:18.000Z",
       "variants": [
         {
           "id": "dragon-palace-azure-dark-629003d8",
