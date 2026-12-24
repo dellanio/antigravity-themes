@@ -358,6 +358,7 @@ function renderHtml(initialPack) {
 
     /* Simulated Antigravity App Stage */
     .stage-window {
+      container-type: inline-size;
       --ag-bg: #fffdf8;
       --ag-fg: #2b211a;
       --ag-primary: #d9772a;
@@ -392,16 +393,17 @@ function renderHtml(initialPack) {
     .dots { display: flex; gap: 6px; }
     .dots i { width: 10px; height: 10px; border-radius: 50%; display: block; opacity: 0.85; }
     .stage-body {
+      --sidebar-width: 160px;
       position: relative;
       flex: 1;
       display: flex;
-      min-height: 458px;
+      min-height: max(458px, calc((100cqw - var(--sidebar-width)) * 9 / 16));
       overflow: hidden;
     }
     .wp-layer {
       position: absolute;
       inset: 0;
-      z-index: 0;
+      z-index: -1;
       pointer-events: none;
       overflow: hidden;
     }
@@ -420,14 +422,15 @@ function renderHtml(initialPack) {
     .wp-layer img.wp-column {
       position: absolute;
       inset: 0;
-      width: 100%;
+      margin-inline: auto;
+      width: min(100%, calc(var(--reading-width) + 6cqw));
       height: 100%;
       object-fit: fill;
     }
     .stage-sidebar {
       position: relative;
       z-index: 2;
-      width: 160px;
+      flex: 0 0 var(--sidebar-width);
       background: color-mix(in srgb, var(--ag-sidebar) 84%, transparent);
       border-right: 1px solid var(--ag-border);
       padding: 12px 10px;
@@ -436,7 +439,10 @@ function renderHtml(initialPack) {
       flex-direction: column;
       gap: 6px;
     }
-    @media (max-width: 720px) { .stage-sidebar { display: none; } }
+    @container (max-width: 880px) {
+      .stage-body { --sidebar-width: 0px; }
+      .stage-sidebar { display: none; }
+    }
     .sb-item {
       padding: 6px 8px;
       border-radius: 7px;
@@ -452,6 +458,8 @@ function renderHtml(initialPack) {
       font-weight: 600;
     }
     .stage-main {
+      container-type: inline-size;
+      --reading-width: 640px;
       position: relative;
       z-index: 2;
       flex: 1;
@@ -463,15 +471,22 @@ function renderHtml(initialPack) {
       gap: 16px;
       min-width: 0;
     }
+    /* 阅读底板与正文、输入框同轴，按主画布宽度为两侧壁纸留白。 */
+    .stage-main:has(.wp-column) { --reading-width: clamp(360px, 47cqw, 640px); }
     .scene-content {
       width: 100%;
-      max-width: 640px;
+      max-width: var(--reading-width);
       margin-bottom: auto;
       padding-top: 24px;
     }
+    .scene-content:has(.home-hero) { margin: auto 0 0; padding-top: 0; }
     .home-hero {
       text-align: center;
-      padding-top: 32px;
+      width: fit-content;
+      margin-inline: auto;
+      padding: 8px 14px;
+      border-radius: 14px;
+      background: color-mix(in srgb, var(--ag-bg) 80%, transparent);
     }
     .home-hero h1 {
       margin: 0 0 6px;
@@ -513,10 +528,10 @@ function renderHtml(initialPack) {
     .composer-wrap {
       position: relative;
       width: 100%;
-      max-width: 640px;
+      max-width: var(--reading-width);
       transition: max-width 0.2s ease;
     }
-    .composer-wrap.narrow { max-width: 390px; }
+    .composer-wrap.narrow { max-width: min(390px, var(--reading-width)); }
 
     .pet-track {
       position: relative;
@@ -658,6 +673,7 @@ function renderHtml(initialPack) {
     }
     .composer-input {
       flex: 1;
+      min-width: 0;
       border: none;
       outline: none;
       background: transparent;
@@ -895,7 +911,6 @@ function renderHtml(initialPack) {
           <span id="stageStateTag" style="opacity:.75"></span>
         </div>
         <div class="stage-body">
-          <div class="wp-layer" id="wpLayer"></div>
           <aside class="stage-sidebar">
             <div class="sb-item active">New chat</div>
             <div class="sb-item">shiba-on-duty</div>
@@ -903,12 +918,13 @@ function renderHtml(initialPack) {
             <div class="sb-item">COMPOSER_PET_SPEC</div>
           </aside>
           <div class="stage-main">
+            <div class="wp-layer" id="wpLayer"></div>
             <div class="scene-content" id="sceneContent"></div>
             <div class="composer-wrap" id="composerWrap">
               <div class="pet-track" id="petTrack"></div>
               <div class="composer-box">
                 <div class="composer-input-row">
-                  <input class="composer-input" id="simInput" placeholder="在这里随便打字，实测打字探头 → 停打 1.35s 自动回休眠…"/>
+                  <input class="composer-input" id="simInput" placeholder="输入文字，停打 1.35 秒后休眠…"/>
                   <button class="composer-send" id="btnSendSim">模拟发送</button>
                 </div>
                 <div class="composer-hint">
