@@ -4,29 +4,29 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="docs/media/hero-banner-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="docs/media/hero-banner-light.svg">
-    <img src="docs/media/hero-banner-dark.svg" width="100%" alt="Antigravity Themes — Community Theme &amp; Interactive Sprite Registry for Antigravity App">
+    <img src="docs/media/hero-banner-dark.svg" width="100%" alt="Antigravity Themes — Open-Source Theme Registry for Antigravity App">
   </picture>
 </a>
 
 # Antigravity Themes
 
-**Official community theme registry for Antigravity App** — one declarative `.agtheme` pack updates Light & Dark UI colors, 18 syntax tokens, animated SVG wallpapers, and zero-JS interactive Composer Sprites.
+Open-source community theme registry for Antigravity App. One declarative `.agtheme` pack installs Light &amp; Dark UI palettes, 18 syntax tokens, responsive fluid SVG wallpapers, and zero-JS interactive Composer Sprites.
 
 **English** · [简体中文](README.zh-CN.md)
 
-[**Play Dev Evolution Live**](https://yuzhiqiang1993.github.io/antigravity-themes/#yuzhiqiang1993/dev-evolution) · [Install in 30s](#install) · [All 18 Themes](#theme-gallery) · [Contribute](#contribute) · [Creators](#creators) · [Antigravity Studio](https://github.com/yuzhiqiang1993/antigravity-studio/blob/main/README.en.md)
+[**Play Dev Evolution Live**](https://yuzhiqiang1993.github.io/antigravity-themes/#yuzhiqiang1993/dev-evolution) · [Install in 30s](#install) · [All 18 Themes](#theme-gallery) · [Contribute](#contribute)
 
 </div>
 
-https://github.com/user-attachments/assets/c91ee7b4-44ab-4c8b-9be5-0ff338923e95
+https://github.com/user-attachments/assets/6da5cdd1-61fa-4c66-b19d-dded673cbc84
 
 <p align="center">
-  <sub>▲ 1m 40s narrated tour with real Antigravity App footage, spotlighting <a href="https://yuzhiqiang1993.github.io/antigravity-themes/#yuzhiqiang1993/dev-evolution"><b>Dev Evolution</b></a>—day/night desk banter, PM &amp; QA hecklers, 3-stage hairline evolution, and the wig-pop error gag</sub>
+  <sub>▲ 1m 27s narrated walkthrough spotlighting <a href="https://yuzhiqiang1993.github.io/antigravity-themes/#yuzhiqiang1993/dev-evolution"><b>Dev Evolution v1.0.11</b></a>: day/night desk banter, fluid Chat resize &amp; contrast sync, 3-stage hairline evolution, and the wig-pop error gag</sub>
 </p>
 
 <a name="dev-evolution"></a>
 
-## Flagship Showcase: Dev Evolution (`dev-evolution` v1.0.11)
+## Dev Evolution (`dev-evolution` v1.0.11)
 
 > The PM changes the specs on your left. QA files bugs on your right. From rookie to pro, you gain skills and lose hair.
 
@@ -36,51 +36,51 @@ https://github.com/user-attachments/assets/c91ee7b4-44ab-4c8b-9be5-0ff338923e95
       <a href="https://yuzhiqiang1993.github.io/antigravity-themes/#yuzhiqiang1993/dev-evolution">
         <img src="themes/yuzhiqiang1993/dev-evolution/assets/home-light.en.svg" width="100%" alt="Dev Evolution Light Mode Desk"/>
       </a><br/>
-      <sub><b>Day Shift</b>: crisp paper workspace while PM swears scope is 100% frozen—then sneaks in CSV export</sub>
+      <sub><b>Day Shift</b>: crisp paper-white workspace. PM opens with <i>“No Figma yet, start coding?”</i>, swears scope is 100% frozen, then sneaks in CSV export.</sub>
     </td>
     <td width="50%" align="center" valign="top">
       <a href="https://yuzhiqiang1993.github.io/antigravity-themes/#yuzhiqiang1993/dev-evolution">
         <img src="themes/yuzhiqiang1993/dev-evolution/assets/home-dark.en.svg" width="100%" alt="Dev Evolution Dark Mode Late-Night Desk"/>
       </a><br/>
-      <sub><b>Late Night</b>: deep slate + warm desk lamp while QA drops P0 alerts and random crashes from the right</sub>
+      <sub><b>Late Night</b>: deep slate + warm desk lamp while QA drops P0 alerts and random crashes from the right.</sub>
     </td>
   </tr>
 </table>
 
 <details>
-<summary>Peek at the Chat view: PM &amp; QA heckle from the margins while keeping a clean 18-token reading column</summary>
+<summary>Peek at Chat view: 20 dev-life jabs, pure-CSS fluid scaling, and host contrast sync</summary>
 <br/>
 <table>
   <tr>
     <td width="50%" align="center" valign="top">
       <img src="themes/yuzhiqiang1993/dev-evolution/assets/chat-light.en.svg" width="100%" height="260" alt="Dev Evolution Light Mode Chat Background"/><br/>
-      <sub><b>Light Chat</b>: sideline commentary on both flanks, zero clutter behind your code blocks</sub>
+      <sub><b>Light Chat</b>: 20 rotating jabs on both flanks (<i>“PR merged yet? Cutting the build now.”</i>, <i>“Assigned you 12 Jira tickets. Enjoy!”</i>). Pure-CSS fluid SVG scales cleanly with leftover width and never clips behind your composer.</sub>
     </td>
     <td width="50%" align="center" valign="top">
       <img src="themes/yuzhiqiang1993/dev-evolution/assets/chat-dark.en.svg" width="100%" height="260" alt="Dev Evolution Dark Mode Chat Background"/><br/>
-      <sub><b>Dark Chat</b>: low-glare reading canvas with CI-verified WCAG AA contrast across text and code</sub>
+      <sub><b>Dark Chat</b>: defaults to subtle <code>opacity 0.7</code> and auto-boosts to <code>1.0</code> under Strong Contrast via Studio, with CI-verified WCAG AA contrast across all 18 code tokens.</sub>
     </td>
   </tr>
 </table>
 </details>
 
-Everything in this theme runs with zero JavaScript:
+The live Composer Sprite runs with zero JavaScript and evolves with your active context fill:
 
-| Context Fill | Interactive Sprite Stage | Live Captions & Easter Eggs |
+| Context Fill | Interactive Sprite Stage | Live Captions &amp; Easter Eggs |
 | :---: | :--- | :--- |
 | `0% – 39%` | **Lv.1 Junior** (full hair + bubble tea) | Optimistic rookie energy: *“Go ahead, I'm listening”* / *“I'm a literal genius”* |
-| `40% – 69%` | **Lv.2 Mid** (3 strands + iced coffee) | *“Carrying again”* — spawns 1:1 mini clones whenever subagents launch |
-| `70%+` | **Lv.3 Senior** (plaid shirt + thermos) | *“Move, I've got it”* — **pops his wig off on API error**: *“…Freeze, catch my wig”* |
+| `40% – 69%` | **Lv.2 Mid** (3 strands + iced coffee) | *“Carrying again”*; spawns 1:1 mini clones whenever background subagents run |
+| `70%+` | **Lv.3 Senior** (plaid shirt + thermos) | *“Move, I've got it”*; **pops his wig off on API error** with *“…Freeze, catch my wig”* |
 
-Look closely at the Home desk shelves and you’ll also spot the purple Antigravity Studio octopus and a handful of project Easter eggs. Open the live showcase to switch Light/Dark, Home/Chat, and all four sprite states right in your browser.
+Ships with localized Chinese and native US-English workplace copy out of the box (extensible to 10 BCP 47 locales), plus hidden project Easter eggs on the Home desk shelves.
 
-👉 **[Play Dev Evolution on the Live Showcase →](https://yuzhiqiang1993.github.io/antigravity-themes/#yuzhiqiang1993/dev-evolution)** · [Read the source](themes/yuzhiqiang1993/dev-evolution) · [Composer Sprite Spec](docs/COMPOSER_PET_SPEC.en.md)
+[**Play Dev Evolution Live →**](https://yuzhiqiang1993.github.io/antigravity-themes/#yuzhiqiang1993/dev-evolution) · [Read the source](themes/yuzhiqiang1993/dev-evolution) · [Composer Sprite Spec](docs/COMPOSER_PET_SPEC.en.md)
 
-## What this registry is for
+## What this registry provides
 
-A clean, community-built theme index for Antigravity App. Every theme ships as a declarative `.agtheme` archive with zero scripts, checked by CI for WCAG AA contrast and SVG safety before it can merge.
-
-Install any pack as-is for dual-mode UI colors, 18 Prism syntax tokens, and animated SVG wallpapers. Pair it with [Antigravity Studio](https://github.com/yuzhiqiang1993/antigravity-studio/blob/main/README.en.md) (**Composer HUD**) and bundled interactive sprites patrol above your prompt bar, reacting live to thinking, tools, subagents, and errors. Want to publish your own? Point an AI coding agent at [AGENTS.md](AGENTS.md) and let it open a PR.
+- **Pure declarative `.agtheme` packs**: Zero JavaScript inside themes. CI enforces Light + Dark variants, WCAG AA contrast floors, and strict SVG sanitization on every PR.
+- **Fluid wallpapers &amp; host sync**: Pure-CSS fluid SVG wallpapers scale cleanly across laptop and wide panes, pairing with [Antigravity Studio](https://github.com/yuzhiqiang1993/antigravity-studio/blob/main/README.en.md) to auto-sync conversation width, contrast opacity, and 10-locale switching.
+- **Zero-JS sprites &amp; AI-friendly PRs**: Add a sprite sheet and a few JSON lines to drive live Composer HUD reactions and 1:1 subagent squads. Point any AI coding agent at [AGENTS.md](AGENTS.md) to install or submit a PR.
 
 <details>
 <summary>More real-host recordings: Octo’s on Break reacting live &amp; spawning a 1:1 subagent squad</summary>
@@ -153,7 +153,7 @@ Featuring 6 of **18** dual-mode themes · **[Browse, filter & live-preview all 1
 
 ## Contribute
 
-**Open a Pull Request first**—CI runs safety and WCAG contrast checks, posts a side-by-side preview card, and auto-publishes on merge.
+Open a Pull Request first. CI runs safety and WCAG contrast checks, posts a side-by-side preview card, and auto-publishes on merge.
 
 - **Let an AI agent handle it (recommended)**: Send this to Antigravity / Claude Code / Codex / Cursor (works from scratch or with an exported `.agtheme`):
   ```text

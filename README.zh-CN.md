@@ -4,29 +4,29 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="docs/media/hero-banner-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="docs/media/hero-banner-light.svg">
-    <img src="docs/media/hero-banner-dark.svg" width="100%" alt="Antigravity Themes — Antigravity App 官方社区主题库与互动精灵注册表">
+    <img src="docs/media/hero-banner-dark.svg" width="100%" alt="Antigravity Themes — Antigravity App 开源社区主题库">
   </picture>
 </a>
 
 # Antigravity Themes
 
-**Antigravity App 官方社区主题库** — 一套 `.agtheme` 纯声明式包，直接换上日夜双色配色、18 色代码高亮、动态 SVG 壁纸和零 JS 输入框互动精灵。
+Antigravity App 开源社区主题库。一套纯静态 `.agtheme` 原生包，直接换上日夜配色、18 色代码高亮、流式自适应 SVG 壁纸和零 JS 输入框互动精灵。
 
 [English](README.md) · **简体中文**
 
-[**在线试玩「码农进化论」**](https://yuzhiqiang1993.github.io/antigravity-themes/#yuzhiqiang1993/dev-evolution) · [30 秒安装](#安装) · [全部 18 套主题](#主题画廊) · [投稿主题](#投稿) · [创作者](#创作者) · [Antigravity Studio](https://github.com/yuzhiqiang1993/antigravity-studio)
+[**在线试玩「码农进化论」**](https://yuzhiqiang1993.github.io/antigravity-themes/#yuzhiqiang1993/dev-evolution) · [30 秒安装](#安装) · [全部 18 套主题](#主题画廊) · [投稿 PR](#投稿)
 
 </div>
 
-https://github.com/user-attachments/assets/921e2a15-8be1-4875-a59c-1d4b73d20c22
+https://github.com/user-attachments/assets/94f94724-3ab0-49b6-a300-ab9844996e55
 
 <p align="center">
-  <sub>▲ 约 1 分 45 秒真机实录中文语音导览：以 <a href="https://yuzhiqiang1993.github.io/antigravity-themes/#yuzhiqiang1993/dev-evolution"><b>「码农进化论」</b></a> 演示真实 Antigravity App 日夜工位、PM/QA 围观吐槽、三阶发量进化与假发弹飞彩蛋</sub>
+  <sub>▲ 1 分 37 秒真机实录语音导览：以 <a href="https://yuzhiqiang1993.github.io/antigravity-themes/#yuzhiqiang1993/dev-evolution"><b>「码农进化论」v1.0.11</b></a> 演示日夜工位、Chat 窄屏流式让位与对比度联动、三阶发量进化与假发弹飞彩蛋</sub>
 </p>
 
 <a name="码农进化论"></a>
 
-## 招牌主题：码农进化论 (`dev-evolution` v1.0.11)
+## 码农进化论 (`dev-evolution` v1.0.11)
 
 > 左边产品改需求，右边测试提 Bug。从初出茅庐到独当一面，技术越来越强，头发越来越少。
 
@@ -36,51 +36,51 @@ https://github.com/user-attachments/assets/921e2a15-8be1-4875-a59c-1d4b73d20c22
       <a href="https://yuzhiqiang1993.github.io/antigravity-themes/#yuzhiqiang1993/dev-evolution">
         <img src="themes/yuzhiqiang1993/dev-evolution/assets/home-light.svg" width="100%" alt="码农进化论白天写码工位"/>
       </a><br/>
-      <sub><b>白天工位</b>：云白护眼底色。PM 刚发誓「确定了，再改我就是狗」，下一秒「汪。再加个导出功能」；码农回一句「你还挺守信用」</sub>
+      <sub><b>白天工位</b>：对标 IDEA / Android Studio 的纯白底色。PM 刚催完「原型还没画，你先写着吧」，转头又发誓「确定了，再改我就是狗」，下一秒「汪。再加个导出功能」。</sub>
     </td>
     <td width="50%" align="center" valign="top">
       <a href="https://yuzhiqiang1993.github.io/antigravity-themes/#yuzhiqiang1993/dev-evolution">
         <img src="themes/yuzhiqiang1993/dev-evolution/assets/home-dark.svg" width="100%" alt="码农进化论深夜加班工位"/>
       </a><br/>
-      <sub><b>深夜加班</b>：深墨底色 + 暖黄台灯光束。QA 贴脸连环追问「偶尔闪退，你排查一下」「还有个 P0 没修」</sub>
+      <sub><b>深夜加班</b>：护眼深墨底配暖黄台灯光束。QA 贴脸连环追问「偶尔闪退，你排查一下」「还有个 P0 没修」。</sub>
     </td>
   </tr>
 </table>
 
 <details>
-<summary>点开看 Chat 聊天页：PM 与 QA 退到两侧围观，中间留出纯净 18 色代码阅读区</summary>
+<summary>展开看 Chat 围观模式：20 句职场吐槽、纯 CSS 流式缩放让位与对比度自动联动</summary>
 <br/>
 <table>
   <tr>
     <td width="50%" align="center" valign="top">
       <img src="themes/yuzhiqiang1993/dev-evolution/assets/chat-light.svg" width="100%" height="260" alt="码农进化论白天聊天背景"/><br/>
-      <sub><b>白天 Chat</b>：左右围观「顺手加个筛选，应该很快吧？」「代码提交了吗？我要打包了」，中间无遮挡</sub>
+      <sub><b>白天 Chat</b>：左右 20 句真实职场吐槽轮播（「时间太晚了，提前一周提测吧」「代码提交了吗？我要打包了」）。纯 CSS 流式自适应，笔记本窄屏或宽输入框下自动等比缩放让位，绝不遮挡阅读区。</sub>
     </td>
     <td width="50%" align="center" valign="top">
       <img src="themes/yuzhiqiang1993/dev-evolution/assets/chat-dark.svg" width="100%" height="260" alt="码农进化论深夜聊天背景"/><br/>
-      <sub><b>深夜 Chat</b>：柔和深色护眼背景，正文与代码块对比度全部通过 WCAG AA 校验</sub>
+      <sub><b>深夜 Chat</b>：默认 <code>opacity 0.7</code> 柔和不抢戏；开启宿主「对比度：增强」时配合 Studio 自动切 <code>1.0</code> 保持清晰，18 色代码块全量通过 WCAG AA 校验。</sub>
     </td>
   </tr>
 </table>
 </details>
 
-这套主题把本仓库的几项核心能力全用上了，全程零 JavaScript：
+输入框上沿的互动精灵全程零 JS，随当前会话上下文占比自动进化：
 
 | 上下文进度 | 互动精灵形态 | 台词与交互彩蛋 |
 | :---: | :--- | :--- |
 | `0% – 39%` | **Lv.1 初出茅庐**（浓密黑发 + 珍珠奶茶） | 上来很客气：「你说，我听着呢」「我可真是个小天才」 |
-| `40% – 69%` | **Lv.2 独当一面**（三根毛 + 冰美式） | 「还得靠我兜底」，派发子代理时 1:1 刷出迷你分身排队跟跑 |
-| `70%+` | **Lv.3 技术老炮**（格子衫 + 保温杯） | 「起开，我来」；一旦接口报错，直接**原地弹飞假发**并冒出一句 `……别动，我扶下假发` |
+| `40% – 69%` | **Lv.2 独当一面**（三根毛 + 冰美式） | 「还得靠我兜底」；派发子代理时 1:1 刷出迷你分身一起干活 |
+| `70%+` | **Lv.3 技术老炮**（格子衫 + 保温杯） | 「起开，我来」；接口报错直接**原地弹飞假发**，冒出一句 `……别动，我扶下假发` |
 
-除了上面这套发量进化机制，Home 工位的书架上还埋了 Antigravity Studio 紫色小章鱼和几个项目彩蛋；点进在线页可以直接切白天/黑夜、Home/Chat 和四个精灵状态现场试玩。
+主题自带中英双语本土化文案（英文版换成硅谷 Jira / PagerDuty 语境），也支持按 BCP 47 扩展到 10 种语言；Home 书架里还藏了 Antigravity Studio 紫色小章鱼等小彩蛋。
 
-👉 **[去宣传页直接试玩码农进化论 →](https://yuzhiqiang1993.github.io/antigravity-themes/#yuzhiqiang1993/dev-evolution)** · [看源码怎么写的](themes/yuzhiqiang1993/dev-evolution) · [零 JS 互动精灵规范](docs/COMPOSER_PET_SPEC.md)
+[**去在线展台现场试玩 →**](https://yuzhiqiang1993.github.io/antigravity-themes/#yuzhiqiang1993/dev-evolution) · [查看主题源码](themes/yuzhiqiang1993/dev-evolution) · [互动精灵规范](docs/COMPOSER_PET_SPEC.md)
 
-## 这个仓库用来干什么
+## 这个仓库做什么
 
-给 Antigravity App 管一套靠谱、好装、能社区共创的官方主题源。所有主题都是纯静态声明式的 `.agtheme` 原生包，不含任何脚本，提交时由 CI 自动卡死 WCAG AA 对比度和 SVG 安全红线。
-
-普通用户挑顺眼的换就行；装了 [Antigravity Studio](https://github.com/yuzhiqiang1993/antigravity-studio) 并打开 **Composer HUD** 后，输入框上沿还会自动跑起主题自带的互动精灵，实时跟着思考、工具调用、子代理派发和报错切动作。想做自己的主题也不用写前端，把需求丢给 AI 按 [AGENTS.md](AGENTS.md) 提 PR，合入即全网发版。
+- **纯静态零脚本**：所有主题都是 `.agtheme` 原生包，CI 自动卡死日夜双模式、WCAG AA 对比度与 SVG 安全红线，不含一行 JS。
+- **流式壁纸与宿主联动**：支持纯 CSS 随窗口余量自适应缩放；搭配 [Antigravity Studio](https://github.com/yuzhiqiang1993/antigravity-studio) 自动同步宿主宽窄对话框、对比度透明度与多语言界面。
+- **声明式精灵与 AI 提 PR**：一张雪碧图加几行 JSON 就能在输入框上沿跑起互动精灵与 1:1 子代理小队；按 [AGENTS.md](AGENTS.md) 让 AI 助手整理提 PR，合并即全网发版。
 
 <details>
 <summary>看看更多宿主实录：小章爱划水的实时状态联动 &amp; 1:1 子代理小队</summary>
@@ -93,7 +93,7 @@ https://github.com/user-attachments/assets/921e2a15-8be1-4875-a59c-1d4b73d20c22
     </td>
     <td width="50%" align="center">
       <img src="docs/media/pet-subagent.webp" width="100%" alt="派发子代理时 1:1 冒出迷你像素小章鱼排队巡逻"/><br/>
-      <sub><b>子代理 1:1 跟队</b>：一张精灵图加几行 JSON 即可接入，完全零 JS</sub>
+      <sub><b>子代理 1:1 跟队</b>：一张精灵图加几行 JSON 即可接入，零 JS</sub>
     </td>
   </tr>
 </table>
@@ -153,7 +153,7 @@ https://github.com/user-attachments/assets/921e2a15-8be1-4875-a59c-1d4b73d20c22
 
 ## 投稿
 
-**优先提 Pull Request**——CI 自动完成安全扫描、对比度校验并生成双模式预览卡片，合并后自动上架并计入创作者榜。
+优先提 Pull Request。CI 会自动完成安全扫描、对比度校验并贴出双模式预览图，合并后自动上架并计入创作者榜。
 
 - **让 AI 助手代劳（最推荐）**：把下面这句发给 Antigravity / Claude Code / Codex / Cursor（从零设计或提交 Studio 导出的 `.agtheme` 均可）：
   ```text
