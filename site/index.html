@@ -4,7 +4,7 @@
   <meta charset="utf-8"/>
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
   <title>Antigravity Themes</title>
-  <meta name="description" content="Browse, filter, and live-preview Light and Dark community themes, animated SVG wallpapers, syntax palettes, and composer pets for Antigravity App."/>
+  <meta name="description" content="Browse, filter, and live-preview Light and Dark community themes, animated SVG wallpapers, syntax palettes, and interactive composer sprites for Antigravity App."/>
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230c1528'/%3E%3Cpath d='M16 5l9 20h-4.5l-1.8-4.2h-5.4L11.5 25H7L16 5zm0 6.8L14 17h4l-2-5.2z' fill='%235adfff'/%3E%3C/svg%3E"/>
   <style>
     :root {
@@ -1319,7 +1319,7 @@
               <button type="button" data-scope="all" aria-pressed="true" id="scopeAll">All</button>
               <button type="button" data-scope="community" aria-pressed="false" id="scopeCommunity">Community</button>
               <button type="button" data-scope="official" aria-pressed="false" id="scopeOfficial">Official</button>
-              <button type="button" data-scope="pet" aria-pressed="false" id="scopePet">With pet</button>
+              <button type="button" data-scope="pet" aria-pressed="false" id="scopePet">With sprite</button>
             </div>
           </div>
 
@@ -1425,7 +1425,7 @@
             <div class="sb-new" id="sbNew">+ New chat</div>
             <div class="sb-item active" id="sbChat1">Refactor theme loader</div>
             <div class="sb-item" id="sbChat2">Verify SVG security</div>
-            <div class="sb-item" id="sbChat3">Composer Pet grid</div>
+            <div class="sb-item" id="sbChat3">Composer Sprite grid</div>
             <div class="sb-footer">
               <span class="status-dot"><i id="dotSuccess"></i><span>Pass</span></span>
               <span class="status-dot"><i id="dotWarn"></i><span>Warn</span></span>
@@ -1514,14 +1514,14 @@
         light: 'Light',
         dark: 'Dark',
         heroTitle: 'Themes built for Antigravity',
-        heroCopy: (n, c) => `${n} dual-mode themes from ${c} creators, with animated wallpapers, WCAG AA palettes, and optional pixel pets. Click any card for a live preview.`,
+        heroCopy: (n, c) => `${n} dual-mode themes from ${c} creators, with animated wallpapers, WCAG AA palettes, and optional interactive sprites. Click any card for a live preview.`,
         heroInstall: 'Copy AI install prompt',
         heroContribute: 'Submit via PR →',
         search: 'Search themes, tags, or authors...',
         scopeAll: 'All',
         scopeCommunity: 'Community',
         scopeOfficial: 'Official',
-        scopePet: 'With pet',
+        scopePet: 'With sprite',
         optFeatured: 'Featured',
         optPopular: 'Most installed',
         optNewest: 'Newest',
@@ -1533,7 +1533,7 @@
         resetFilters: 'Reset filters',
         empty: 'No themes match the current filter.',
         loadMore: (left) => `Load more (${left} remaining)`,
-        petMeta: 'Composer pet',
+        petMeta: 'Interactive sprite',
         installs: (n) => `${n} installs`,
         likes: (n) => `${n} likes`,
         favorites: (n) => `${n} saves`,
@@ -1579,14 +1579,14 @@
         light: '浅色',
         dark: '暗色',
         heroTitle: '给 Antigravity 换一套好屏',
-        heroCopy: (n, c) => `已收录 ${c} 位创作者的 ${n} 套日夜双模式主题，自带动态壁纸、WCAG AA 高可读配色与可选像素互动伙伴，点击任意卡片即可实时预览。`,
+        heroCopy: (n, c) => `已收录 ${c} 位创作者的 ${n} 套日夜双模式主题，自带动态壁纸、WCAG AA 高可读配色与可选互动精灵，点击任意卡片即可实时预览。`,
         heroInstall: '复制 AI 安装指令',
         heroContribute: '用 AI 提 PR 投稿 →',
         search: '搜索主题名、标签或作者…',
         scopeAll: '全部',
         scopeCommunity: '社区作品',
         scopeOfficial: '官方精选',
-        scopePet: '互动宠物',
+        scopePet: '互动精灵',
         optFeatured: '精选排序',
         optPopular: '热门安装',
         optNewest: '最新收录',
@@ -1598,7 +1598,7 @@
         resetFilters: '重置筛选',
         empty: '没有符合条件的主题。',
         loadMore: (left) => `加载更多（还有 ${left} 套）`,
-        petMeta: '含互动宠物',
+        petMeta: '含互动精灵',
         installs: (n) => `${n} 次安装`,
         likes: (n) => `${n} 赞`,
         favorites: (n) => `${n} 收藏`,

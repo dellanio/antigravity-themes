@@ -254,7 +254,7 @@ function renderThemeGallery(themes, lang, siteUrl = DEFAULT_SITE_URL) {
       const previewHref = escapeHtmlAttr(`${siteUrl}#${t.uid || t.slug}`);
       const downloadLabel = lang === 'zh' ? '下载' : 'Download';
       const previewLabel = lang === 'zh' ? '实时预览' : 'Live preview';
-      const petTag = t.has_composer_pet ? (lang === 'zh' ? ' · 互动宠物' : ' · Pet') : '';
+      const petTag = t.has_composer_pet ? (lang === 'zh' ? ' · 互动精灵' : ' · Sprite') : '';
       lines.push(
         `    <td width="50%" valign="top">` +
         `${cover ? `<a href="${previewHref}"><img src="${cover}" width="420" alt="${escapeHtmlAttr(title)}"/></a><br/>` : ''}` +

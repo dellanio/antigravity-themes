@@ -10,7 +10,7 @@
 
 每一份通过 PR 合并的主题都会由 CI 自动打包上线，立即可得：
 
-1. **全自动上架 + 专属互动展示页**：自动进入 **Antigravity Studio 主题广场**（用户一键预览、二创和安装）和 **[在线主题广场](https://yuzhiqiang1993.github.io/antigravity-themes/)**，并生成你的作品专属直链（`.../#<你的GitHub用户名>/<主题名>`），发给朋友点开即可实时试切深浅色、看动态壁纸与像素宠物巡游。
+1. **全自动上架 + 专属互动展示页**：自动进入 **Antigravity Studio 主题广场**（用户一键预览、二创和安装）和 **[在线主题广场](https://yuzhiqiang1993.github.io/antigravity-themes/)**，并生成你的作品专属直链（`.../#<你的GitHub用户名>/<主题名>`），发给朋友点开即可实时试切深浅色、看动态壁纸与互动精灵巡游。
 2. **新作品 7 天首屏上新曝光 + 独立社区榜单**：新合入的社区主题自动挂上 **`上新`** 标记，在 Studio 主题广场默认首页享有 **7 天前排上新推荐位** 并进入「最新」榜单，避免刚发布就被老作品埋没；同步在 README 创作者榜、宣传页创作者墙与 Studio 中展示你的 **GitHub 头像、昵称和个人主页链接**。维护者单列，社区独立竞争 **🥇 / 🥈 / 🥉 榜席位**；README 首页 6 个精选橱窗中专门预留 **4 个社区席位**。
 3. **实时安装/点赞统计 + 自动推送新版更新**：Studio 会去重统计真实安装、点赞与收藏数，并实时累加创作者积分；以后想加新动作或调配色，调高 `version`（如 `1.0.0 → 1.1.0`）再提 PR，所有已安装用户都会收到升级提醒。
 4. **完整的开源贡献记录与全自动审核**：走 PR 提交直接计入仓库 GitHub Contributors；机器人会自动校验安全与对比度、回贴生成双模式壁纸与精灵预览卡片，合并后自动打包发版并清理 CDN 缓存。
@@ -18,11 +18,11 @@
 ### 积分与排名规则
 
 ```text
-创作者积分 = 收录主题数 × 100 + 日夜双模式 × 25 + 互动宠物 × 35 + 累计安装 × 1 + 社区点赞 × 3 + 社区收藏 × 2
+创作者积分 = 收录主题数 × 100 + 日夜双模式 × 25 + 互动精灵 × 35 + 累计安装 × 1 + 社区点赞 × 3 + 社区收藏 × 2
 ```
 
 - 相同积分时，依次按累计安装数、点赞数、主题数与名称排序。
-- 双模式（同时提供 `light` 与 `dark`）额外 `+25` 分；附带声明式输入框互动宠物（`composerPet`）额外 `+35` 分，并在广场享有专属「互动宠物」标识与筛选入口。
+- 双模式（同时提供 `light` 与 `dark`）额外 `+25` 分；附带声明式输入框互动精灵（`composerPet`）额外 `+35` 分，并在广场享有专属「互动精灵」标识与筛选入口。
 - 记得在 `plugin.json` 的 `author.url` 填入你的 GitHub 主页地址（如 `https://github.com/your-handle`），系统会自动关联头像与主页链接。
 
 ---
@@ -134,7 +134,7 @@ PR 提交后，CI（`node scripts/build-registry.mjs --check`）会自动运行�
    - 创作者须自行对所提交素材的权属负责；若主题涉及第三方 IP 元素，创作者应自行取得相应许可（或确认符合权利方授权条款）并在说明中体现非官方致敬性质，不得暗示官方合作或授权。
    - **严格禁止**直接搬运官方原画、立绘、截图或游戏解包资源，禁止擅用官方商标/Logo，禁止 NSFW、广告引流或低质灌水。
    - 如收到权利人有效版权投诉（[版权申诉 / 下架表单](https://github.com/yuzhiqiang1993/antigravity-themes/issues/new?template=takedown-request.yml)），核实后将第一时间下架并清理归档与 CDN 缓存。
-9. **可选：输入框互动伙伴（`composerPet`）**：想要像官方 Studio 主题一样在输入框上沿拥有随思考/编辑文件/飙速输出/等待确认/多子代理实时联动的专属像素伙伴，只需按 [Composer Pet 制作规范](docs/COMPOSER_PET_SPEC.md) 提供 1 张 4×8 或 8×8 透明 PNG/WebP 精灵图（`≤ 128 KiB`）并在 `plugin.json` 声明 `composerPet`，零 JS 即可获得全套细化动效。参考样板：`themes/yuzhiqiang1993/antigravity-studio/`、`themes/yuzhiqiang1993/shiba-on-duty/`。
+9. **可选：输入框互动精灵（`composerPet`）**：想要像官方 Studio 主题一样在输入框上沿拥有随思考/编辑文件/飙速输出/等待确认/多子代理实时联动的专属互动精灵（萌宠、角色或人形皆可），只需按 [互动精灵制作规范](docs/COMPOSER_PET_SPEC.md) 提供 1 张 4×8 或 8×8 透明 PNG/WebP 精灵图（`≤ 128 KiB`）并在 `plugin.json` 声明 `composerPet`，零 JS 即可获得全套细化动效。参考样板：`themes/yuzhiqiang1993/antigravity-studio/`、`themes/yuzhiqiang1993/shiba-on-duty/`。
 
 ---
 
@@ -157,7 +157,7 @@ PR 提交后，CI（`node scripts/build-registry.mjs --check`）会自动运行�
 无需安装任何 npm 依赖（Node 18+ 直接运行）：
 
 ```bash
-# 1. 启动本地交互预览器（实时切换深浅色、壁纸与宠物全状态动画，保存文件自动热刷新）
+# 1. 启动本地交互预览器（实时切换深浅色、壁纸与精灵全状态动画，保存文件自动热刷新）
 node scripts/preview-local.mjs themes/<your-github-handle>/<theme-slug>
 
 # 2. 校验所有主题（格式、安全、对比度、精灵图尺寸与体积上限）

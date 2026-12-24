@@ -1,8 +1,8 @@
-# Composer Pet Specification (v1)
+# Composer Sprite Specification (v1)
 
 [简体中文](COMPOSER_PET_SPEC.md) · **English**
 
-> Declarative companion protocol for the Antigravity App composer bar: theme authors write **zero JavaScript**—just ship **1 sprite sheet + a few lines in `plugin.json`** to get a character that reacts live to session activity (typing prompts, slower movement while thinking, faster movement during tool calls, turbo streaming sprint, confirm-needed wave, account-switch retries, typed errors, 1:1 subagent mini-squad, auto-hide when scrolling history, and reduced-motion support).
+> Declarative interactive sprite protocol (manifest key `composerPet`) for the Antigravity App composer bar: theme authors write **zero JavaScript**—just ship **1 sprite sheet + a few lines in `plugin.json`** to get a character (creature or humanoid) that reacts live to session activity (typing prompts, slower movement while thinking, faster movement during tool calls, turbo streaming sprint, confirm-needed wave, account-switch retries, typed errors, 1:1 subagent mini-squad, auto-hide when scrolling history, and reduced-motion support).
 
 ---
 
@@ -106,8 +106,8 @@ Row 3 Mood  │ Sleep │ Error │ Thk 0 │ Thk 1 │ Thk 2 │ Thk 3 │ Thk 
 | `groundOffsetY` | `number` | No | `9` | Vertical offset percentage (`-10..20`) |
 | `palette.{light,dark}` | `object` | No | Studio blue | 4 opaque hex colors (`#rgb`/`#rrggbb`): `water`, `glint`, `paper`, `ink` |
 | `effects.ripple` | `boolean` | No | `true` | Ground ripple / soft shadow |
-| `effects.bubbles` | `boolean` | No | `true` | Trailing bubbles while moving (set `false` for land pets) |
-| `effects.subagentSquad` | `boolean` | No | `true` | Spawn 1:1 mini-clones behind the pet when subagents run |
+| `effects.bubbles` | `boolean` | No | `true` | Trailing bubbles while moving (set `false` for land sprites) |
+| `effects.subagentSquad` | `boolean` | No | `true` | Spawn 1:1 mini-clones behind the sprite when subagents run |
 | `stationaryPoses` | `string[]` | No | `[]` | Optional pose whitelist (`"think"`, `"walk"`, `"reply"`, `"tool"`, `"subagent"`): pauses horizontal patrol, disables vertical bobbing, and hides travel bubbles. Also supported per stage inside `stages[]` (omit to inherit top-level, or pass `[]` to make that stage fully mobile) |
 | `captions` | `object` | No | Studio defaults | Keys restricted to `"en"` and `"zh-CN"`; plain text, `<= 28` chars each |
 | `stages` | `array` | No | `[]` | Optional evolution stages (up to 4): auto-switch sprite & captions by conversation turns (`minTurns`) or context usage (`minContextPct`), plus optional `stageUp` toast; resets on new chat |
@@ -116,7 +116,7 @@ Row 3 Mood  │ Sleep │ Error │ Thk 0 │ Thk 1 │ Thk 2 │ Thk 3 │ Thk 
 
 ## 4. Caption Keys (22 States)
 
-Set `sleep` to show a caption while the pet rests. Omit it to keep the bubble hidden at rest. Error messages take priority. The `typing` greeting appears while the user types and the pet returns to rest after 1.35 seconds of inactivity or when the input is cleared. Thinking and deep thinking run at `0.4x`, while tool calls run at `1.1x`.
+Set `sleep` to show a caption while the sprite rests. Omit it to keep the bubble hidden at rest. Error messages take priority. The `typing` greeting appears while the user types and the sprite returns to rest after 1.35 seconds of inactivity or when the input is cleared. Thinking and deep thinking run at `0.4x`, while tool calls run at `1.1x`.
 
 All keys under `captions.en` and `captions["zh-CN"]` are optional. Braces mark placeholders.
 
@@ -147,7 +147,7 @@ node scripts/preview-local.mjs themes/<your-github-handle>/<theme-slug>
 ```
 
 - Switch Light/Dark modes and Home/Chat scenes live straight from `themes/`.
-- Simulate all Composer Pet states (Sleep, live Typing → 1.35s idle sleep, Thinking `0.4x` walk, Cruise, Turbo glow sprint, Tool Work, Wait Confirm, Error, Subagent Squad, and Reduced Motion).
+- Simulate all Composer Sprite states (Sleep, live Typing → 1.35s idle sleep, Thinking `0.4x` walk, Cruise, Turbo glow sprint, Tool Work, Wait Confirm, Error, Subagent Squad, and Reduced Motion).
 - Click any cell in the 4×8 / 8×8 sprite inspector to lock a single frame and check the ground baseline.
 - Tweak `displaySize`, `groundOffsetY`, `rendering`, and `facing` with live sliders, then copy the tuned JSON snippet.
 
@@ -158,4 +158,4 @@ node scripts/preview-local.mjs themes/<your-github-handle>/<theme-slug>
 studioctl theme install --host --activate --mode light ./themes/<your-github-handle>/<theme-slug> --json
 ```
 
-Then switch to Antigravity App and press **`⌘R`** to reload the window and test the real theme & Composer Pet HUD live (make sure Composer HUD is enabled in Studio). The local previewer also provides a one-click copy button with the exact absolute path command.
+Then switch to Antigravity App and press **`⌘R`** to reload the window and test the real theme & Composer Sprite HUD live (make sure Composer HUD is enabled in Studio). The local previewer also provides a one-click copy button with the exact absolute path command.

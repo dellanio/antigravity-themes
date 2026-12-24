@@ -10,7 +10,7 @@
 
 # Antigravity Themes
 
-**Official community theme registry for Antigravity App** — pure declarative packs with Light & Dark palettes, animated SVG wallpapers, and zero-JS interactive Composer Pets.
+**Official community theme registry for Antigravity App** — pure declarative packs with Light & Dark palettes, animated SVG wallpapers, and zero-JS interactive Composer Sprites.
 
 **English** · [简体中文](README.zh-CN.md)
 
@@ -27,7 +27,7 @@ https://github.com/user-attachments/assets/adf1aef3-bc00-415b-bb73-827fc4805a6a
 ## What is this?
 
 - **Pure native packs, zero scripts**: Standard Antigravity plugin archives (`.agtheme`) containing Light & Dark UI colors, 18 Prism syntax tokens, and animated SVG wallpapers—validated by CI for WCAG AA contrast and SVG safety.
-- **Interactive Composer Pets (zero JS)**: Pair with [Antigravity Studio](https://github.com/yuzhiqiang1993/antigravity-studio/blob/main/README.en.md) to bring sprite companions above your prompt bar that react live to thinking, tools, subagents, and errors.
+- **Interactive Composer Sprites (zero JS)**: Pair with [Antigravity Studio](https://github.com/yuzhiqiang1993/antigravity-studio/blob/main/README.en.md) to bring interactive sprites (creatures or humanoids) above your prompt bar that react live to thinking, tools, subagents, and errors.
 - **Open creator ecosystem**: No frontend code needed. Let an AI agent package and open a PR via [AGENTS.md](AGENTS.md)—CI posts a contrast preview card, publishes on merge, and ranks you on the creator wall.
 
 <a name="install-a-theme"></a>
@@ -36,10 +36,10 @@ https://github.com/user-attachments/assets/adf1aef3-bc00-415b-bb73-827fc4805a6a
 
 Ready in 30 seconds:
 
-### 1. With Antigravity Studio (recommended, unlocks Composer Pets)
+### 1. With Antigravity Studio (recommended, unlocks Composer Sprites)
 
 1. Open [Antigravity Studio](https://github.com/yuzhiqiang1993/antigravity-studio/blob/main/README.en.md) → **Customize → Themes → Discover**, pick a theme, and click **Install** (or **Preview & Tune** to remix and export `.agtheme`).
-2. Click **Apply Now** under **Installed**, then turn on **Composer HUD** to activate bundled pets.
+2. Click **Apply Now** under **Installed**, then turn on **Composer HUD** to activate bundled interactive sprites.
 
 ### 2. Let an AI agent install it
 
@@ -80,7 +80,7 @@ Read AGENTS.md in https://github.com/yuzhiqiang1993/antigravity-themes and insta
 </table>
 
 - **3-stage context evolution**: `0–39%` **Junior** (full hair + bubble tea) → `40–69%` **Mid** (3 strands + iced coffee + 1:1 subagent squad) → `70%+` **Senior** (plaid shirt + thermos + **wig pops off on error**: *“…Freeze, catch my wig”*).
-- **Explore**: [Try Dev Evolution live →](https://yuzhiqiang1993.github.io/antigravity-themes/#yuzhiqiang1993/dev-evolution) · [View source](themes/yuzhiqiang1993/dev-evolution) · [Composer Pet Spec](docs/COMPOSER_PET_SPEC.en.md)
+- **Explore**: [Try Dev Evolution live →](https://yuzhiqiang1993.github.io/antigravity-themes/#yuzhiqiang1993/dev-evolution) · [View source](themes/yuzhiqiang1993/dev-evolution) · [Composer Sprite Spec](docs/COMPOSER_PET_SPEC.en.md)
 
 <details>
 <summary>See real Antigravity App recordings (Octo’s on Break · Live states &amp; 1:1 subagent squad)</summary>
@@ -106,16 +106,16 @@ Featuring 6 of **18** dual-mode themes · **[Browse, filter & live-preview all 1
 
 <table>
   <tr>
-    <td width="50%" valign="top"><a href="https://yuzhiqiang1993.github.io/antigravity-themes/#yuzhiqiang1993/antigravity-studio"><img src="themes/yuzhiqiang1993/antigravity-studio/assets/home-light.svg" width="420" alt="Octo’s on Break"/></a><br/><strong><a href="themes/yuzhiqiang1993/antigravity-studio">Octo’s on Break</a></strong> · Light & Dark · Pet<br/>I went to check on the build and ended up watching Octo swim three laps.<br/><a href="https://yuzhiqiang1993.github.io/antigravity-themes/#yuzhiqiang1993/antigravity-studio">Live preview</a> · <a href="dist/antigravity-studio-4a215d63.agtheme">Download v1.2.6</a> · <a href="https://github.com/yuzhiqiang1993">@yuzhiqiang1993</a></td>
-    <td width="50%" valign="top"><a href="https://yuzhiqiang1993.github.io/antigravity-themes/#msynannan/neon-night-city"><img src="themes/msynannan/neon-night-city/assets/home-light.svg" width="420" alt="Neon Night City"/></a><br/><strong><a href="themes/msynannan/neon-night-city">Neon Night City</a></strong> · Light & Dark · Pet<br/>Neon rainy rooftops and lunar cliffs with a 3-stage pixel crew: dual-gunner, monowire netrunner, and cyber sprinter.<br/><a href="https://yuzhiqiang1993.github.io/antigravity-themes/#msynannan/neon-night-city">Live preview</a> · <a href="dist/neon-night-city-8b53c14a.agtheme">Download v1.0.0</a> · <a href="https://github.com/msynannan">@msynannan</a></td>
+    <td width="50%" valign="top"><a href="https://yuzhiqiang1993.github.io/antigravity-themes/#yuzhiqiang1993/antigravity-studio"><img src="themes/yuzhiqiang1993/antigravity-studio/assets/home-light.svg" width="420" alt="Octo’s on Break"/></a><br/><strong><a href="themes/yuzhiqiang1993/antigravity-studio">Octo’s on Break</a></strong> · Light & Dark · Sprite<br/>I went to check on the build and ended up watching Octo swim three laps.<br/><a href="https://yuzhiqiang1993.github.io/antigravity-themes/#yuzhiqiang1993/antigravity-studio">Live preview</a> · <a href="dist/antigravity-studio-4a215d63.agtheme">Download v1.2.6</a> · <a href="https://github.com/yuzhiqiang1993">@yuzhiqiang1993</a></td>
+    <td width="50%" valign="top"><a href="https://yuzhiqiang1993.github.io/antigravity-themes/#msynannan/neon-night-city"><img src="themes/msynannan/neon-night-city/assets/home-light.svg" width="420" alt="Neon Night City"/></a><br/><strong><a href="themes/msynannan/neon-night-city">Neon Night City</a></strong> · Light & Dark · Sprite<br/>Neon rainy rooftops and lunar cliffs with a 3-stage pixel crew: dual-gunner, monowire netrunner, and cyber sprinter.<br/><a href="https://yuzhiqiang1993.github.io/antigravity-themes/#msynannan/neon-night-city">Live preview</a> · <a href="dist/neon-night-city-8b53c14a.agtheme">Download v1.0.0</a> · <a href="https://github.com/msynannan">@msynannan</a></td>
   </tr>
   <tr>
     <td width="50%" valign="top"><a href="https://yuzhiqiang1993.github.io/antigravity-themes/#kkenny0/kami-theme"><img src="themes/kkenny0/kami-theme/assets/paper-light.svg" width="420" alt="Kami"/></a><br/><strong><a href="themes/kkenny0/kami-theme">Kami</a></strong> · Light & Dark<br/>Warm paper and charcoal palettes with a bilingual quotation, a vermilion seal and subtle paper grain on the home screen.<br/><a href="https://yuzhiqiang1993.github.io/antigravity-themes/#kkenny0/kami-theme">Live preview</a> · <a href="dist/kami-theme-f1469184.agtheme">Download v1.2.0</a> · <a href="https://github.com/kkenny0">@kkenny0</a></td>
-    <td width="50%" valign="top"><a href="https://yuzhiqiang1993.github.io/antigravity-themes/#msynannan/forest-calico"><img src="themes/msynannan/forest-calico/assets/home-light.svg" width="420" alt="Forest Calico"/></a><br/><strong><a href="themes/msynannan/forest-calico">Forest Calico</a></strong> · Light & Dark · Pet<br/>Morning sun and moonlight drift across a mossy bridge with a 3-stage pixel calico—evolving from a sprout-topped kitten to a chubby belly-rolling cat and a cloaked lantern elder who leads kitten subagents and resets after compacting.<br/><a href="https://yuzhiqiang1993.github.io/antigravity-themes/#msynannan/forest-calico">Live preview</a> · <a href="dist/forest-calico-c9be0801.agtheme">Download v1.1.1</a> · <a href="https://github.com/msynannan">@msynannan</a></td>
+    <td width="50%" valign="top"><a href="https://yuzhiqiang1993.github.io/antigravity-themes/#msynannan/forest-calico"><img src="themes/msynannan/forest-calico/assets/home-light.svg" width="420" alt="Forest Calico"/></a><br/><strong><a href="themes/msynannan/forest-calico">Forest Calico</a></strong> · Light & Dark · Sprite<br/>Morning sun and moonlight drift across a mossy bridge with a 3-stage pixel calico—evolving from a sprout-topped kitten to a chubby belly-rolling cat and a cloaked lantern elder who leads kitten subagents and resets after compacting.<br/><a href="https://yuzhiqiang1993.github.io/antigravity-themes/#msynannan/forest-calico">Live preview</a> · <a href="dist/forest-calico-c9be0801.agtheme">Download v1.1.1</a> · <a href="https://github.com/msynannan">@msynannan</a></td>
   </tr>
   <tr>
-    <td width="50%" valign="top"><a href="https://yuzhiqiang1993.github.io/antigravity-themes/#lyh4123/dragon-palace-azure"><img src="themes/lyh4123/dragon-palace-azure/assets/home-light.jpg" width="420" alt="Dragon Palace Azure"/></a><br/><strong><a href="themes/lyh4123/dragon-palace-azure">Dragon Palace Azure</a></strong> · Light & Dark · Pet<br/>Sunlit jade eaves and moonlit abyss frame a serene undersea dragon palace while a chubby chibi azure dragon naps with a pearl and soars whenever you start working.<br/><a href="https://yuzhiqiang1993.github.io/antigravity-themes/#lyh4123/dragon-palace-azure">Live preview</a> · <a href="dist/dragon-palace-azure-629003d8.agtheme">Download v1.0.0</a> · <a href="https://github.com/lyh4123">@lyh4123</a></td>
-    <td width="50%" valign="top"><a href="https://yuzhiqiang1993.github.io/antigravity-themes/#yuzhiqiang1993/dev-evolution"><img src="themes/yuzhiqiang1993/dev-evolution/assets/home-light.svg" width="420" alt="Dev Evolution"/></a><br/><strong><a href="themes/yuzhiqiang1993/dev-evolution">Dev Evolution</a></strong> · Light & Dark · Pet<br/>Day &amp; night coding desk with PM and QA hovering behind. Grind from rookie to veteran: hairline gone, skills maxed.<br/><a href="https://yuzhiqiang1993.github.io/antigravity-themes/#yuzhiqiang1993/dev-evolution">Live preview</a> · <a href="dist/dev-evolution-972f8faf.agtheme">Download v1.0.7</a> · <a href="https://github.com/yuzhiqiang1993">@yuzhiqiang1993</a></td>
+    <td width="50%" valign="top"><a href="https://yuzhiqiang1993.github.io/antigravity-themes/#lyh4123/dragon-palace-azure"><img src="themes/lyh4123/dragon-palace-azure/assets/home-light.jpg" width="420" alt="Dragon Palace Azure"/></a><br/><strong><a href="themes/lyh4123/dragon-palace-azure">Dragon Palace Azure</a></strong> · Light & Dark · Sprite<br/>Sunlit jade eaves and moonlit abyss frame a serene undersea dragon palace while a chubby chibi azure dragon naps with a pearl and soars whenever you start working.<br/><a href="https://yuzhiqiang1993.github.io/antigravity-themes/#lyh4123/dragon-palace-azure">Live preview</a> · <a href="dist/dragon-palace-azure-629003d8.agtheme">Download v1.0.0</a> · <a href="https://github.com/lyh4123">@lyh4123</a></td>
+    <td width="50%" valign="top"><a href="https://yuzhiqiang1993.github.io/antigravity-themes/#yuzhiqiang1993/dev-evolution"><img src="themes/yuzhiqiang1993/dev-evolution/assets/home-light.svg" width="420" alt="Dev Evolution"/></a><br/><strong><a href="themes/yuzhiqiang1993/dev-evolution">Dev Evolution</a></strong> · Light & Dark · Sprite<br/>Day &amp; night coding desk with PM and QA hovering behind. Grind from rookie to veteran: hairline gone, skills maxed.<br/><a href="https://yuzhiqiang1993.github.io/antigravity-themes/#yuzhiqiang1993/dev-evolution">Live preview</a> · <a href="dist/dev-evolution-972f8faf.agtheme">Download v1.0.7</a> · <a href="https://github.com/yuzhiqiang1993">@yuzhiqiang1993</a></td>
   </tr>
 </table>
 
@@ -184,7 +184,7 @@ Issue submissions skip automated CI checks and preview cards. Only if you cannot
 
 Local desktop companion by the same author **[Antigravity Studio](https://github.com/yuzhiqiang1993/antigravity-studio/blob/main/README.en.md)** (zero telemetry, macOS / Windows / Linux):
 
-- **Theme workshop & Composer HUD**: One-click installs/updates, visual palette/wallpaper editing, and live interactive Composer Pets above your prompt bar.
+- **Theme workshop & Composer HUD**: One-click installs/updates, visual palette/wallpaper editing, and live interactive Composer Sprites above your prompt bar.
 - **Multi-account pool & BYOK proxy**: Auto-connects App / IDE / CLI / VS Code, rotates accounts on rate limits, and routes 30+ custom/local model presets.
 - **Subagent routing & local analytics**: Route subagents to lighter models, browse cross-client history, track local token spend, and sync encrypted configs.
 

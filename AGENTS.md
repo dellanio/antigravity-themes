@@ -151,9 +151,9 @@ themes/<github-handle>/<theme-slug>/
   - `chat` (`1600x900`): Keep subtle and low-contrast — prose and thinking rows sit directly on top with no opaque bubbles.
   - `chatColumn` (`800x900`, `preserveAspectRatio="none"`): Rendered with `object-fill` across the reading column; use stretch-safe horizontal gradients to cushion text readability without distorting geometry.
 
-### 3.5 Optional Declarative Composer Pet (`composerPet` in `plugin.json`)
+### 3.5 Optional Declarative Interactive Sprite (`composerPet` in `plugin.json`)
 
-Themes can optionally ship an interactive pixel-art or illustrated companion that patrols above the Antigravity App composer bar via Antigravity Studio's Composer HUD — **zero JavaScript required**. See [`docs/COMPOSER_PET_SPEC.en.md`](docs/COMPOSER_PET_SPEC.en.md) ([中文版](docs/COMPOSER_PET_SPEC.md)) and the reference pack `themes/yuzhiqiang1993/antigravity-studio/` for the full grid map and templates.
+Themes can optionally ship an interactive pixel-art or illustrated sprite (creatures or humanoids) that patrols above the Antigravity App composer bar via Antigravity Studio's Composer HUD — **zero JavaScript required**. See [`docs/COMPOSER_PET_SPEC.en.md`](docs/COMPOSER_PET_SPEC.en.md) ([中文版](docs/COMPOSER_PET_SPEC.md)) and the reference pack `themes/yuzhiqiang1993/antigravity-studio/` for the full grid map and templates.
 
 - **Minimal setup**: add `"composerPet": { "version": 1, "sprite": "assets/pet.png" }` to `plugin.json`.
 - **Sprite sheets**: `.png` or `.webp` only (`<= 160 KiB`, max `1024x1024`, square frames `>= 16px`, magic bytes verified):
@@ -175,7 +175,7 @@ Themes can optionally ship an interactive pixel-art or illustrated companion tha
    ```bash
    node scripts/build-registry.mjs --check
    ```
-2. Visually inspect wallpapers, palette contrast, and all Composer Pet animation states using the zero-dependency local interactive previewer (auto-reloads on edit, no `registry.json` rebuild needed):
+2. Visually inspect wallpapers, palette contrast, and all interactive sprite (`composerPet`) animation states using the zero-dependency local interactive previewer (auto-reloads on edit, no `registry.json` rebuild needed):
    ```bash
    node scripts/preview-local.mjs themes/<github-handle>/<theme-slug>
    ```

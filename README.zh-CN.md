@@ -10,7 +10,7 @@
 
 # Antigravity Themes
 
-**Antigravity App 官方社区主题库** — 纯声明式主题包，一键换上日夜双色配色、动态 SVG 壁纸与零 JS 输入框互动宠物。
+**Antigravity App 官方社区主题库** — 纯声明式主题包，一键换上日夜双色配色、动态 SVG 壁纸与零 JS 输入框互动精灵。
 
 [English](README.md) · **简体中文**
 
@@ -27,7 +27,7 @@ https://github.com/user-attachments/assets/bcd7dd99-fa3d-4079-85f9-09326bc74687
 ## 这是什么？
 
 - **纯主题包，开箱即用**：原生兼容 Antigravity 插件格式（`.agtheme`），零脚本无侵入；一套包同时更新日夜双色界面、18 项代码语法高亮与动态 SVG 壁纸。
-- **护眼，也更好玩**：CI 强校验 WCAG AA 对比度与 SVG 安全红线；搭配 [Antigravity Studio](https://github.com/yuzhiqiang1993/antigravity-studio) 开启 **Composer HUD** 后，输入框上沿的互动伙伴会随思考、工具调用、子代理与报错实时演戏。
+- **护眼，也更好玩**：CI 强校验 WCAG AA 对比度与 SVG 安全红线；搭配 [Antigravity Studio](https://github.com/yuzhiqiang1993/antigravity-studio) 开启 **Composer HUD** 后，输入框上沿的互动精灵会随思考、工具调用、子代理与报错实时演戏。
 - **开源共创生态**：不用写前端代码，按 [AGENTS.md](AGENTS.md) 让 AI 协助打包提 PR，CI 自动生成对比度预览卡，合入即全网发版并登上创作者榜。
 
 <a name="安装主题"></a>
@@ -36,10 +36,10 @@ https://github.com/user-attachments/assets/bcd7dd99-fa3d-4079-85f9-09326bc74687
 
 不用折腾环境，30 秒就能用上：
 
-### 方式一：Antigravity Studio 一键装（推荐，解锁像素宠物）
+### 方式一：Antigravity Studio 一键装（推荐，解锁互动精灵）
 
 1. 在 [Antigravity Studio](https://github.com/yuzhiqiang1993/antigravity-studio) 打开 **应用定制 → 外观主题 → 主题广场**，选好主题点 **安装**（也可点 **预览编辑** 改配色/壁纸并导出 `.agtheme`）。
-2. 到 **已安装** 点 **立即应用**；开启 **Composer HUD** 即可在输入框上沿激活互动宠物。
+2. 到 **已安装** 点 **立即应用**；开启 **Composer HUD** 即可在输入框上沿激活互动精灵。
 
 ### 方式二：让 AI 助手一句话装好
 
@@ -80,7 +80,7 @@ https://github.com/user-attachments/assets/bcd7dd99-fa3d-4079-85f9-09326bc74687
 </table>
 
 - **三阶上下文进化**：`0–39%` **新人**（浓密黑发 + 珍珠奶茶）→ `40–69%` **骨干**（三根毛 + 冰美式 + 1:1 子代理小队）→ `70%+` **老炮**（格子衫 + 保温杯 + **报错假发弹飞**：“……别动，我扶下假发”）。
-- **直达体验**：[在线实时试玩码农进化论 →](https://yuzhiqiang1993.github.io/antigravity-themes/#yuzhiqiang1993/dev-evolution) · [查看源码](themes/yuzhiqiang1993/dev-evolution) · [零 JS 宠物开发规范](docs/COMPOSER_PET_SPEC.md)
+- **直达体验**：[在线实时试玩码农进化论 →](https://yuzhiqiang1993.github.io/antigravity-themes/#yuzhiqiang1993/dev-evolution) · [查看源码](themes/yuzhiqiang1993/dev-evolution) · [零 JS 互动精灵开发规范](docs/COMPOSER_PET_SPEC.md)
 
 <details>
 <summary>查看真实 Antigravity App 宿主实录（小章爱划水 · 状态联动 &amp; 1:1 子代理小队）</summary>
@@ -106,16 +106,16 @@ https://github.com/user-attachments/assets/bcd7dd99-fa3d-4079-85f9-09326bc74687
 
 <table>
   <tr>
-    <td width="50%" valign="top"><a href="https://yuzhiqiang1993.github.io/antigravity-themes/#yuzhiqiang1993/antigravity-studio"><img src="themes/yuzhiqiang1993/antigravity-studio/assets/home-light.svg" width="420" alt="小章爱划水"/></a><br/><strong><a href="themes/yuzhiqiang1993/antigravity-studio">小章爱划水</a></strong> · 日夜双模式 · 互动宠物<br/>本来想看看代码写完没，结果盯着输入框上那只章鱼游了三个来回。<br/><a href="https://yuzhiqiang1993.github.io/antigravity-themes/#yuzhiqiang1993/antigravity-studio">实时预览</a> · <a href="dist/antigravity-studio-4a215d63.agtheme">下载 v1.2.6</a> · <a href="https://github.com/yuzhiqiang1993">@yuzhiqiang1993</a></td>
-    <td width="50%" valign="top"><a href="https://yuzhiqiang1993.github.io/antigravity-themes/#msynannan/neon-night-city"><img src="themes/msynannan/neon-night-city/assets/home-light.svg" width="420" alt="霓虹夜城"/></a><br/><strong><a href="themes/msynannan/neon-night-city">霓虹夜城</a></strong> · 日夜双模式 · 互动宠物<br/>霓虹雨夜天台与白昼月面悬崖，配三阶赛博像素小队：双枪炮手、单分子线黑客与残影冲刺接力登场。<br/><a href="https://yuzhiqiang1993.github.io/antigravity-themes/#msynannan/neon-night-city">实时预览</a> · <a href="dist/neon-night-city-8b53c14a.agtheme">下载 v1.0.0</a> · <a href="https://github.com/msynannan">@msynannan</a></td>
+    <td width="50%" valign="top"><a href="https://yuzhiqiang1993.github.io/antigravity-themes/#yuzhiqiang1993/antigravity-studio"><img src="themes/yuzhiqiang1993/antigravity-studio/assets/home-light.svg" width="420" alt="小章爱划水"/></a><br/><strong><a href="themes/yuzhiqiang1993/antigravity-studio">小章爱划水</a></strong> · 日夜双模式 · 互动精灵<br/>本来想看看代码写完没，结果盯着输入框上那只章鱼游了三个来回。<br/><a href="https://yuzhiqiang1993.github.io/antigravity-themes/#yuzhiqiang1993/antigravity-studio">实时预览</a> · <a href="dist/antigravity-studio-4a215d63.agtheme">下载 v1.2.6</a> · <a href="https://github.com/yuzhiqiang1993">@yuzhiqiang1993</a></td>
+    <td width="50%" valign="top"><a href="https://yuzhiqiang1993.github.io/antigravity-themes/#msynannan/neon-night-city"><img src="themes/msynannan/neon-night-city/assets/home-light.svg" width="420" alt="霓虹夜城"/></a><br/><strong><a href="themes/msynannan/neon-night-city">霓虹夜城</a></strong> · 日夜双模式 · 互动精灵<br/>霓虹雨夜天台与白昼月面悬崖，配三阶赛博像素小队：双枪炮手、单分子线黑客与残影冲刺接力登场。<br/><a href="https://yuzhiqiang1993.github.io/antigravity-themes/#msynannan/neon-night-city">实时预览</a> · <a href="dist/neon-night-city-8b53c14a.agtheme">下载 v1.0.0</a> · <a href="https://github.com/msynannan">@msynannan</a></td>
   </tr>
   <tr>
     <td width="50%" valign="top"><a href="https://yuzhiqiang1993.github.io/antigravity-themes/#kkenny0/kami-theme"><img src="themes/kkenny0/kami-theme/assets/paper-light.svg" width="420" alt="Kami · 紙与墨"/></a><br/><strong><a href="themes/kkenny0/kami-theme">Kami · 紙与墨</a></strong> · 日夜双模式<br/>浅色以暖纸为底，深色以炭灰为底。首页配有双语引文、朱砂印章和渐隐纸纹。<br/><a href="https://yuzhiqiang1993.github.io/antigravity-themes/#kkenny0/kami-theme">实时预览</a> · <a href="dist/kami-theme-f1469184.agtheme">下载 v1.2.0</a> · <a href="https://github.com/kkenny0">@kkenny0</a></td>
-    <td width="50%" valign="top"><a href="https://yuzhiqiang1993.github.io/antigravity-themes/#msynannan/forest-calico"><img src="themes/msynannan/forest-calico/assets/home-light.svg" width="420" alt="幽林三花"/></a><br/><strong><a href="themes/msynannan/forest-calico">幽林三花</a></strong> · 日夜双模式 · 互动宠物<br/>晨光与月色掠过青苔小桥，配三阶养成像素三花猫：随上下文从顶嫩芽的小奶猫长成翻肚皮大肥猫，再到披青苔斗篷的提灯大猫带小猫巡游，压缩上下文即可回春。<br/><a href="https://yuzhiqiang1993.github.io/antigravity-themes/#msynannan/forest-calico">实时预览</a> · <a href="dist/forest-calico-c9be0801.agtheme">下载 v1.1.1</a> · <a href="https://github.com/msynannan">@msynannan</a></td>
+    <td width="50%" valign="top"><a href="https://yuzhiqiang1993.github.io/antigravity-themes/#msynannan/forest-calico"><img src="themes/msynannan/forest-calico/assets/home-light.svg" width="420" alt="幽林三花"/></a><br/><strong><a href="themes/msynannan/forest-calico">幽林三花</a></strong> · 日夜双模式 · 互动精灵<br/>晨光与月色掠过青苔小桥，配三阶养成像素三花猫：随上下文从顶嫩芽的小奶猫长成翻肚皮大肥猫，再到披青苔斗篷的提灯大猫带小猫巡游，压缩上下文即可回春。<br/><a href="https://yuzhiqiang1993.github.io/antigravity-themes/#msynannan/forest-calico">实时预览</a> · <a href="dist/forest-calico-c9be0801.agtheme">下载 v1.1.1</a> · <a href="https://github.com/msynannan">@msynannan</a></td>
   </tr>
   <tr>
-    <td width="50%" valign="top"><a href="https://yuzhiqiang1993.github.io/antigravity-themes/#lyh4123/dragon-palace-azure"><img src="themes/lyh4123/dragon-palace-azure/assets/home-light.jpg" width="420" alt="龙宫小青龙"/></a><br/><strong><a href="themes/lyh4123/dragon-palace-azure">龙宫小青龙</a></strong> · 日夜双模式 · 互动宠物<br/>晨光碧瓦与月夜深澜映照海底龙宫，一只圆滚滚的 Q 版小青龙抱珠打盹，开工时晃着小尾巴腾云踏浪。<br/><a href="https://yuzhiqiang1993.github.io/antigravity-themes/#lyh4123/dragon-palace-azure">实时预览</a> · <a href="dist/dragon-palace-azure-629003d8.agtheme">下载 v1.0.0</a> · <a href="https://github.com/lyh4123">@lyh4123</a></td>
-    <td width="50%" valign="top"><a href="https://yuzhiqiang1993.github.io/antigravity-themes/#yuzhiqiang1993/dev-evolution"><img src="themes/yuzhiqiang1993/dev-evolution/assets/home-light.svg" width="420" alt="码农进化论"/></a><br/><strong><a href="themes/yuzhiqiang1993/dev-evolution">码农进化论</a></strong> · 日夜双模式 · 互动宠物<br/>日夜双色写码工位，背后 PM 和 QA 轮流施压。从新人一路熬成老炮，发量见底，实力拉满。<br/><a href="https://yuzhiqiang1993.github.io/antigravity-themes/#yuzhiqiang1993/dev-evolution">实时预览</a> · <a href="dist/dev-evolution-972f8faf.agtheme">下载 v1.0.7</a> · <a href="https://github.com/yuzhiqiang1993">@yuzhiqiang1993</a></td>
+    <td width="50%" valign="top"><a href="https://yuzhiqiang1993.github.io/antigravity-themes/#lyh4123/dragon-palace-azure"><img src="themes/lyh4123/dragon-palace-azure/assets/home-light.jpg" width="420" alt="龙宫小青龙"/></a><br/><strong><a href="themes/lyh4123/dragon-palace-azure">龙宫小青龙</a></strong> · 日夜双模式 · 互动精灵<br/>晨光碧瓦与月夜深澜映照海底龙宫，一只圆滚滚的 Q 版小青龙抱珠打盹，开工时晃着小尾巴腾云踏浪。<br/><a href="https://yuzhiqiang1993.github.io/antigravity-themes/#lyh4123/dragon-palace-azure">实时预览</a> · <a href="dist/dragon-palace-azure-629003d8.agtheme">下载 v1.0.0</a> · <a href="https://github.com/lyh4123">@lyh4123</a></td>
+    <td width="50%" valign="top"><a href="https://yuzhiqiang1993.github.io/antigravity-themes/#yuzhiqiang1993/dev-evolution"><img src="themes/yuzhiqiang1993/dev-evolution/assets/home-light.svg" width="420" alt="码农进化论"/></a><br/><strong><a href="themes/yuzhiqiang1993/dev-evolution">码农进化论</a></strong> · 日夜双模式 · 互动精灵<br/>日夜双色写码工位，背后 PM 和 QA 轮流施压。从新人一路熬成老炮，发量见底，实力拉满。<br/><a href="https://yuzhiqiang1993.github.io/antigravity-themes/#yuzhiqiang1993/dev-evolution">实时预览</a> · <a href="dist/dev-evolution-972f8faf.agtheme">下载 v1.0.7</a> · <a href="https://github.com/yuzhiqiang1993">@yuzhiqiang1993</a></td>
   </tr>
 </table>
 
@@ -188,7 +188,7 @@ Issue 投稿不触发自动校验与预览卡，且后续升级版本较麻烦�
 
 同作者维护的纯本地桌面端工具 **[Antigravity Studio](https://github.com/yuzhiqiang1993/antigravity-studio)**（无遥测，支持 macOS / Windows / Linux）：
 
-- **主题工坊 & Composer HUD**：一键安装/更新本仓库主题、实时调色导出，并在输入框上沿跑起互动宠物与速率状态条。
+- **主题工坊 & Composer HUD**：一键安装/更新本仓库主题、实时调色导出，并在输入框上沿跑起互动精灵与速率状态条。
 - **多账号池 & BYOK 代理**：自动接入 App / IDE / CLI / VS Code，撞限流自动切号，支持自带 Key 接 30+ 模型预设。
 - **子代理分流 & 本地统计**：按子代理角色分流省主力额度，跨端汇总会话记录、本地核算用量与加密同步。
 

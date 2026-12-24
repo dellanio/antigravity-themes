@@ -10,10 +10,10 @@ Share your Antigravity `/theme` pack with the community. You can hand-craft the 
 
 Every theme merged via PR is packaged and published automatically by CI:
 
-1. **Live showcase page & Studio store listing**: Published straight to **Antigravity Studio** (one-click preview, remix, and install) and the **[interactive Theme Showcase](https://yuzhiqiang1993.github.io/antigravity-themes/)** with a shareable permalink (`.../#<github-handle>/<theme-slug>`) showing your animated wallpapers, Light/Dark modes, and live pixel pet.
+1. **Live showcase page & Studio store listing**: Published straight to **Antigravity Studio** (one-click preview, remix, and install) and the **[interactive Theme Showcase](https://yuzhiqiang1993.github.io/antigravity-themes/)** with a shareable permalink (`.../#<github-handle>/<theme-slug>`) showing your animated wallpapers, Light/Dark modes, and live interactive sprite.
 2. **7-day new-arrival spotlight & community leaderboard**: Newly merged community themes automatically receive a **New** badge and up to **7 days of front-row spotlight** on the default Studio Discover page plus the **Newest** feed, so fresh work never gets buried. Your GitHub avatar, profile link, and works sync across both READMEs, the showcase creator wall, and Studio. Maintainers are listed separately so community creators compete for **🥇 / 🥈 / 🥉**, and **4 of the 6 README featured gallery slots** are reserved for community themes.
-3. **Live installs, likes & automatic update alerts**: Studio aggregates deduplicated installs, likes, and saves into your creator score (`Themes × 100 + Dual-mode × 25 + Composer Pet × 35 + Installs + Likes × 3 + Saves × 2`). Themes with an interactive `composerPet` also get a dedicated badge and filter in Studio. Bumping `version` (e.g. `1.0.0 → 1.1.0`) in a follow-up PR notifies all installed users automatically.
-4. **Full contributor credit & automated review**: PR merges count toward GitHub Contributors; CI runs security and WCAG AA checks, posts a visual side-by-side preview card with wallpaper & pet sprites, builds `.agtheme`, and purges the CDN automatically.
+3. **Live installs, likes & automatic update alerts**: Studio aggregates deduplicated installs, likes, and saves into your creator score (`Themes × 100 + Dual-mode × 25 + Interactive Sprite × 35 + Installs + Likes × 3 + Saves × 2`). Themes with an interactive `composerPet` sprite also get a dedicated badge and filter in Studio. Bumping `version` (e.g. `1.0.0 → 1.1.0`) in a follow-up PR notifies all installed users automatically.
+4. **Full contributor credit & automated review**: PR merges count toward GitHub Contributors; CI runs security and WCAG AA checks, posts a visual side-by-side preview card with wallpaper & interactive sprites, builds `.agtheme`, and purges the CDN automatically.
 
 ---
 
@@ -21,22 +21,22 @@ Every theme merged via PR is packaged and published automatically by CI:
 
 ### 1. Build & open a PR with an AI coding agent (recommended)
 
-This repo ships machine-readable [AGENTS.md](AGENTS.md) and [COMPOSER_PET_SPEC.en.md](docs/COMPOSER_PET_SPEC.en.md) guides for Antigravity, Claude Code, Codex, Cursor, etc. Fill in the **3 brackets** below and paste the prompt to your agent to design a dual-mode theme with a custom pixel pet and open a PR end to end:
+This repo ships machine-readable [AGENTS.md](AGENTS.md) and [COMPOSER_PET_SPEC.en.md](docs/COMPOSER_PET_SPEC.en.md) guides for Antigravity, Claude Code, Codex, Cursor, etc. Fill in the **3 brackets** below and paste the prompt to your agent to design a dual-mode theme with a custom interactive sprite and open a PR end to end:
 
 ```markdown
-Create a dual-mode (Light & Dark) Antigravity theme with an interactive Composer Pet for https://github.com/yuzhiqiang1993/antigravity-themes and open a Pull Request.
+Create a dual-mode (Light & Dark) Antigravity theme with an interactive Composer Sprite (`composerPet`) for https://github.com/yuzhiqiang1993/antigravity-themes and open a Pull Request.
 
 My customization:
 - GitHub handle: [your-github-handle]
 - Theme scene & mood: [e.g. Rainy Ramen Alley — warm sunlit wooden shop by day, glowing red lanterns and misty neon rain by night]
-- Composer Pet character: [e.g. Pixel Shiba Inu wearing a red scarf, loves napping and drops playful quips while I code]
+- Interactive sprite character: [e.g. Pixel Shiba Inu wearing a red scarf, or a cyberpunk chibi hacker, loves napping and drops playful quips while I code]
 
 Workflow & quality requirements:
 1. Clone or fork the repo, read `AGENTS.md` and `docs/COMPOSER_PET_SPEC.en.md`, and reference `themes/yuzhiqiang1993/antigravity-studio/`, `themes/yuzhiqiang1993/shiba-on-duty/`, and `themes/msynannan/forest-calico/`.
 2. Place all files strictly under `themes/<my-github-handle>/<kebab-case-slug>/`. Do NOT edit `dist/`, `i18n/`, `registry.json`, `README.md`, `README.zh-CN.md`, or other authors' directories.
 3. Dual-mode palette (`themes/light.json` + `themes/dark.json`): craft genuine day/night lighting contrast rather than a simple inversion; fill `seeds` and all 18 `syntax` tokens, verify WCAG AA contrast via script (target >= 7:1 body, >= 3.5:1 comments), and avoid reserved preset labels.
 4. Animated SVGs (`assets/home-{light,dark}.svg`, `assets/chat-{light,dark}.svg`): keep hero artwork in the upper half (`y: 40..420`) fading smoothly into background, keep home SVGs ideally <= 64 KiB with subtle CSS `@keyframes` and `prefers-reduced-motion`; keep chat wallpaper details along left/right edges so the reading center stays clean; forbid scripts, foreignObject, and external URLs.
-5. Composer Pet (`composerPet`): script-generate a `512×256` (`single-4x8`, 64×64 cells, transparent PNG, <= 64 KiB) pixel sprite sheet with feet near `y ≈ 55..56` covering all 32 frames (Row 0 idle, Row 1 walk/dash, Row 2 work/wave, Row 3 sleep/error/6-frame 1→2→3 thinking dots); configure Light/Dark bubble palettes, appropriate effect flags, and all 22 natural bilingual (`en` & `zh-CN`) captions (keep `{sec}`/`{tps}`, <= 28 chars each).
+5. Interactive Sprite (`composerPet`): script-generate a `512×256` (`single-4x8`, 64×64 cells, transparent PNG, <= 64 KiB) pixel sprite sheet with feet near `y ≈ 55..56` covering all 32 frames (Row 0 idle, Row 1 walk/dash, Row 2 work/wave, Row 3 sleep/error/6-frame 1→2→3 thinking dots); configure Light/Dark bubble palettes, appropriate effect flags, and all 22 natural bilingual (`en` & `zh-CN`) captions (keep `{sec}`/`{tps}`, <= 28 chars each).
 6. Self-check & PR: visually inspect rendered wallpapers and sprite frames, run `node scripts/build-registry.mjs --check` until 0 errors, confirm `author.url` and `i18n`, then fork and open a PR.
 ```
 
@@ -123,7 +123,7 @@ Every PR runs `check-pr-guard.mjs` and `node scripts/build-registry.mjs --check`
    - Contributors are solely responsible for their submissions. If a theme references third-party IP elements, the contributor must obtain appropriate permission (or comply with the rights holder's licensing terms) and clearly present it as an unofficial tribute without implying official affiliation.
    - Directly redistributing official artwork, screenshots, or ripped game assets, misusing official trademarks/logos, NSFW content, ads, or spam are strictly prohibited.
    - Valid copyright/trademark notices submitted via the [Takedown Request form](https://github.com/yuzhiqiang1993/antigravity-themes/issues/new?template=takedown-request.yml) are removed promptly after verification.
-9. **Optional declarative Composer Pet**: See [Composer Pet Specification](docs/COMPOSER_PET_SPEC.en.md), `themes/yuzhiqiang1993/antigravity-studio/`, and `themes/yuzhiqiang1993/shiba-on-duty/` to add an interactive pixel/illustrated companion with zero JavaScript.
+9. **Optional declarative Interactive Sprite (`composerPet`)**: See [Composer Sprite Specification](docs/COMPOSER_PET_SPEC.en.md), `themes/yuzhiqiang1993/antigravity-studio/`, and `themes/yuzhiqiang1993/shiba-on-duty/` to add an interactive pixel/illustrated sprite (creatures or humanoids) with zero JavaScript.
 
 ---
 
@@ -144,7 +144,7 @@ If you are the original author and want to unpublish your own theme, open a Pull
 ## Local Preview, Real App Testing & Validation
 
 ```bash
-# 1. Launch the zero-dependency local interactive previewer (Light/Dark, wallpapers, all pet states, live reload)
+# 1. Launch the zero-dependency local interactive previewer (Light/Dark, wallpapers, all sprite states, live reload)
 node scripts/preview-local.mjs themes/<your-github-handle>/<theme-slug>
 
 # 2. Run all CI checks locally (Node 18+, zero npm dependencies)

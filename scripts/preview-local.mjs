@@ -939,8 +939,8 @@ function renderHtml(initialPack) {
     <aside class="col-right">
       <div class="card">
         <div class="card-head">
-          <h3 class="card-title">宠物状态机模拟</h3>
-          <span class="badge" id="petStatusBadge">无宠物配置</span>
+          <h3 class="card-title">精灵状态机模拟</h3>
+          <span class="badge" id="petStatusBadge">无精灵配置</span>
         </div>
         <div id="stageSwitchWrap" hidden style="margin-bottom:10px;padding-bottom:10px;border-bottom:1px solid var(--border)">
           <div class="ctrl-label" style="margin-bottom:6px"><span>成长阶段演进（stages）</span><strong id="stageRuleTag">基础形态</strong></div>
