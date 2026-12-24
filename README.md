@@ -26,7 +26,7 @@ https://github.com/user-attachments/assets/c91ee7b4-44ab-4c8b-9be5-0ff338923e95
 
 <a name="dev-evolution"></a>
 
-## Flagship Showcase: Dev Evolution (`dev-evolution` v1.0.10)
+## Flagship Showcase: Dev Evolution (`dev-evolution` v1.0.11)
 
 > The PM changes the specs on your left. QA files bugs on your right. From rookie to pro, you gain skills and lose hair.
 
