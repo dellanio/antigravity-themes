@@ -2,7 +2,7 @@
   "i18n": {
     "en": {
       "displayName": "Dev Evolution",
-      "description": "Day & night coding desk with PM and QA hovering behind. Grind from rookie to veteran: hairline gone, skills maxed.",
+      "description": "The PM changes the specs on your left. QA files bugs on your right. From rookie to pro, you gain skills and lose hair.",
       "labels": {
         "light": "Dev Evolution",
         "dark": "Dev Evolution"
@@ -10,7 +10,7 @@
     },
     "zh-CN": {
       "displayName": "码农进化论",
-      "description": "日夜双色写码工位，背后 PM 和 QA 轮流施压。从新人一路熬成老炮，发量见底，实力拉满。",
+      "description": "左边产品改需求，右边测试提 Bug。从初出茅庐到独当一面，技术越来越强，头发越来越少。",
       "labels": {
         "light": "码农进化论",
         "dark": "码农进化论"

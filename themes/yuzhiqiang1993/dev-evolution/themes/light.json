@@ -46,7 +46,7 @@
     "home": {
       "src": "assets/home-light.svg",
       "rendering": "auto",
-      "opacity": 0.94
+      "opacity": 1
     },
     "chat": {
       "src": "assets/chat-light.svg",
