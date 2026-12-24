@@ -209,7 +209,7 @@ Issue submissions skip automated CI checks and preview cards. Only if you cannot
 
 ## Companion App: Antigravity Studio
 
-Local desktop companion by the same author **[Antigravity Studio](https://github.com/yuzhiqiang1993/antigravity-studio/blob/main/README.en.md)** (zero telemetry, macOS / Windows / Linux):
+Local desktop companion by the same author **[Antigravity Studio](https://github.com/yuzhiqiang1993/antigravity-studio/blob/main/README.en.md)** (macOS / Windows / Linux):
 
 - **Theme workshop & Composer HUD**: One-click installs/updates, visual palette/wallpaper editing, and live interactive Composer Sprites above your prompt bar.
 - **Multi-account pool & BYOK proxy**: Auto-connects App / IDE / CLI / VS Code, rotates accounts on rate limits, and routes 30+ custom/local model presets.
@@ -226,6 +226,6 @@ Local desktop companion by the same author **[Antigravity Studio](https://github
 
 ## License
 
-[![MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red?style=flat-square)](LICENSE)
+[![License](https://img.shields.io/github/license/yuzhiqiang1993/antigravity-themes?style=flat-square)](LICENSE)
 
-[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE) — excludes Anthropic, PBC and its affiliates (see Section 2).
+MIT — see [LICENSE](LICENSE).

@@ -213,7 +213,7 @@ Issue 投稿不触发自动校验与预览卡，且后续升级版本较麻烦�
 
 ## 配套工具：Antigravity Studio
 
-同作者维护的纯本地桌面端工具 **[Antigravity Studio](https://github.com/yuzhiqiang1993/antigravity-studio)**（无遥测，支持 macOS / Windows / Linux）：
+同作者维护的本地桌面端工具 **[Antigravity Studio](https://github.com/yuzhiqiang1993/antigravity-studio)**（支持 macOS / Windows / Linux）：
 
 - **主题工坊 & Composer HUD**：一键安装/更新本仓库主题、实时调色导出，并在输入框上沿跑起互动精灵与速率状态条。
 - **多账号池 & BYOK 代理**：自动接入 App / IDE / CLI / VS Code，撞限流自动切号，支持自带 Key 接 30+ 模型预设。
@@ -230,6 +230,6 @@ Issue 投稿不触发自动校验与预览卡，且后续升级版本较麻烦�
 
 ## License
 
-[![MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red?style=flat-square)](LICENSE)
+[![License](https://img.shields.io/github/license/yuzhiqiang1993/antigravity-themes?style=flat-square)](LICENSE)
 
-[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE) — 排除 Anthropic, PBC 及其关联方（见第 2 条）。
+MIT — 详见 [LICENSE](LICENSE)。
