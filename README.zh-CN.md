@@ -18,10 +18,10 @@
 
 </div>
 
-https://github.com/user-attachments/assets/bcd7dd99-fa3d-4079-85f9-09326bc74687
+https://github.com/user-attachments/assets/921e2a15-8be1-4875-a59c-1d4b73d20c22
 
 <p align="center">
-  <sub>▲ 中文语音导览：2 分钟看懂仓库怎么用，以及 <a href="https://yuzhiqiang1993.github.io/antigravity-themes/#yuzhiqiang1993/dev-evolution"><b>「码农进化论」</b></a> 的日夜工位、PM/QA 吐槽与三阶发量进化</sub>
+  <sub>▲ 约 1 分 45 秒真机实录中文语音导览：以 <a href="https://yuzhiqiang1993.github.io/antigravity-themes/#yuzhiqiang1993/dev-evolution"><b>「码农进化论」</b></a> 演示真实 Antigravity App 日夜工位、PM/QA 围观吐槽、三阶发量进化与假发弹飞彩蛋</sub>
 </p>
 
 <a name="码农进化论"></a>

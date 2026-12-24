@@ -18,10 +18,10 @@
 
 </div>
 
-https://github.com/user-attachments/assets/adf1aef3-bc00-415b-bb73-827fc4805a6a
+https://github.com/user-attachments/assets/c91ee7b4-44ab-4c8b-9be5-0ff338923e95
 
 <p align="center">
-  <sub>▲ 2-minute narrated tour: what this registry does, spotlighting <a href="https://yuzhiqiang1993.github.io/antigravity-themes/#yuzhiqiang1993/dev-evolution"><b>Dev Evolution</b></a>—day/night desk banter, PM &amp; QA hecklers, and 3-stage hairline evolution</sub>
+  <sub>▲ 1m 40s narrated tour with real Antigravity App footage, spotlighting <a href="https://yuzhiqiang1993.github.io/antigravity-themes/#yuzhiqiang1993/dev-evolution"><b>Dev Evolution</b></a>—day/night desk banter, PM &amp; QA hecklers, 3-stage hairline evolution, and the wig-pop error gag</sub>
 </p>
 
 <a name="dev-evolution"></a>
