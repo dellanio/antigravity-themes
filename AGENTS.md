@@ -163,7 +163,13 @@ Themes can optionally ship an interactive pixel-art or illustrated companion tha
   - Or supply separate `spriteLight` and `spriteDark` (each 4×8 or 5×8).
 - **Optional customization**: `rendering` (`"pixelated"` | `"auto"`), `facing` (`"left"` | `"right"`), `displaySize` (`28..64`; `44..50` for pets, `52..58` for chibi humanoids), `narrowSize` (`24..52`), `groundOffsetY` (`-10..20`), `palette.{light,dark}.{water,glint,paper,ink}` (opaque hex), `effects.{ripple,bubbles,subagentSquad}`, and plain-text bilingual `captions` (`en` / `zh-CN`, each `<= 28` chars). Custom sprites use gentle breathing in `sleep` (no vertical squash) and grounded motion in `Row 4` `waitConfirm`.
 
-### 3.6 Pre-PR Checklist & Prohibitions
+### 3.6 Content & Copyright Policy
+
+- **Free & open source**: Both Antigravity Themes and Antigravity Studio are free and open source.
+- **Originality & third-party IP responsibility**: Original themes are encouraged. This registry neither encourages nor endorses unauthorized third-party IP derivatives. If a user's theme references third-party IP elements, remind them that they must obtain appropriate permission (or comply with the rights holder's terms) and clearly frame it as an unofficial tribute without implying official affiliation. **Never** copy/redistribute official artwork, ripped game assets, screenshots, or official logos/trademarks, and never include NSFW content or ads.
+- **Notice & Takedown**: Rights holders can request immediate removal via the [Takedown Request Issue](https://github.com/yuzhiqiang1993/antigravity-themes/issues/new?template=takedown-request.yml).
+
+### 3.7 Pre-PR Checklist & Prohibitions
 
 1. Run the official validator from the repo root:
    ```bash
@@ -179,3 +185,14 @@ Themes can optionally ship an interactive pixel-art or illustrated companion tha
    ```
 3. **DO NOT edit or commit `dist/*.agtheme`, `i18n/*.json`, `registry.json`, `README.md`, or `README.zh-CN.md` in a PR.** Only commit files under `themes/<github-handle>/<theme-slug>/`. GitHub Actions will automatically rebuild packages, update `registry.json` and `i18n/`, refresh both `README.md` and `README.zh-CN.md`, and purge CDN cache after merge.
 4. Reference existing dual-mode themes such as `themes/yuzhiqiang1993/iron-pink/` or `themes/yuzhiqiang1993/nordic-snow/` when in doubt.
+
+---
+
+## 4. How to Remove an Existing Theme (Deletion PR Workflow)
+
+When a theme author asks you to remove their published theme from this registry:
+
+1. **Verify authorship first**: Confirm the user's GitHub handle matches both `themes/<github-handle>/` and the `author.url` in that theme's `plugin.json` on `main`. If the user is a third-party rights holder or no longer controls the original GitHub account, direct them to the [Takedown Request Issue](https://github.com/yuzhiqiang1993/antigravity-themes/issues/new?template=takedown-request.yml) instead of a PR.
+2. **Ask for a clear Removal Reason**: Always confirm why the author wants to remove the theme (e.g., unmaintained, replaced by a new theme, voluntary withdrawal) and include it explicitly under `Removal Reason:` in the PR description—CI rejects deletion PRs without a stated reason.
+3. **Remove the entire theme directory cleanly**: Delete all files under `themes/<github-handle>/<theme-slug>/` (leaving zero residual files). **DO NOT** touch `dist/`, `i18n/`, `registry.json`, `README.md`, `README.zh-CN.md`, or any other theme.
+4. **Validate before opening the PR**: Run `node scripts/build-registry.mjs --check` to ensure all remaining themes still pass with 0 errors, then open the PR from the author's GitHub account. CI will post a **Theme Removal Review Card** for manual maintainer confirmation before merge.

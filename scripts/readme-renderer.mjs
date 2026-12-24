@@ -438,6 +438,31 @@ function collectThemeSuggestions(parsed) {
   return { en, zh };
 }
 
+function renderRemovedThemesSection(removedThemes) {
+  const lines = [];
+  for (const item of removedThemes) {
+    const title = item.displayNameZh
+      ? `${item.displayNameZh} · ${item.displayName}`
+      : item.displayName || item.slug;
+    const baseAuthorText = item.baseAuthorGithub ? `@${item.baseAuthorGithub}` : `themes/${item.dirAuthor}/`;
+    const verifyText = item.authorMatched
+      ? `✅ Verified original author (\`@${escapeMd(item.actor)}\` matches \`themes/${escapeMd(item.dirAuthor)}/\` & \`author.url\` \`${escapeMd(baseAuthorText)}\`) / 已核验为原作者本人`
+      : item.isMaintainerAction
+        ? `🛠️ Maintainer removal (\`@${escapeMd(item.actor)}\` removing \`${escapeMd(baseAuthorText)}\`) / 维护者执行下架`
+        : `⚠️ Unverified author (\`@${escapeMd(item.actor)}\` vs \`${escapeMd(baseAuthorText)}\`) / 身份待核验`;
+    const reasonText = item.removalReason
+      ? escapeMd(item.removalReason)
+      : '*(Not provided / 未填写)*';
+    lines.push(`#### 🗑️ ${escapeMd(title)} (\`v${escapeMd(item.version)}\`)`);
+    lines.push('');
+    lines.push(`- **UID & Path**: \`${escapeMd(item.uid)}\` · \`${escapeMd(item.dir)}/\``);
+    lines.push(`- **Author Verification / 作者核验**: ${verifyText}`);
+    lines.push(`- **Removal Reason / 删除原因**: ${reasonText}`);
+    lines.push('');
+  }
+  return lines;
+}
+
 export function buildPrPreviewMarkdown(parsedPacks, changedFiles, options = {}) {
   const {
     headRepo = '',
@@ -445,6 +470,7 @@ export function buildPrPreviewMarkdown(parsedPacks, changedFiles, options = {}) 
     guardMarkdown = '',
     guardFailed = false,
     failureEntries = [],
+    removedThemes = [],
   } = options;
 
   const safeHeadRepo = /^[a-zA-Z0-9_.-]+\/[a-zA-Z0-9_.-]+$/.test(String(headRepo)) ? headRepo : '';
@@ -478,9 +504,9 @@ export function buildPrPreviewMarkdown(parsedPacks, changedFiles, options = {}) 
       }
     } else {
       lines.push(
-        'Thanks for the PR! The theme itself passed, though a few files outside your theme folder (or an unbumped `version`) tripped the guard above. Reverting those edits and pushing again will clear it.',
+        'Thanks for the PR! The theme check itself passed, though the ownership/version/removal guard above did not pass. Fixing the items listed above (or updating the PR description with a Removal Reason) and re-running will clear it.',
         '',
-        '感谢提 PR！主题本身已经过审，但上面的权限或版本号检查没过。把范围外的改动撤掉（或更新已有主题时升一下 `version`）再推一次就可以了。',
+        '感谢提 PR！主题基础校验已通过，但上面的权限、版本号或删除原因检查未通过。按上方提示修正（若是删除主题，直接在 PR 正文补填删除原因保存）后会自动重跑。',
       );
     }
     return lines.join('\n').trim();
@@ -495,6 +521,27 @@ export function buildPrPreviewMarkdown(parsedPacks, changedFiles, options = {}) 
     if (parts.length >= 4) changedDirs.add(`themes/${parts[1]}/${parts[2]}`);
   }
   const matched = parsedPacks.filter((p) => changedDirs.has(p.candidate.sourcePath));
+  if (matched.length === 0 && removedThemes.length > 0) {
+    const lines = [
+      '<!-- antigravity-theme-pr-preview -->',
+      '### 🗑️ Antigravity Theme Removal Review Card',
+      '',
+      'This PR requests removing an existing theme from the registry. All remaining theme packs passed validation. Merging will automatically remove it from `registry.json`, `dist/`, `i18n/`, and both READMEs, and purge CDN caches (users who already installed it locally are unaffected).',
+      '',
+      '此 PR 申请从主题库中删除已有主题，其余主题均已通过校验。合入后 CI 将自动从 `registry.json`、`dist/`、`i18n/` 与 README 中移除并刷新 CDN 缓存（不会影响已安装用户的本地文件）。',
+      '',
+    ];
+    if (guardMarkdown) {
+      lines.push(guardMarkdown.trim(), '');
+    }
+    lines.push(...renderRemovedThemesSection(removedThemes));
+    lines.push(
+      '---',
+      '> ⚠️ **Maintainer Confirmation Required / 维护者人工复核**：请确认删除者确为原作者本人（或合法授权/投诉下架）且删除原因合理后再手动合并，**请勿自动合并删除 PR**。',
+    );
+    return lines.join('\n');
+  }
+
   if (matched.length === 0) {
     const lines = [
       '<!-- antigravity-theme-pr-preview -->',
@@ -629,7 +676,16 @@ export function buildPrPreviewMarkdown(parsedPacks, changedFiles, options = {}) 
     }
   }
 
-  lines.push('---', 'Maintainer check / 维护者确认：视觉效果和版权没问题即可直接合入。');
+  if (removedThemes.length > 0) {
+    lines.push('### 🗑️ Theme Removals in This PR / 本次 PR 包含的主题删除', '');
+    lines.push(...renderRemovedThemesSection(removedThemes));
+    lines.push(
+      '---',
+      '> ⚠️ **Maintainer Confirmation Required / 维护者人工复核**：本次 PR 包含主题删除操作，请人工核验删除者身份与删除原因后再决定是否合并。',
+    );
+  } else {
+    lines.push('---', 'Maintainer check / 维护者确认：视觉效果和版权没问题即可直接合入。');
+  }
   return lines.join('\n');
 }
 

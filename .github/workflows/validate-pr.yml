@@ -2,7 +2,7 @@ name: Validate Theme PR
 
 on:
   pull_request_target:
-    types: [opened, synchronize, reopened]
+    types: [opened, synchronize, reopened, edited]
 
 concurrency:
   group: validate-pr-${{ github.event.pull_request.number }}
@@ -71,6 +71,7 @@ jobs:
         env:
           BASE_SHA: ${{ github.event.pull_request.base.sha }}
           PR_ACTOR: ${{ github.event.pull_request.user.login }}
+          PR_BODY: ${{ github.event.pull_request.body }}
           HEAD_REPO: ${{ github.event.pull_request.head.repo.full_name }}
           HEAD_SHA: ${{ github.event.pull_request.head.sha }}
           SCRIPTS_DIR: ${{ steps.prep.outputs.scripts_dir }}
@@ -79,14 +80,20 @@ jobs:
           set +e
           REPORT_PATH="$RUNNER_TEMP/pr-review/report.md"
           GUARD_PATH="$RUNNER_TEMP/pr-guard.md"
+          GUARD_JSON="$RUNNER_TEMP/pr-guard.json"
+          BODY_PATH="$RUNNER_TEMP/pr-body.txt"
           CHANGED_PATH="$RUNNER_TEMP/pr-changed-files.txt"
+
+          BODY_PATH="$BODY_PATH" node -e "require('node:fs').writeFileSync(process.env.BODY_PATH, process.env.PR_BODY || '', 'utf8')"
 
           node "$SCRIPTS_DIR/check-pr-guard.mjs" \
             --actor "$PR_ACTOR" \
             --base-ref "$BASE_SHA" \
             --repo-root "$PR_DATA" \
             --changed-files-file "$CHANGED_PATH" \
-            --report "$GUARD_PATH"
+            --pr-body-file "$BODY_PATH" \
+            --report "$GUARD_PATH" \
+            --json-out "$GUARD_JSON"
           GUARD_EXIT=$?
 
           GUARD_FLAG=""
@@ -99,6 +106,7 @@ jobs:
             --pr-report "$REPORT_PATH" \
             --changed-files-file "$CHANGED_PATH" \
             --guard-report "$GUARD_PATH" \
+            --guard-json "$GUARD_JSON" \
             --head-repo "$HEAD_REPO" \
             --head-sha "$HEAD_SHA" \
             $GUARD_FLAG

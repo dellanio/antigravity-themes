@@ -48,6 +48,7 @@ const CHANGED_FILES_FILE = readArgValue('--changed-files-file');
 const HEAD_REPO_ARG = readArgValue('--head-repo');
 const HEAD_SHA_ARG = readArgValue('--head-sha');
 const GUARD_REPORT_PATH = readArgValue('--guard-report');
+const GUARD_JSON_PATH = readArgValue('--guard-json');
 const GUARD_FAILED = process.argv.includes('--guard-failed');
 
 const MAX_MANIFEST_BYTES = 32 * 1024;
@@ -1684,6 +1685,17 @@ async function main() {
     GUARD_REPORT_PATH && fs.existsSync(GUARD_REPORT_PATH)
       ? fs.readFileSync(GUARD_REPORT_PATH, 'utf8').trim()
       : '';
+  let removedThemes = [];
+  if (GUARD_JSON_PATH && fs.existsSync(GUARD_JSON_PATH)) {
+    try {
+      const parsedGuard = JSON.parse(fs.readFileSync(GUARD_JSON_PATH, 'utf8'));
+      if (Array.isArray(parsedGuard?.removedThemes)) {
+        removedThemes = parsedGuard.removedThemes;
+      }
+    } catch {
+      // 忽略损坏的 guard JSON
+    }
+  }
 
   const emitFailureReportAndExit = () => {
     if (PR_REPORT_PATH) {
@@ -1693,6 +1705,7 @@ async function main() {
         guardMarkdown,
         guardFailed: GUARD_FAILED,
         failureEntries,
+        removedThemes,
       });
       writePrReportFile(path.resolve(PR_REPORT_PATH), md);
       console.log(`Wrote PR failure report to ${PR_REPORT_PATH}.`);
@@ -1768,6 +1781,7 @@ async function main() {
       headSha: HEAD_SHA_ARG,
       guardMarkdown,
       guardFailed: GUARD_FAILED,
+      removedThemes,
     });
     writePrReportFile(path.resolve(PR_REPORT_PATH), md);
     console.log(`Wrote PR preview report to ${PR_REPORT_PATH}.`);

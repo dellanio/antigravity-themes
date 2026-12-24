@@ -129,7 +129,26 @@ PR 提交后，CI（`node scripts/build-registry.mjs --check`）会自动运行�
    - SVG 内严禁包含 `<script>`、`javascript:`、`foreignObject`、`on*=` 事件、`<!DOCTYPE` 或外部资源 `href`/`url(...)`（仅允许静态图形与纯 CSS `@keyframes` 动画，推荐配合 `@media (prefers-reduced-motion: reduce)`）。
 6. **必须有合法色板与 WCAG AA 对比度（CI 硬门禁）**：`seeds` 需提供有效的不透明十六进制 `background`、`foreground`、`primary`（建议完整补齐 `primaryForeground`、`codeForeground` 与 18 项 `syntax` token）。CI 强制检查正文对比度 `>= 4.5:1`、按钮对比度 `>= 4.5:1`、注释对比度 `>= 3.0:1`。
 7. **语义化版本号递增**：`plugin.json` 中的 `version` 需采用 `major.minor.patch` 格式（如 `1.0.0`）。更新已有主题时必须调高版本号，否则 CI 会拦截。
-8. **可选：输入框互动伙伴（`composerPet`）**：想要像官方 Studio 主题一样在输入框上沿拥有随思考/编辑文件/飙速输出/等待确认/多子代理实时联动的专属像素伙伴，只需按 [Composer Pet 制作规范](docs/COMPOSER_PET_SPEC.md) 提供 1 张 4×8 或 8×8 透明 PNG/WebP 精灵图（`≤ 128 KiB`）并在 `plugin.json` 声明 `composerPet`，零 JS 即可获得全套细化动效。参考样板：`themes/yuzhiqiang1993/antigravity-studio/`、`themes/yuzhiqiang1993/shiba-on-duty/`。
+8. **内容与版权责任（原创优先 + 投诉即删）**：
+   - Antigravity Themes 与 Antigravity Studio 均完全免费开源；本仓库鼓励原创设计，**不鼓励也不背书任何未经授权的第三方 IP 内容**。
+   - 创作者须自行对所提交素材的权属负责；若主题涉及第三方 IP 元素，创作者应自行取得相应许可（或确认符合权利方授权条款）并在说明中体现非官方致敬性质，不得暗示官方合作或授权。
+   - **严格禁止**直接搬运官方原画、立绘、截图或游戏解包资源，禁止擅用官方商标/Logo，禁止 NSFW、广告引流或低质灌水。
+   - 如收到权利人有效版权投诉（[版权申诉 / 下架表单](https://github.com/yuzhiqiang1993/antigravity-themes/issues/new?template=takedown-request.yml)），核实后将第一时间下架并清理归档与 CDN 缓存。
+9. **可选：输入框互动伙伴（`composerPet`）**：想要像官方 Studio 主题一样在输入框上沿拥有随思考/编辑文件/飙速输出/等待确认/多子代理实时联动的专属像素伙伴，只需按 [Composer Pet 制作规范](docs/COMPOSER_PET_SPEC.md) 提供 1 张 4×8 或 8×8 透明 PNG/WebP 精灵图（`≤ 128 KiB`）并在 `plugin.json` 声明 `composerPet`，零 JS 即可获得全套细化动效。参考样板：`themes/yuzhiqiang1993/antigravity-studio/`、`themes/yuzhiqiang1993/shiba-on-duty/`。
+
+---
+
+## 删除已有主题（PR 通道）
+
+原作者如需撤回或下架自己已发布的主题，请通过 Pull Request 提交删除申请，流程如下：
+
+1. **仅限原作者本人操作**：发起 PR 的 GitHub 账号必须同时匹配目标目录 `themes/<your-github-handle>/` 以及主分支该主题 `plugin.json` 中登记的 `author.url`；严禁删除他人主题。
+2. **完整删除整个主题目录**：一次性删除 `themes/<your-github-handle>/<theme-slug>/` 下的全部文件，不要留下残余文件，也**不要**手动修改 `dist/`、`i18n/`、`registry.json`、`README.md` 或 `README.zh-CN.md`。
+3. **在 PR 正文中写明删除原因（CI 强制校验）**：按 PR 模板勾选作者身份确认，并在 `删除原因 (Removal Reason)` 中说明为何删除（例如：不再维护、迁移至新主题、主动规避版权风险、作者自愿撤回等）。若忘记填写，直接编辑补充 PR 描述保存即可自动重跑 CI。
+4. **维护者人工复核后合并**：CI 通过后会生成「主题删除审查卡」列明作者核验结果与删除原因；**删除 PR 不会自动合并**，须由维护者人工确认删除者确为原作者本人且原因合理后再合入。
+5. **合并后的影响**：GitHub Actions 会自动从 `registry.json`、`dist/*.agtheme`、`i18n/*.json` 与中英文 README 中移除该主题并清理 CDN 缓存（不会远程删除已安装用户的本地副本）。
+
+> 若你因 GitHub 账号注销/更名无法自提删除 PR，或你是第三方版权权利人需要投诉下架，请改用 [版权申诉 / 下架 Issue 表单](https://github.com/yuzhiqiang1993/antigravity-themes/issues/new?template=takedown-request.yml)。
 
 ---
 

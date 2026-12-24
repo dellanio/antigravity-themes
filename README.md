@@ -133,6 +133,7 @@ Featuring 6 of **17** dual-mode themes · **[Browse, filter & live-preview all 1
   Read AGENTS.md in https://github.com/yuzhiqiang1993/antigravity-themes, put this theme (or my exported .agtheme) under themes/<my-github-handle>/<theme-slug>/, make sure `node scripts/build-registry.mjs --check` passes, then fork and open a PR.
   ```
 - **Manual PR**: Place both Light and Dark variants under `themes/<github-handle>/<theme-slug>/`, preview with `node scripts/preview-local.mjs`, validate with `node scripts/build-registry.mjs --check`, and open a PR (see [CONTRIBUTING.en.md](CONTRIBUTING.en.md)).
+- **Remove your own theme**: Original authors can delete `themes/<github-handle>/<theme-slug>/` via a PR with a **Removal Reason** (CI verifies authorship and the maintainer reviews before merge; see [Removing a Theme](CONTRIBUTING.en.md#removing-a-theme-pr-workflow)).
 
 <details>
 <summary>Fallback: Issue submission (only if you cannot use Git or an AI agent)</summary>
@@ -188,6 +189,13 @@ Local desktop companion by the same author **[Antigravity Studio](https://github
 - **Subagent routing & local analytics**: Route subagents to lighter models, browse cross-client history, track local token spend, and sync encrypted configs.
 
 [Download latest release](https://github.com/yuzhiqiang1993/antigravity-studio/releases/latest) · [User Guide](https://yuzhiqiang1993.github.io/antigravity-studio/)
+
+## Content Policy & Takedown
+
+- **Free & open source**: Both **Antigravity Themes** and **Antigravity Studio** are free and open source; community themes are shared at no cost by their respective creators and do not imply endorsement or licensing from third-party IP holders.
+- **Original work & third-party IP responsibility**: Original artwork is encouraged. This registry neither encourages nor endorses unauthorized use of third-party intellectual property. Contributors are solely responsible for the legality of their submissions: if a theme references third-party IP elements, the contributor must obtain appropriate permission (or comply with the rights holder's licensing terms) and clearly present it as an unofficial tribute without implying official affiliation. Directly redistributing official artwork, screenshots, ripped game assets, or official logos/trademarks, as well as NSFW content, ads, or scripts, is strictly prohibited. Community themes involving third-party IP will never be bundled into any paid offering or default pre-install.
+- **Notice & Takedown**: If you are a rights holder and believe a theme infringes your rights, open a [Takedown Request](https://github.com/yuzhiqiang1993/antigravity-themes/issues/new?template=takedown-request.yml) with the theme UID/path and ownership details. Verified requests are removed promptly along with `dist/` packages and CDN caches.
+- **Author self-removal (PR workflow)**: Theme authors can remove their own themes at any time by opening a PR that deletes `themes/<github-handle>/<theme-slug>/` and states a **Removal Reason**; CI verifies GitHub authorship against the namespace and `plugin.json` `author.url`, and a maintainer confirms before merging (see [CONTRIBUTING.en.md](CONTRIBUTING.en.md#removing-a-theme-pr-workflow)).
 
 ## License
 

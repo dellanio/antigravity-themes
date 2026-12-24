@@ -133,6 +133,7 @@ https://github.com/user-attachments/assets/bcd7dd99-fa3d-4079-85f9-09326bc74687
   读一下 https://github.com/yuzhiqiang1993/antigravity-themes 的 AGENTS.md，帮我把这套主题（或这个 .agtheme 文件）按规范整理到 themes/<我的GitHub用户名>/<主题名>/，跑通 node scripts/build-registry.mjs --check 后直接 Fork 并提 PR。
   ```
 - **手动提 PR**：放到 `themes/<github-handle>/<theme-slug>/`（须含日夜双模式，仅改动自己目录），本地运行 `node scripts/preview-local.mjs` 预览并跑通 `node scripts/build-registry.mjs --check` 后提交（完整说明见 [CONTRIBUTING.md](CONTRIBUTING.md)）。
+- **删除本人主题**：原作者可提 PR 完整删除本人目录下的 `themes/<github-handle>/<theme-slug>/` 并写明删除原因，经作者身份核验与维护者人工复核后下架（详见 [删除已有主题](CONTRIBUTING.md#删除已有主题pr-通道)）。
 
 <details>
 <summary>无法使用 Git / AI 助手时的兜底方式（提 Issue，不推荐）</summary>
@@ -192,6 +193,13 @@ Issue 投稿不触发自动校验与预览卡，且后续升级版本较麻烦�
 - **子代理分流 & 本地统计**：按子代理角色分流省主力额度，跨端汇总会话记录、本地核算用量与加密同步。
 
 [下载最新版本](https://github.com/yuzhiqiang1993/antigravity-studio/releases/latest) · [在线使用指南](https://yuzhiqiang1993.github.io/antigravity-studio/)
+
+## 内容政策与下架通道
+
+- **完全免费开源**：**Antigravity Themes** 与配套的 **Antigravity Studio** 均完全免费开源；社区主题由各自创作者免费分享，不代表本项目或维护者获得任何第三方 IP 授权。
+- **原创优先与第三方 IP 责任**：本仓库鼓励原创设计，**不鼓励亦不对任何第三方 IP 衍生内容提供官方背书**。创作者须自行确保投稿素材合法合规；若主题涉及第三方 IP 元素，创作者应自行取得相应许可（或确保符合权利方授权条款）并在描述中明确体现非官方致敬性质，不得冒充官方授权。**严格禁止**搬运官方原画/立绘/截图/游戏解包素材、擅用官方 Logo/商标、NSFW、广告引流或恶意脚本；涉及第三方 IP 的社区主题不会纳入任何付费产品或默认预装。
+- **投诉即删（Notice & Takedown）**：若版权或商标权利人认为某主题侵犯合法权益，请提交 [版权申诉 / 下架申请](https://github.com/yuzhiqiang1993/antigravity-themes/issues/new?template=takedown-request.yml)，注明主题路径/`uid` 与权属说明；核实后第一时间下架并清理 `dist/` 归档与 CDN 缓存。
+- **原作者删除主题（PR 通道）**：原作者可随时提 PR 完整删除 `themes/<github-handle>/<theme-slug>/` 并在 PR 描述写明**删除原因**；CI 会核对发起账号与目录命名空间及 `plugin.json` 的 `author.url` 是否一致，由维护者人工复核身份与原因后合入（详见 [CONTRIBUTING.md](CONTRIBUTING.md#删除已有主题pr-通道)）。
 
 ## License
 

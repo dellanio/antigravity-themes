@@ -118,7 +118,26 @@ Every PR runs `check-pr-guard.mjs` and `node scripts/build-registry.mjs --check`
    - `primaryForeground` on `primary`: `>= 4.5:1`
    - `syntax.comment` on `background`: `>= 3.0:1`
 7. **SemVer bump on updates**: `version` must follow `major.minor.patch` (e.g. `1.0.0`). Updating an existing theme requires incrementing `version`.
-8. **Optional declarative Composer Pet**: See [Composer Pet Specification](docs/COMPOSER_PET_SPEC.en.md), `themes/yuzhiqiang1993/antigravity-studio/`, and `themes/yuzhiqiang1993/shiba-on-duty/` to add an interactive pixel/illustrated companion with zero JavaScript.
+8. **Content & copyright responsibility (originality first + notice & takedown)**:
+   - Both Antigravity Themes and Antigravity Studio are free and open source. Original artwork is encouraged; this repository neither encourages nor endorses unauthorized third-party IP content.
+   - Contributors are solely responsible for their submissions. If a theme references third-party IP elements, the contributor must obtain appropriate permission (or comply with the rights holder's licensing terms) and clearly present it as an unofficial tribute without implying official affiliation.
+   - Directly redistributing official artwork, screenshots, or ripped game assets, misusing official trademarks/logos, NSFW content, ads, or spam are strictly prohibited.
+   - Valid copyright/trademark notices submitted via the [Takedown Request form](https://github.com/yuzhiqiang1993/antigravity-themes/issues/new?template=takedown-request.yml) are removed promptly after verification.
+9. **Optional declarative Composer Pet**: See [Composer Pet Specification](docs/COMPOSER_PET_SPEC.en.md), `themes/yuzhiqiang1993/antigravity-studio/`, and `themes/yuzhiqiang1993/shiba-on-duty/` to add an interactive pixel/illustrated companion with zero JavaScript.
+
+---
+
+## Removing a Theme (PR Workflow)
+
+If you are the original author and want to unpublish your own theme, open a Pull Request to delete it:
+
+1. **Original author only**: Your PR GitHub account must match both `themes/<your-github-handle>/` and the `author.url` recorded in the theme's `plugin.json` on `main`. Removing another author's theme is blocked by CI.
+2. **Delete the entire theme folder**: Remove all files under `themes/<your-github-handle>/<theme-slug>/` cleanly—do not leave partial files behind, and do **not** edit `dist/`, `i18n/`, `registry.json`, `README.md`, or `README.zh-CN.md`.
+3. **State your Removal Reason in the PR description (CI enforced)**: Check the author confirmation items in the PR template and fill in **Removal Reason** (e.g., unmaintained, superseded by a new theme, voluntary withdrawal, or avoiding IP ambiguity). If you forgot, editing the PR description automatically re-runs CI.
+4. **Maintainer verification before merge**: CI posts a **Theme Removal Review Card** showing the authorship check and your stated reason. Deletion PRs are **never auto-merged**; a maintainer manually confirms both authorship and reason before merging.
+5. **After merge**: GitHub Actions automatically removes the theme from `registry.json`, `dist/*.agtheme`, `i18n/*.json`, and both READMEs, and purges CDN caches (existing local copies already installed by users are not touched).
+
+> If you lost access to your original GitHub account, or if you are a third-party rights holder requesting a takedown, use the [Takedown Request Issue form](https://github.com/yuzhiqiang1993/antigravity-themes/issues/new?template=takedown-request.yml) instead.
 
 ---
 

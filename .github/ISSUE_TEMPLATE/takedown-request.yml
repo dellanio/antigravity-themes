@@ -1,0 +1,43 @@
+name: 版权申诉 / 主题下架申请（Notice & Takedown）
+description: 版权/商标权利人投诉下架，或原作者因账号变更无法自提删除 PR 时的下架通道。
+title: "[Takedown] "
+labels: ["takedown"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ### 版权投诉即删 & 下架说明 / Notice & Takedown
+
+        - **原作者自助下架**：如果你仍持有原 GitHub 账号，请直接提 PR 完整删除本人目录下的 `themes/<your-github-handle>/<theme-slug>/` 并在 PR 描述写明「删除原因」（详见 [CONTRIBUTING.md](https://github.com/yuzhiqiang1993/antigravity-themes/blob/main/CONTRIBUTING.md) / [English](https://github.com/yuzhiqiang1993/antigravity-themes/blob/main/CONTRIBUTING.en.md)）。
+        - **权利人投诉即删 / 账号变更代删**：请填写下方信息，维护者核实后会第一时间下架主题并清理 `dist/` 归档与 CDN 缓存。
+  - type: dropdown
+    id: requester_role
+    attributes:
+      label: 申请身份 / Requester Role
+      options:
+        - 版权/商标权利人或其授权代表（Copyright / Trademark Holder or Authorized Agent）
+        - 原主题作者（因 GitHub 账号注销或更名无法自提删除 PR / Original Author with Account Change）
+        - 社区举报（直接搬运官方原图/解包素材、冒充官方或 NSFW / Community Report）
+    validations:
+      required: true
+  - type: input
+    id: theme_uid
+    attributes:
+      label: 涉及主题路径或 UID / Theme Path or UID
+      placeholder: 例如：themes/<author>/<theme-slug>/ 或 <author>/<theme-slug>
+    validations:
+      required: true
+  - type: textarea
+    id: reason
+    attributes:
+      label: 下架原因与具体说明 / Reason & Details
+      placeholder: 请说明侵权部位、下架原因或违规证据（例如涉及哪张壁纸/精灵图、原作品链接等）。
+    validations:
+      required: true
+  - type: textarea
+    id: proof
+    attributes:
+      label: 权属或作者身份证明 / Proof of Ownership or Authorship
+      description: 权利人可附官方链接或联系邮箱；原作者账号变更请提供可验证的关联证明。
+    validations:
+      required: true
