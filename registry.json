@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-24T14:01:14.511Z",
+  "generated_at": "2026-12-24T14:43:24.357Z",
   "repository": "https://github.com/yuzhiqiang1993/antigravity-themes",
   "available_locales": [
     "zh-CN"
@@ -1686,7 +1686,7 @@
           }
         }
       },
-      "version": "1.0.10",
+      "version": "1.0.11",
       "author": {
         "name": "yuzhiqiang1993",
         "url": "https://github.com/yuzhiqiang1993",
@@ -1716,14 +1716,14 @@
       "cover_dark_path": "themes/yuzhiqiang1993/dev-evolution/assets/home-dark.auto.svg",
       "cover_dark_background": "#16181d",
       "archive_path": "dist/dev-evolution-972f8faf.agtheme",
-      "sha256": "f1ec499a556a87791005b39d37fb494884f8295c43751bc0c3d29f0fa5fbef30",
-      "size_bytes": 747093,
+      "sha256": "0ba2ff0dca52a389d3c9a7a8225281c69f2b93174b6da48ff8b662d987039406",
+      "size_bytes": 748757,
       "downloads": 7,
       "recent_downloads": 7,
       "likes": 2,
       "favorites": 2,
       "published_at": "2026-12-22T08:28:58.000Z",
-      "updated_at": "2026-12-24T14:00:56.000Z",
+      "updated_at": "2026-12-24T14:43:05.000Z",
       "variants": [
         {
           "id": "dev-evolution-dark-972f8faf",
