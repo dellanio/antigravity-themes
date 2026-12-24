@@ -111,7 +111,7 @@ Featuring 6 of **17** dual-mode themes · **[Browse, filter & live-preview all 1
   </tr>
   <tr>
     <td width="50%" valign="top"><a href="https://yuzhiqiang1993.github.io/antigravity-themes/#lyh4123/dragon-palace-azure"><img src="themes/lyh4123/dragon-palace-azure/assets/home-light.jpg" width="420" alt="Dragon Palace Azure"/></a><br/><strong><a href="themes/lyh4123/dragon-palace-azure">Dragon Palace Azure</a></strong> · Light & Dark · Pet<br/>Sunlit jade eaves and moonlit abyss frame a serene undersea dragon palace while a chubby chibi azure dragon naps with a pearl and soars whenever you start working.<br/><a href="https://yuzhiqiang1993.github.io/antigravity-themes/#lyh4123/dragon-palace-azure">Live preview</a> · <a href="dist/dragon-palace-azure-629003d8.agtheme">Download v1.0.0</a> · <a href="https://github.com/lyh4123">@lyh4123</a></td>
-    <td width="50%" valign="top"><a href="https://yuzhiqiang1993.github.io/antigravity-themes/#msynannan/forest-calico"><img src="themes/msynannan/forest-calico/assets/home-light.svg" width="420" alt="Forest Calico"/></a><br/><strong><a href="themes/msynannan/forest-calico">Forest Calico</a></strong> · Light & Dark · Pet<br/>Morning sun and moonlight drift across a mossy bridge with a 3-stage pixel calico—evolving from a sprout-topped kitten to a chubby belly-rolling cat and a cloaked lantern elder who leads kitten subagents and resets after compacting.<br/><a href="https://yuzhiqiang1993.github.io/antigravity-themes/#msynannan/forest-calico">Live preview</a> · <a href="dist/forest-calico-c9be0801.agtheme">Download v1.1.0</a> · <a href="https://github.com/msynannan">@msynannan</a></td>
+    <td width="50%" valign="top"><a href="https://yuzhiqiang1993.github.io/antigravity-themes/#msynannan/forest-calico"><img src="themes/msynannan/forest-calico/assets/home-light.svg" width="420" alt="Forest Calico"/></a><br/><strong><a href="themes/msynannan/forest-calico">Forest Calico</a></strong> · Light & Dark · Pet<br/>Morning sun and moonlight drift across a mossy bridge with a 3-stage pixel calico—evolving from a sprout-topped kitten to a chubby belly-rolling cat and a cloaked lantern elder who leads kitten subagents and resets after compacting.<br/><a href="https://yuzhiqiang1993.github.io/antigravity-themes/#msynannan/forest-calico">Live preview</a> · <a href="dist/forest-calico-c9be0801.agtheme">Download v1.1.1</a> · <a href="https://github.com/msynannan">@msynannan</a></td>
   </tr>
   <tr>
     <td width="50%" valign="top"><a href="https://yuzhiqiang1993.github.io/antigravity-themes/#dellanio/spacetime"><img src="themes/dellanio/spacetime/assets/home-spacetime.svg" width="420" alt="Spacetime"/></a><br/><strong><a href="themes/dellanio/spacetime">Spacetime</a></strong> · Light & Dark<br/>Dark animated cosmic theme: curved cyan-to-violet spacetime funnel, vortices, glowing particles and drifting asteroids as animated SVG wallpapers, with reduced-motion support.<br/><a href="https://yuzhiqiang1993.github.io/antigravity-themes/#dellanio/spacetime">Live preview</a> · <a href="dist/spacetime-d98e96ec.agtheme">Download v1.0.0</a> · <a href="https://github.com/dellanio">@dellanio</a></td>
@@ -159,18 +159,18 @@ Issue submissions skip automated CI checks and preview cards. Only if you cannot
 <table>
   <tr>
     <td align="center" width="150"><a href="https://github.com/msynannan"><img src="https://avatars.githubusercontent.com/msynannan?s=128" width="58" height="58" alt="@msynannan"/><br/><sub><b>@msynannan</b></sub></a><br/><sub>🥇 #1 · 191 pts</sub></td>
-    <td align="center" width="150"><a href="https://github.com/lyh4123"><img src="https://avatars.githubusercontent.com/lyh4123?s=128" width="58" height="58" alt="@lyh4123"/><br/><sub><b>@lyh4123</b></sub></a><br/><sub>🥈 #2 · 161 pts</sub></td>
+    <td align="center" width="150"><a href="https://github.com/lyh4123"><img src="https://avatars.githubusercontent.com/lyh4123?s=128" width="58" height="58" alt="@lyh4123"/><br/><sub><b>@lyh4123</b></sub></a><br/><sub>🥈 #2 · 169 pts</sub></td>
     <td align="center" width="150"><a href="https://github.com/dellanio"><img src="https://avatars.githubusercontent.com/dellanio?s=128" width="58" height="58" alt="@dellanio"/><br/><sub><b>@dellanio</b></sub></a><br/><sub>🥉 #3 · 129 pts</sub></td>
-    <td align="center" width="150"><a href="https://github.com/kkenny0"><img src="https://avatars.githubusercontent.com/kkenny0?s=128" width="58" height="58" alt="@kkenny0"/><br/><sub><b>@kkenny0</b></sub></a><br/><sub>#4 · 126 pts</sub></td>
+    <td align="center" width="150"><a href="https://github.com/kkenny0"><img src="https://avatars.githubusercontent.com/kkenny0?s=128" width="58" height="58" alt="@kkenny0"/><br/><sub><b>@kkenny0</b></sub></a><br/><sub>#4 · 127 pts</sub></td>
   </tr>
 </table>
 
 | Rank | Creator | Themes | Installs | Likes | Score | Highlights |
 | :--- | :--- | :---: | :---: | :---: | :---: | :--- |
 | 1 | [@msynannan](https://github.com/msynannan) | 1 | 13 | 6 | 191 | `forest-calico` |
-| 2 | [@lyh4123](https://github.com/lyh4123) | 1 | 1 | 0 | 161 | `dragon-palace-azure` |
+| 2 | [@lyh4123](https://github.com/lyh4123) | 1 | 3 | 2 | 169 | `dragon-palace-azure` |
 | 3 | [@dellanio](https://github.com/dellanio) | 1 | 4 | 0 | 129 | `spacetime` |
-| 4 | [@kkenny0](https://github.com/kkenny0) | 1 | 1 | 0 | 126 | `kami-theme` |
+| 4 | [@kkenny0](https://github.com/kkenny0) | 1 | 2 | 0 | 127 | `kami-theme` |
 
 ### Maintainers
 

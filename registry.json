@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-23T22:27:58.838Z",
+  "generated_at": "2026-12-24T03:25:15.212Z",
   "repository": "https://github.com/yuzhiqiang1993/antigravity-themes",
   "available_locales": [
     "zh-CN"
@@ -64,10 +64,10 @@
       "url": "https://github.com/lyh4123",
       "avatar_url": "https://avatars.githubusercontent.com/lyh4123?s=64",
       "theme_count": 1,
-      "downloads": 1,
-      "likes": 0,
+      "downloads": 3,
+      "likes": 2,
       "favorites": 0,
-      "score": 161,
+      "score": 169,
       "themes": [
         "dragon-palace-azure-629003d8"
       ]
@@ -100,10 +100,10 @@
       "url": "https://github.com/kkenny0",
       "avatar_url": "https://avatars.githubusercontent.com/kkenny0?s=64",
       "theme_count": 1,
-      "downloads": 1,
+      "downloads": 2,
       "likes": 0,
       "favorites": 0,
-      "score": 126,
+      "score": 127,
       "themes": [
         "kami-theme-f1469184"
       ]
@@ -1306,8 +1306,8 @@
       "archive_path": "dist/kami-theme-f1469184.agtheme",
       "sha256": "9555b4fbd7bd8f620a8f33a4e1d73764223f7e1af7009de9bdb54fa24225dd31",
       "size_bytes": 12852,
-      "downloads": 1,
-      "recent_downloads": 1,
+      "downloads": 2,
+      "recent_downloads": 2,
       "published_at": "2026-12-23T13:37:33.000Z",
       "updated_at": "2026-12-23T13:37:33.000Z",
       "variants": [
@@ -1405,8 +1405,9 @@
       "archive_path": "dist/dragon-palace-azure-629003d8.agtheme",
       "sha256": "a5a7c979fc031b691a494869231eb39afb9364d7b533d52237ae33f8055915ac",
       "size_bytes": 216840,
-      "downloads": 1,
-      "recent_downloads": 1,
+      "downloads": 3,
+      "recent_downloads": 3,
+      "likes": 2,
       "published_at": "2026-12-23T13:37:28.000Z",
       "updated_at": "2026-12-23T13:37:28.000Z",
       "variants": [
@@ -1469,7 +1470,7 @@
           }
         }
       },
-      "version": "1.1.0",
+      "version": "1.1.1",
       "author": {
         "name": "msynannan",
         "url": "https://github.com/msynannan",
@@ -1500,13 +1501,13 @@
       "cover_dark_path": "themes/msynannan/forest-calico/assets/home-dark.svg",
       "cover_dark_background": "#1c2529",
       "archive_path": "dist/forest-calico-c9be0801.agtheme",
-      "sha256": "4d7be1052ceb83408cefeeaaf744a74900c5185a6a73ad034c06ac3aee1b99af",
-      "size_bytes": 304023,
+      "sha256": "7ea18607dbf4d81dd6fe8e6689e5ead77084a6d7e5977da9032b28f7f33c2f15",
+      "size_bytes": 304141,
       "downloads": 13,
       "recent_downloads": 13,
       "likes": 6,
       "published_at": "2026-12-21T12:43:32.000Z",
-      "updated_at": "2026-12-23T01:26:52.000Z",
+      "updated_at": "2026-12-24T03:24:59.000Z",
       "variants": [
         {
           "id": "forest-calico-dark-c9be0801",
