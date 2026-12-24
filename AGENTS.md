@@ -30,7 +30,7 @@ When a user asks you to find or install an Antigravity theme without Antigravity
 4. **Extract safely**:
    - Extract into `~/.gemini/config/plugins/<theme.id>/` (use `theme.id`, e.g. `iron-pink-90adab86`, not the bare slug, so themes from different authors never overwrite each other).
    - Ensure the extracted files stay strictly inside the target directory (no path traversal / symlinks).
-   - Optional localization: if the user uses Chinese UI, you may set `plugin.json`'s `displayName` to `display_name_zh` and each `themes/*.json`'s `label` to `variants[].label_zh`.
+   - Optional localization: if the user's UI language matches an entry in `plugin.json`'s `i18n.<locale>`, you may set `plugin.json`'s `displayName` / `description`, update each `themes/*.json`'s `label` from `i18n.<locale>.labels`, and apply any localized `i18n.<locale>.wallpapers` slot overrides (`home`, `chat`, `chatColumn`) to `themes/*.json`.
 5. **Guide the user to apply**:
    - Do **not** modify Antigravity App's active theme state file directly unless explicitly asked.
    - Tell the user to select the theme under **Settings → Appearance → Preset** (or click **Apply** on the plugin card) and open **New chat** / Home to view wallpapers.
@@ -90,18 +90,27 @@ themes/<github-handle>/<theme-slug>/
     "en": {
       "displayName": "English Name",
       "description": "One-sentence English description of the palette and atmosphere.",
-      "labels": { "light": "English Name", "dark": "English Name" }
+      "labels": { "light": "English Name", "dark": "English Name" },
+      "wallpapers": {
+        "light": { "home": "assets/home-light.en.svg", "chat": "assets/chat-light.en.svg" },
+        "dark": { "home": "assets/home-dark.en.svg", "chat": "assets/chat-dark.en.svg" }
+      }
     },
     "zh-CN": {
       "displayName": "中文展示名",
       "description": "一句自然简短的中文风格说明。",
-      "labels": { "light": "中文预设名", "dark": "中文预设名" }
+      "labels": { "light": "中文预设名", "dark": "中文预设名" },
+      "wallpapers": {
+        "light": { "home": "assets/home-light.svg", "chat": "assets/chat-light.svg" },
+        "dark": { "home": "assets/home-dark.svg", "chat": "assets/chat-dark.svg" }
+      }
     }
   }
 }
 ```
 
-- **Allowed locales**: Only Chinese (`zh-CN`) and English (`en`) are allowed in `i18n`. Unsupported locale keys will be rejected by `build-registry.mjs --check`.
+- **Allowed locales**: Standard BCP 47 allowlist (`en`, `zh-CN`, `zh-TW`, `ja`, `ko`, `fr`, `de`, `es`, `pt-BR`, `ru`). `en` is the baseline fallback; any other listed locales are optional and fall back cleanly per field (`zh-TW` → `zh-CN` → `en`; others → `en`). Unsupported locale keys are rejected by `build-registry.mjs --check`.
+- **Optional localized wallpapers (`i18n.<locale>.wallpapers`)**: For themes with text inside wallpapers (such as comic bubbles or typography), declare per-locale overrides keyed by mode (`"light"` / `"dark"` / `"*"`) or variant `id` with slots `home` / `chat` / `chatColumn`. Unspecified slots inherit the default `themes/*.json` wallpaper. Antigravity Studio and the Theme Showcase automatically swap both labels and wallpapers to match the active locale. For zero-Studio manual installs, default `themes/*.json` wallpapers may also use standard SVG `<switch>` with `systemLanguage` (e.g. `assets/home-light.auto.svg`) so they adapt to the host OS language out of the box while Studio seamlessly switches `.auto.svg` to the exact single-locale file.
 - `version` MUST be valid SemVer (`major.minor.patch`, e.g. `1.0.0`). Bump it (e.g. `1.1.0`) when updating an existing theme so Studio users get update notifications.
 - `author.url` with a GitHub profile URL automatically links the creator's avatar, profile, and leaderboard entry in both `README.md` and Antigravity Studio.
 
@@ -161,7 +170,7 @@ Themes can optionally ship an interactive pixel-art or illustrated sprite (creat
   - `single-5x8` (`width:height = 8:5`, e.g., `512x320` / `1024x640`): adds optional `Row 4` dedicated to stationary `waitConfirm` so tool-work and wait-confirm use completely distinct animations.
   - `dual-8x8` (`1:1`, e.g., `512x512`) or `dual-10x8` (`4:5`, e.g., `512x640`): first half light mode, second half dark mode.
   - Or supply separate `spriteLight` and `spriteDark` (each 4×8 or 5×8).
-- **Optional customization**: `rendering` (`"pixelated"` | `"auto"`), `facing` (`"left"` | `"right"`), `displaySize` (`28..64`; `44..50` for pets, `52..58` for chibi humanoids), `narrowSize` (`24..52`), `groundOffsetY` (`-10..20`), `palette.{light,dark}.{water,glint,paper,ink}` (opaque hex), `effects.{ripple,bubbles,subagentSquad}`, and plain-text bilingual `captions` (`en` / `zh-CN`, each `<= 28` chars). Custom sprites use gentle breathing in `sleep` (no vertical squash) and grounded motion in `Row 4` `waitConfirm`.
+- **Optional customization**: `rendering` (`"pixelated"` | `"auto"`), `facing` (`"left"` | `"right"`), `displaySize` (`28..64`; `44..50` for pets, `52..58` for chibi humanoids), `narrowSize` (`24..52`), `groundOffsetY` (`-10..20`), `palette.{light,dark}.{water,glint,paper,ink}` (opaque hex), `effects.{ripple,bubbles,subagentSquad}`, and plain-text multilingual `captions` (keys in the supported BCP 47 allowlist, each `<= 36` chars). Custom sprites use gentle breathing in `sleep` (no vertical squash) and grounded motion in `Row 4` `waitConfirm`.
 
 ### 3.6 Content & Copyright Policy
 

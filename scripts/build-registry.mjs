@@ -29,9 +29,22 @@ const I18N_ROOT = path.join(REPO_ROOT, 'i18n');
 const REGISTRY_PATH = path.join(REPO_ROOT, 'registry.json');
 const README_PATH = path.join(REPO_ROOT, 'README.md');
 const README_ZH_PATH = path.join(REPO_ROOT, 'README.zh-CN.md');
-// 严格白名单：仅允许中文（zh-CN）与英文（en），杜绝其他未支持语种混入主题包与社区索引
-const ALLOWED_LOCALES = new Set(['en', 'zh-CN']);
-const INLINE_REGISTRY_LOCALES = ALLOWED_LOCALES;
+// 标准多语言白名单（BCP 47 规范标签）：en 始终为基准语言；其余语种按需贡献并按回退链解析。
+// 主索引 registry.json 仅内联高频双语（en + zh-CN），其他语种自动拆分到 i18n/<locale>.json 按需拉取。
+const ALLOWED_LOCALES = new Set([
+  'en',
+  'zh-CN',
+  'zh-TW',
+  'ja',
+  'ko',
+  'fr',
+  'de',
+  'es',
+  'pt-BR',
+  'ru',
+]);
+const INLINE_REGISTRY_LOCALES = new Set(['en', 'zh-CN']);
+const WALLPAPER_SLOTS = ['home', 'chat', 'chatColumn'];
 const REPO_SLUG = 'yuzhiqiang1993/antigravity-themes';
 const REPO_URL = `https://github.com/${REPO_SLUG}`;
 const SITE_URL = 'https://yuzhiqiang1993.github.io/antigravity-themes/';
@@ -60,7 +73,7 @@ const MAX_PET_SPRITE_DIM = 1024;
 const PET_SPRITE_COLS = 8;
 const PET_MIN_FRAME_SIZE = 16;
 const MAX_PET_NAME_CHARS = 48;
-const MAX_PET_CAPTION_CHARS = 28;
+const MAX_PET_CAPTION_CHARS = 36;
 const MAX_PET_STAGES = 4;
 const MAX_PET_STAGE_ID_CHARS = 24;
 const MAX_PET_STAGE_TURNS = 999;
@@ -192,8 +205,9 @@ function isOpaqueHex(v) {
 }
 
 /**
- * 规范化主题语言键并强制校验仅允许中文（zh-CN）或英文（en）。
- * 兼容 zh / zh-CN / zh-Hans -> "zh-CN"，en / en-US / en-GB -> "en"；其余语种返回空串。
+ * 规范化主题语言键为受支持的 BCP 47 标准标签（10 种主流语种白名单）。
+ * 示例：zh / zh-CN / zh-Hans -> "zh-CN"；zh-TW / zh-HK / zh-Hant -> "zh-TW"；
+ * en / en-US / en-GB -> "en"；ja / ja-JP -> "ja"；pt / pt-BR -> "pt-BR"；未列入白名单的语种返回空串。
  */
 function normalizeLocaleTag(raw) {
   const cleaned = String(raw || '')
@@ -201,13 +215,77 @@ function normalizeLocaleTag(raw) {
     .replace(/[.@:].*$/, '')
     .replaceAll('_', '-')
     .toLowerCase();
-  const primary = cleaned.split('-')[0];
-  if (primary === 'zh') return 'zh-CN';
-  if (primary === 'en') return 'en';
-  return '';
+  if (!cleaned) return '';
+  const parts = cleaned.split('-').filter(Boolean);
+  const primary = parts[0] || '';
+  const subtags = parts.slice(1);
+  switch (primary) {
+    case 'en':
+      return 'en';
+    case 'zh':
+      if (subtags.some((t) => ['tw', 'hk', 'mo', 'hant'].includes(t))) {
+        return 'zh-TW';
+      }
+      return 'zh-CN';
+    case 'ja':
+      return 'ja';
+    case 'ko':
+      return 'ko';
+    case 'fr':
+      return 'fr';
+    case 'de':
+      return 'de';
+    case 'es':
+      return 'es';
+    case 'pt':
+      return 'pt-BR';
+    case 'ru':
+      return 'ru';
+    default:
+      return '';
+  }
 }
 
-function sanitizeLocaleEntry(raw) {
+function sanitizeLocaleWallpapers(rawWallpapers, packDir, fieldPrefix, errors) {
+  if (rawWallpapers === undefined || rawWallpapers === null) return null;
+  if (typeof rawWallpapers !== 'object' || Array.isArray(rawWallpapers)) {
+    errors.push(`${fieldPrefix}.wallpapers must be an object keyed by mode ("light", "dark", "*") or variant id`);
+    return null;
+  }
+  const out = {};
+  for (const rawKey of Object.keys(rawWallpapers).sort()) {
+    const key = String(rawKey).trim();
+    if (!key) continue;
+    const rawSlots = rawWallpapers[rawKey];
+    if (!rawSlots || typeof rawSlots !== 'object' || Array.isArray(rawSlots)) {
+      errors.push(`${fieldPrefix}.wallpapers.${key} must be an object of { home?, chat?, chatColumn? }`);
+      continue;
+    }
+    const cleanSlots = {};
+    for (const slot of Object.keys(rawSlots).sort()) {
+      if (!WALLPAPER_SLOTS.includes(slot)) {
+        errors.push(`${fieldPrefix}.wallpapers.${key}.${slot} is not a valid wallpaper slot (allowed: home, chat, chatColumn)`);
+        continue;
+      }
+      const rawVal = rawSlots[slot];
+      const relSrc = typeof rawVal === 'string' ? rawVal : (rawVal && typeof rawVal === 'object' ? rawVal.src : '');
+      if (typeof relSrc !== 'string' || !relSrc.trim()) {
+        errors.push(`${fieldPrefix}.wallpapers.${key}.${slot} must be a non-empty relative asset path`);
+        continue;
+      }
+      const valid = validateWallpaper(packDir, relSrc, errors);
+      if (valid) {
+        cleanSlots[slot] = valid.normalized;
+      }
+    }
+    if (Object.keys(cleanSlots).length > 0) {
+      out[key] = cleanSlots;
+    }
+  }
+  return Object.keys(out).length > 0 ? out : null;
+}
+
+function sanitizeLocaleEntry(raw, packDir = '', fieldPrefix = 'i18n', errors = null) {
   if (!raw || typeof raw !== 'object') return null;
   const displayName = String(raw.displayName ?? raw.display_name ?? '').trim().slice(0, 120);
   const description = String(raw.description ?? '').trim().slice(0, 400);
@@ -220,10 +298,15 @@ function sanitizeLocaleEntry(raw) {
       if (ck && cv) labels[ck] = cv;
     }
   }
+  const wallpapers =
+    packDir && Array.isArray(errors) && raw.wallpapers !== undefined
+      ? sanitizeLocaleWallpapers(raw.wallpapers, packDir, fieldPrefix, errors)
+      : null;
   const out = {};
   if (displayName) out.displayName = displayName;
   if (description) out.description = description;
   if (Object.keys(labels).length > 0) out.labels = labels;
+  if (wallpapers && Object.keys(wallpapers).length > 0) out.wallpapers = wallpapers;
   return Object.keys(out).length > 0 ? out : null;
 }
 
@@ -234,22 +317,33 @@ function mergeLocaleEntry(base, overlay) {
   if (overlay?.labels && Object.keys(overlay.labels).length > 0) {
     out.labels = { ...(base?.labels || {}), ...overlay.labels };
   }
+  if (overlay?.wallpapers && Object.keys(overlay.wallpapers).length > 0) {
+    const mergedWps = {};
+    for (const [k, slots] of Object.entries(base?.wallpapers || {})) {
+      mergedWps[k] = { ...slots };
+    }
+    for (const [k, slots] of Object.entries(overlay.wallpapers)) {
+      mergedWps[k] = { ...(mergedWps[k] || {}), ...slots };
+    }
+    out.wallpapers = mergedWps;
+  }
   return out;
 }
 
 /**
  * 合并 manifest.i18n、meta.i18n 与旧版 meta.json 扁平字段（display_name_en/zh、description_en/zh、label_zh），
- * 生成规范化 BCP 47 i18n 字典，确保写入 .agtheme/plugin.json 后全语种离线可用。
+ * 生成规范化 BCP 47 i18n 字典（含可选的多语言壁纸路径映射），确保写入 .agtheme/plugin.json 后全语种离线可用。
  */
-function buildNormalizedPackI18n(manifest, meta, variants, slug, errors) {
+function buildNormalizedPackI18n(manifest, meta, variants, slug, packDir, errors) {
   const merged = {};
-  const addEntry = (rawLocale, rawEntry) => {
+  const allowedList = Array.from(ALLOWED_LOCALES).join(', ');
+  const addEntry = (rawLocale, rawEntry, sourceLabel = 'i18n') => {
     const tag = normalizeLocaleTag(rawLocale);
     if (!tag || !ALLOWED_LOCALES.has(tag)) {
-      errors.push(`Unsupported locale key in i18n: "${rawLocale}" (only Chinese "zh-CN" and English "en" are allowed)`);
+      errors.push(`Unsupported locale key in ${sourceLabel}: "${rawLocale}" (allowed: ${allowedList})`);
       return;
     }
-    const clean = sanitizeLocaleEntry(rawEntry);
+    const clean = sanitizeLocaleEntry(rawEntry, packDir, `${sourceLabel}.${tag}`, errors);
     if (!clean) return;
     merged[tag] = merged[tag] ? mergeLocaleEntry(merged[tag], clean) : clean;
   };
@@ -261,7 +355,7 @@ function buildNormalizedPackI18n(manifest, meta, variants, slug, errors) {
   for (const v of variants) {
     if (v.label) enLabels[v.mode] = v.label;
   }
-  addEntry('en', { displayName: baseDisplayEn, description: baseDescEn, labels: enLabels });
+  addEntry('en', { displayName: baseDisplayEn, description: baseDescEn, labels: enLabels }, 'base');
 
   // 2. 兼容旧版 meta.json 扁平中文字段
   if (meta.display_name_zh || meta.description_zh || meta.label_zh) {
@@ -273,18 +367,18 @@ function buildNormalizedPackI18n(manifest, meta, variants, slug, errors) {
       displayName: meta.display_name_zh || meta.label_zh || '',
       description: meta.description_zh || '',
       labels: zhLabels,
-    });
+    }, 'meta');
   }
 
-  // 3. 合并 plugin.json 与 meta.json 中的标准 i18n 字典（支持任意国家/地区语种）
+  // 3. 合并 plugin.json 与 meta.json 中的标准 i18n 字典（支持白名单内所有语种及可选 wallpapers 覆写）
   if (manifest.i18n && typeof manifest.i18n === 'object') {
     for (const [loc, entry] of Object.entries(manifest.i18n)) {
-      addEntry(loc, entry);
+      addEntry(loc, entry, 'plugin.json#i18n');
     }
   }
   if (meta.i18n && typeof meta.i18n === 'object') {
     for (const [loc, entry] of Object.entries(meta.i18n)) {
-      addEntry(loc, entry);
+      addEntry(loc, entry, 'meta.json#i18n');
     }
   }
 
@@ -518,13 +612,14 @@ function validatePetSpriteFile(packDir, relSrc, expectedLayout, fieldLabel, erro
 function validatePetCaptionsObject(rawCaptions, fieldLabel, errors) {
   if (rawCaptions === undefined) return;
   if (!rawCaptions || typeof rawCaptions !== 'object' || Array.isArray(rawCaptions)) {
-    errors.push(`${fieldLabel} must be an object keyed by "zh-CN" and/or "en"`);
+    errors.push(`${fieldLabel} must be an object keyed by supported BCP 47 locales`);
     return;
   }
+  const allowedList = Array.from(ALLOWED_LOCALES).join(', ');
   for (const [loc, dict] of Object.entries(rawCaptions)) {
     const norm = normalizeLocaleTag(loc);
     if (!norm || !ALLOWED_LOCALES.has(norm)) {
-      errors.push(`${fieldLabel}: unsupported locale "${loc}" (only "zh-CN" and "en" are allowed)`);
+      errors.push(`${fieldLabel}: unsupported locale "${loc}" (allowed: ${allowedList})`);
       continue;
     }
     if (!dict || typeof dict !== 'object' || Array.isArray(dict)) {
@@ -1378,7 +1473,7 @@ function parseThemeCandidate(candidate, studioStats, existingMeta, fallbackNowIs
   }
 
   const hasComposerPet = validateComposerPet(packDir, manifest.composerPet, errors);
-  const i18n = buildNormalizedPackI18n(manifest, meta, variants, slug, errors);
+  const i18n = buildNormalizedPackI18n(manifest, meta, variants, slug, packDir, errors);
   if (errors.length > 0) return { errors };
 
   const repoUrl =

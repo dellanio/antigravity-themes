@@ -109,7 +109,7 @@ Row 3 Mood  │ Sleep │ Error │ Thk 0 │ Thk 1 │ Thk 2 │ Thk 3 │ Thk 
 | `effects.bubbles` | `boolean` | No | `true` | Trailing bubbles while moving (set `false` for land sprites) |
 | `effects.subagentSquad` | `boolean` | No | `true` | Spawn 1:1 mini-clones behind the sprite when subagents run |
 | `stationaryPoses` | `string[]` | No | `[]` | Optional pose whitelist (`"think"`, `"walk"`, `"reply"`, `"tool"`, `"subagent"`): pauses horizontal patrol, disables vertical bobbing, and hides travel bubbles. Also supported per stage inside `stages[]` (omit to inherit top-level, or pass `[]` to make that stage fully mobile) |
-| `captions` | `object` | No | Studio defaults | Keys restricted to `"en"` and `"zh-CN"`; plain text, `<= 28` chars each |
+| `captions` | `object` | No | Studio defaults | Supports the 10-locale BCP 47 allowlist (`en`, `zh-CN`, `zh-TW`, `ja`, `ko`, `fr`, `de`, `es`, `pt-BR`, `ru`) with per-key fallback to `en`; plain text, `<= 36` chars each |
 | `stages` | `array` | No | `[]` | Optional evolution stages (up to 4): auto-switch sprite & captions by conversation turns (`minTurns`) or context usage (`minContextPct`), plus optional `stageUp` toast; resets on new chat |
 
 ---
@@ -118,7 +118,7 @@ Row 3 Mood  │ Sleep │ Error │ Thk 0 │ Thk 1 │ Thk 2 │ Thk 3 │ Thk 
 
 Set `sleep` to show a caption while the sprite rests. Omit it to keep the bubble hidden at rest. Error messages take priority. The `typing` greeting appears while the user types and the sprite returns to rest after 1.35 seconds of inactivity or when the input is cleared. Thinking and deep thinking run at `0.4x`, while tool calls run at `1.1x`.
 
-All keys under `captions.en` and `captions["zh-CN"]` are optional. Braces mark placeholders.
+All keys under `captions.<locale>` (e.g. `en`, `zh-CN`, `ja`) are optional. Braces mark placeholders.
 
 - **Rest, input and execution** · `sleep`, `typing`, `thinking`, `deepThinking` (`{sec}`), `idea`, `stageUp`, `working`, `toolFallback`, `compacting`
 - Streaming & retries: `replying`, `replySpeed` (`{tps}`), `replyTurbo` (`{tps}`), `waitConfirm`, `switching`, `switched`, `retrying`
@@ -128,7 +128,7 @@ All keys under `captions.en` and `captions["zh-CN"]` are optional. Braces mark p
 
 ## 5. Security & CI Limits
 
-1. **Zero script / plain text only**: `captions` render via `textContent`; control characters are rejected and each caption must be `<= 28` chars.
+1. **Zero script / plain text only**: `captions` render via `textContent`; control characters are rejected and each caption must be `<= 36` chars.
 2. **Format & magic bytes**: `.png` or `.webp` only (`<= 160 KiB`, width & height `<= 1024 px`), magic bytes must match extension, and dimensions must divide cleanly into square frames (`>= 16px`, 4/5/8/10 rows × 8 cols). State transitions and turnarounds automatically play subtle squash-and-stretch spring transitions in the engine (disabled when `prefers-reduced-motion` is on).
 3. **Path confinement**: Relative paths under `assets/` only (no `..`, absolute paths, URLs, or symlinks).
 4. **Validate locally**: Run `node scripts/build-registry.mjs --check`. Reference samples: [`themes/yuzhiqiang1993/antigravity-studio/`](../themes/yuzhiqiang1993/antigravity-studio/) and [`themes/yuzhiqiang1993/shiba-on-duty/`](../themes/yuzhiqiang1993/shiba-on-duty/).

@@ -44,12 +44,12 @@
   },
   "wallpapers": {
     "home": {
-      "src": "assets/home-light.svg",
+      "src": "assets/home-light.auto.svg",
       "rendering": "auto",
       "opacity": 1
     },
     "chat": {
-      "src": "assets/chat-light.svg",
+      "src": "assets/chat-light.auto.svg",
       "rendering": "auto",
       "opacity": 1
     },

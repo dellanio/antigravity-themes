@@ -187,7 +187,7 @@ function isOfficialTheme(theme) {
 
 /**
  * 为 README 挑出固定数量（默认 6 套）的精选门面主题：
- * 1. 第 1 位保留官方招牌主题（antigravity-studio）；
+ * 1. 第 1 位保留官方旗舰招牌主题（dev-evolution）；
  * 2. 接着优先展示最多 2 套近期新上架的社区主题 + 其余热门社区主题（社区共占最多 4 席）；
  * 3. 剩余槽位由热门官方主题补齐，保证 README 永远定高不膨胀。
  */
@@ -209,7 +209,7 @@ function pickFeaturedThemes(themes, limit = README_GALLERY_LIMIT) {
     a.slug.localeCompare(b.slug);
   const byNewest = (a, b) => themePublishedMs(b) - themePublishedMs(a) || byHot(a, b);
 
-  pushOne(officialAll.find((t) => t.slug === 'antigravity-studio') || officialAll[0]);
+  pushOne(officialAll.find((t) => t.slug === 'dev-evolution') || officialAll.find((t) => t.slug === 'antigravity-studio') || officialAll[0]);
   const freshCommunity = [...communityAll].sort(byNewest).slice(0, 2);
   for (const t of freshCommunity) pushOne(t);
   const communityTarget = Math.min(4, limit - 1);
@@ -224,6 +224,20 @@ function pickFeaturedThemes(themes, limit = README_GALLERY_LIMIT) {
     pushOne(t);
   }
   return picked;
+}
+
+function resolveGalleryCover(theme, lang) {
+  const chain = lang === 'zh' ? ['zh-CN', 'en'] : ['en'];
+  const srcPrefix = String(theme.source_path || '').replace(/\/+$/, '');
+  for (const loc of chain) {
+    const wps = theme.i18n?.[loc]?.wallpapers;
+    if (!wps || typeof wps !== 'object') continue;
+    const rel = wps.light?.home || wps['*']?.home || wps.dark?.home;
+    if (rel && srcPrefix) {
+      return `${srcPrefix}/${String(rel).replace(/^\.?\//, '')}`;
+    }
+  }
+  return theme.cover_path || '';
 }
 
 function renderThemeGallery(themes, lang, siteUrl = DEFAULT_SITE_URL) {
@@ -250,7 +264,7 @@ function renderThemeGallery(themes, lang, siteUrl = DEFAULT_SITE_URL) {
     for (const t of featured.slice(i, i + 2)) {
       const title = lang === 'zh' && t.display_name_zh ? t.display_name_zh : t.display_name;
       const desc = escapeMd(lang === 'zh' && t.description_zh ? t.description_zh : t.description);
-      const cover = escapeHtmlAttr(t.cover_path);
+      const cover = escapeHtmlAttr(resolveGalleryCover(t, lang));
       const previewHref = escapeHtmlAttr(`${siteUrl}#${t.uid || t.slug}`);
       const downloadLabel = lang === 'zh' ? '下载' : 'Download';
       const previewLabel = lang === 'zh' ? '实时预览' : 'Live preview';
@@ -591,9 +605,15 @@ export function buildPrPreviewMarkdown(parsedPacks, changedFiles, options = {}) 
     const gainScore = 100 + (isDual ? 25 : 0);
     lines.push(`#### ${escapeMd(entry.display_name_zh ? `${entry.display_name_zh} · ${entry.display_name}` : entry.display_name)} (\`v${escapeMd(entry.version)}\`)`);
     lines.push('');
+    const locales = Object.keys(p.fullI18n || entry.i18n || {});
+    const localeWpCount = locales.filter((loc) => Boolean((p.fullI18n || entry.i18n)?.[loc]?.wallpapers)).length;
     lines.push(`- **UID**: \`${entry.uid}\` → Install ID \`${identity.installId}\``);
     lines.push(`- **Author**: ${authorLabel(authorObj)} · Score **+${gainScore}**${isDual ? ' (dual-mode +25)' : ''}`);
-    lines.push(`- **Archive**: ${(entry.size_bytes / 1024).toFixed(1)} KB · **Mode**: ${modeText(entry, 'en')}${entry.has_composer_pet ? ' · **Composer Pet**' : ''}`);
+    lines.push(
+      `- **Archive**: ${(entry.size_bytes / 1024).toFixed(1)} KB · **Mode**: ${modeText(entry, 'en')}` +
+      `${entry.has_composer_pet ? ' · **Interactive Sprite**' : ''}` +
+      `${locales.length > 0 ? ` · **Locales**: \`${locales.join('`, `')}\`${localeWpCount > 0 ? ` (${localeWpCount} localized wallpapers)` : ''}` : ''}`,
+    );
     lines.push('');
 
     // 直接在 PR 评论内嵌 Light / Dark 主页壁纸预览（维护者无需切到 Files Changed 即可看图审核）

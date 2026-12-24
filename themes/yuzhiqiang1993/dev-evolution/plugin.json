@@ -2,7 +2,7 @@
   "name": "dev-evolution",
   "displayName": "Dev Evolution",
   "description": "The PM changes the specs on your left. QA files bugs on your right. From rookie to pro, you gain skills and lose hair.",
-  "version": "1.0.8",
+  "version": "1.0.9",
   "author": {
     "name": "yuzhiqiang1993",
     "url": "https://github.com/yuzhiqiang1993"
@@ -15,6 +15,16 @@
       "labels": {
         "light": "Dev Evolution",
         "dark": "Dev Evolution"
+      },
+      "wallpapers": {
+        "light": {
+          "home": "assets/home-light.en.svg",
+          "chat": "assets/chat-light.en.svg"
+        },
+        "dark": {
+          "home": "assets/home-dark.en.svg",
+          "chat": "assets/chat-dark.en.svg"
+        }
       }
     },
     "zh-CN": {
@@ -23,6 +33,16 @@
       "labels": {
         "light": "码农进化论",
         "dark": "码农进化论"
+      },
+      "wallpapers": {
+        "light": {
+          "home": "assets/home-light.svg",
+          "chat": "assets/chat-light.svg"
+        },
+        "dark": {
+          "home": "assets/home-dark.svg",
+          "chat": "assets/chat-dark.svg"
+        }
       }
     }
   },

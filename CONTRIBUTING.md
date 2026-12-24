@@ -48,7 +48,7 @@
 2. 全部文件仅放在 `themes/<我的GitHub用户名>/<英文kebab-case主题名>/` 下，严禁修改 `dist/`、`i18n/`、`registry.json`、`README.md`、`README.zh-CN.md` 或其他作者目录。
 3. **日夜双模式配色（`themes/light.json` + `themes/dark.json`）**：同一场景呈现鲜明的昼夜光影反差而非简单反色；补齐 `seeds` 与全部 18 项 `syntax` 高亮色，脚本验算全部通过 WCAG AA（正文建议 ≥ 7:1，注释 ≥ 3.5:1），`label` 不占用官方保留名。
 4. **4 张动态 SVG 壁纸（`assets/home-{light,dark}.svg`、`assets/chat-{light,dark}.svg`）**：主页主视觉放在上半区（`y: 40..420`）并平滑渐隐到底色，配克制 CSS `@keyframes` 动效与 `prefers-reduced-motion`，单张尽量 ≤ 64 KiB；对话壁纸把场景收束在左右边缘、中间留纯净阅读底色；严禁脚本、外链等违禁标签。
-5. **输入框互动精灵（`composerPet`）**：用脚本绘制 `512×256`（4×8 格，每格 64×64，透明 PNG，≤ 64 KiB）像素精灵图，脚底落 `y ≈ 55..56`，按规范画齐 32 帧（Row 0 待机、Row 1 巡游、Row 2 干活招手、Row 3 休眠/异常/6 帧 1→2→3 思考点）；在 `plugin.json` 配齐浅深气泡色板、合理特效开关与自然好玩的全套 22 条中英文 `captions`（保留 `{sec}`/`{tps}`，每条 ≤ 28 字符）。
+5. **输入框互动精灵（`composerPet`）**：用脚本绘制 `512×256`（4×8 格，每格 64×64，透明 PNG，≤ 64 KiB）像素精灵图，脚底落 `y ≈ 55..56`，按规范画齐 32 帧（Row 0 待机、Row 1 巡游、Row 2 干活招手、Row 3 休眠/异常/6 帧 1→2→3 思考点）；在 `plugin.json` 配齐浅深气泡色板、合理特效开关与自然好玩的全套 22 条中英文 `captions`（保留 `{sec}`/`{tps}`，每条 ≤ 36 字符）。
 6. **自查与提 PR**：渲染检查壁纸和精灵图视觉细节，跑通 `node scripts/build-registry.mjs --check`（0 报错），确认 `author.url` 与双语 `i18n` 完整后直接帮我 Fork 并提 PR。
 ```
 
@@ -91,7 +91,7 @@ themes/<your-github-handle>/<theme-slug>/
 }
 ```
 
-#### `meta.json` 示例（仅允许中英文 `en` / `zh-CN`）
+#### `meta.json` 示例（支持多语言与可选多语言壁纸）
 
 ```json
 {
@@ -99,19 +99,27 @@ themes/<your-github-handle>/<theme-slug>/
     "en": {
       "displayName": "My Theme",
       "description": "Short English description for your theme.",
-      "labels": { "light": "My Theme", "dark": "My Theme" }
+      "labels": { "light": "My Theme", "dark": "My Theme" },
+      "wallpapers": {
+        "light": { "home": "assets/home-light.en.svg" },
+        "dark": { "home": "assets/home-dark.en.svg" }
+      }
     },
     "zh-CN": {
       "displayName": "我的主题",
       "description": "一句简短自然的中文说明。",
-      "labels": { "light": "我的主题", "dark": "我的主题" }
+      "labels": { "light": "我的主题", "dark": "我的主题" },
+      "wallpapers": {
+        "light": { "home": "assets/home-light.svg" },
+        "dark": { "home": "assets/home-dark.svg" }
+      }
     }
   },
   "tags": ["dual", "light", "dark"]
 }
 ```
 
-> 多语言键仅接受中文（`zh-CN`）与英文（`en`），其他语种键会在 CI 校验阶段报错；未提供中文时默认以英文展示。构建时会自动把规范化的 `i18n` 写入 `.agtheme` 内的 `plugin.json`，让主题在 Studio 中离线随语言切换。
+> 多语言键支持 10 种标准 BCP 47 标签（`en`、`zh-CN`、`zh-TW`、`ja`、`ko`、`fr`、`de`、`es`、`pt-BR`、`ru`），仅 `en` 为基准必选，其余语种与 `wallpapers` 均为可选并按字段独立回退至 `en`（`zh-TW` 先回退 `zh-CN`）。构建时会自动把规范化的 `i18n` 写入 `.agtheme` 内的 `plugin.json`，并在 Studio 与主题广场中按语言自动切换名称、预设名与壁纸。
 
 ---
 

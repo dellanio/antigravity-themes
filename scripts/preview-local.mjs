@@ -1237,17 +1237,94 @@ function renderHtml(initialPack) {
       return urls;
     }
 
+    const LOCALE_LABELS = {
+      'zh-CN': '中文',
+      en: 'EN',
+      'zh-TW': '繁中',
+      ja: '日本語',
+      ko: '한국어',
+      fr: 'FR',
+      de: 'DE',
+      es: 'ES',
+      'pt-BR': 'PT',
+      ru: 'RU',
+    };
+
+    function localeFallbackChain(loc) {
+      if (loc === 'zh-TW') return ['zh-TW', 'zh-CN', 'en'];
+      if (loc === 'zh-CN') return ['zh-CN', 'en'];
+      if (loc && loc !== 'en') return [loc, 'en'];
+      return ['en'];
+    }
+
+    function mergedBundleI18n(b) {
+      const out = {};
+      for (const src of [b?.manifest?.i18n, b?.meta?.i18n]) {
+        if (!src || typeof src !== 'object') continue;
+        for (const [k, v] of Object.entries(src)) {
+          if (!v || typeof v !== 'object') continue;
+          out[k] = {
+            ...(out[k] || {}),
+            ...v,
+            labels: { ...(out[k]?.labels || {}), ...(v.labels || {}) },
+            wallpapers: { ...(out[k]?.wallpapers || {}), ...(v.wallpapers || {}) },
+          };
+        }
+      }
+      return out;
+    }
+
+    function resolveBundleWallpaper(i18n, variantId, mode, slot, fallbackSrc, lang) {
+      for (const loc of localeFallbackChain(lang)) {
+        const wps = i18n?.[loc]?.wallpapers;
+        if (!wps || typeof wps !== 'object') continue;
+        const hit = (variantId && wps[variantId]?.[slot]) || wps[mode]?.[slot] || wps['*']?.[slot];
+        if (hit) return String(hit);
+      }
+      return fallbackSrc || '';
+    }
+
+    function renderLangSwitcher(b) {
+      const seg = $('langSeg');
+      if (!seg) return;
+      const set = new Set(['zh-CN', 'en']);
+      const addKeys = (obj) => {
+        if (!obj || typeof obj !== 'object') return;
+        for (const k of Object.keys(obj)) {
+          if (LOCALE_LABELS[k]) set.add(k);
+        }
+      };
+      addKeys(b?.manifest?.i18n);
+      addKeys(b?.meta?.i18n);
+      addKeys(b?.manifest?.composerPet?.captions);
+      if (Array.isArray(b?.manifest?.composerPet?.stages)) {
+        for (const st of b.manifest.composerPet.stages) addKeys(st?.captions);
+      }
+      const list = Object.keys(LOCALE_LABELS).filter((k) => set.has(k));
+      if (!list.includes(app.lang)) app.lang = 'zh-CN';
+      seg.innerHTML = list
+        .map((k) => '<button data-lang="' + escapeHtml(k) + '" class="' + (k === app.lang ? 'active' : '') + '">' + escapeHtml(LOCALE_LABELS[k]) + '</button>')
+        .join('');
+      seg.querySelectorAll('button').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          app.lang = btn.dataset.lang;
+          renderAll();
+        });
+      });
+    }
+
     function getCaption(stateObj) {
       if (app.stageUpText && stateObj.id !== 'error' && stateObj.id !== 'waitConfirm') {
         return app.stageUpText;
       }
       const pet = app.bundle?.manifest?.composerPet;
       const st = getActiveStageObj();
-      const stageDict = st?.captions?.[app.lang] || st?.captions?.en || {};
-      const baseDict = pet?.captions?.[app.lang] || pet?.captions?.en || {};
-      let raw = stageDict[stateObj.captionKey];
-      if (raw === undefined) raw = baseDict[stateObj.captionKey];
-      if (raw === undefined) raw = DEFAULT_CAPS[app.lang]?.[stateObj.captionKey] || '';
+      let raw;
+      for (const loc of localeFallbackChain(app.lang)) {
+        if (st?.captions?.[loc]?.[stateObj.captionKey] !== undefined) { raw = st.captions[loc][stateObj.captionKey]; break; }
+        if (pet?.captions?.[loc]?.[stateObj.captionKey] !== undefined) { raw = pet.captions[loc][stateObj.captionKey]; break; }
+      }
+      if (raw === undefined) raw = DEFAULT_CAPS[app.lang.startsWith('zh') ? 'zh-CN' : 'en']?.[stateObj.captionKey] || '';
       return String(raw).replace('{tps}', stateObj.id === 'turbo' ? '142 t/s' : '68 t/s').replace('{sec}', '18');
     }
 
@@ -1342,23 +1419,25 @@ function renderHtml(initialPack) {
       stage.style.setProperty('--ag-card', seeds.card || seeds.background || (isDark ? '#211b2c' : '#ffffff'));
       stage.style.setProperty('--ag-border', seeds.border || (isDark ? 'rgba(255,255,255,0.14)' : 'rgba(15,23,42,0.14)'));
 
-      const displayName = app.lang === 'zh-CN'
-        ? (b.meta?.i18n?.['zh-CN']?.displayName || b.manifest?.i18n?.['zh-CN']?.displayName || b.manifest.displayName || b.relPath)
-        : (b.meta?.i18n?.en?.displayName || b.manifest?.i18n?.en?.displayName || b.manifest.displayName || b.relPath);
-      const desc = app.lang === 'zh-CN'
-        ? (b.meta?.i18n?.['zh-CN']?.description || b.manifest?.i18n?.['zh-CN']?.description || b.manifest.description || '')
-        : (b.meta?.i18n?.en?.description || b.manifest?.i18n?.en?.description || b.manifest.description || '');
+      const i18n = mergedBundleI18n(b);
+      renderLangSwitcher(b);
+      const chain = localeFallbackChain(app.lang);
+      const displayName = chain.map((l) => i18n[l]?.displayName).find(Boolean) || b.manifest.displayName || b.relPath;
+      const desc = chain.map((l) => i18n[l]?.description).find(Boolean) || b.manifest.description || '';
 
-      $('stageTitle').textContent = 'Antigravity · ' + displayName + ' (v' + (b.manifest.version || '1.0.0') + ' · ' + app.mode + ')';
+      $('stageTitle').textContent = 'Antigravity · ' + displayName + ' (v' + (b.manifest.version || '1.0.0') + ' · ' + app.mode + ' · ' + app.lang + ')';
 
-      // Wallpapers
+      // Wallpapers (localized override -> default)
       const wpEl = $('wpLayer');
       const base = '/pack/' + b.relPath + '/';
       const q = '?v=' + b.mtime;
+      const homeSrc = resolveBundleWallpaper(i18n, doc.id, app.mode, 'home', wp.home?.src, app.lang);
+      const chatSrc = resolveBundleWallpaper(i18n, doc.id, app.mode, 'chat', wp.chat?.src, app.lang);
+      const colSrc = resolveBundleWallpaper(i18n, doc.id, app.mode, 'chatColumn', wp.chatColumn?.src, app.lang);
       if (app.scene === 'home') {
-        if (wp.home?.src) {
-          const px = wp.home.rendering === 'pixelated' ? 'image-rendering:pixelated;' : '';
-          wpEl.innerHTML = '<img class="wp-home" src="' + escapeHtml(base + wp.home.src.replace(/^[.]\\//, '') + q) + '" style="opacity:' + Number(wp.home.opacity ?? 1) + ';' + px + '"/>';
+        if (homeSrc) {
+          const px = wp.home?.rendering === 'pixelated' ? 'image-rendering:pixelated;' : '';
+          wpEl.innerHTML = '<img class="wp-home" src="' + escapeHtml(base + homeSrc.replace(/^[.]\\//, '') + q) + '" style="opacity:' + Number(wp.home?.opacity ?? 1) + ';' + px + '"/>';
         } else {
           wpEl.innerHTML = '';
         }
@@ -1366,12 +1445,12 @@ function renderHtml(initialPack) {
           '<div class="home-hero"><h1>' + escapeHtml(displayName) + '</h1><p>' + escapeHtml(desc) + '</p></div>';
       } else {
         let html = '';
-        if (wp.chat?.src) {
-          const px = wp.chat.rendering === 'pixelated' ? 'image-rendering:pixelated;' : '';
-          html += '<img class="wp-chat" src="' + escapeHtml(base + wp.chat.src.replace(/^[.]\\//, '') + q) + '" style="opacity:' + Number(wp.chat.opacity ?? 0.65) + ';' + px + '"/>';
+        if (chatSrc) {
+          const px = wp.chat?.rendering === 'pixelated' ? 'image-rendering:pixelated;' : '';
+          html += '<img class="wp-chat" src="' + escapeHtml(base + chatSrc.replace(/^[.]\\//, '') + q) + '" style="opacity:' + Number(wp.chat?.opacity ?? 0.65) + ';' + px + '"/>';
         }
-        if (wp.chatColumn?.src) {
-          html += '<img class="wp-column" src="' + escapeHtml(base + wp.chatColumn.src.replace(/^[.]\\//, '') + q) + '" style="opacity:' + Number(wp.chatColumn.opacity ?? 0.9) + '"/>';
+        if (colSrc) {
+          html += '<img class="wp-column" src="' + escapeHtml(base + colSrc.replace(/^[.]\\//, '') + q) + '" style="opacity:' + Number(wp.chatColumn?.opacity ?? 0.9) + '"/>';
         }
         wpEl.innerHTML = html;
         $('sceneContent').innerHTML =

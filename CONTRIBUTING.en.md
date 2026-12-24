@@ -36,7 +36,7 @@ Workflow & quality requirements:
 2. Place all files strictly under `themes/<my-github-handle>/<kebab-case-slug>/`. Do NOT edit `dist/`, `i18n/`, `registry.json`, `README.md`, `README.zh-CN.md`, or other authors' directories.
 3. Dual-mode palette (`themes/light.json` + `themes/dark.json`): craft genuine day/night lighting contrast rather than a simple inversion; fill `seeds` and all 18 `syntax` tokens, verify WCAG AA contrast via script (target >= 7:1 body, >= 3.5:1 comments), and avoid reserved preset labels.
 4. Animated SVGs (`assets/home-{light,dark}.svg`, `assets/chat-{light,dark}.svg`): keep hero artwork in the upper half (`y: 40..420`) fading smoothly into background, keep home SVGs ideally <= 64 KiB with subtle CSS `@keyframes` and `prefers-reduced-motion`; keep chat wallpaper details along left/right edges so the reading center stays clean; forbid scripts, foreignObject, and external URLs.
-5. Interactive Sprite (`composerPet`): script-generate a `512×256` (`single-4x8`, 64×64 cells, transparent PNG, <= 64 KiB) pixel sprite sheet with feet near `y ≈ 55..56` covering all 32 frames (Row 0 idle, Row 1 walk/dash, Row 2 work/wave, Row 3 sleep/error/6-frame 1→2→3 thinking dots); configure Light/Dark bubble palettes, appropriate effect flags, and all 22 natural bilingual (`en` & `zh-CN`) captions (keep `{sec}`/`{tps}`, <= 28 chars each).
+5. Interactive Sprite (`composerPet`): script-generate a `512×256` (`single-4x8`, 64×64 cells, transparent PNG, <= 64 KiB) pixel sprite sheet with feet near `y ≈ 55..56` covering all 32 frames (Row 0 idle, Row 1 walk/dash, Row 2 work/wave, Row 3 sleep/error/6-frame 1→2→3 thinking dots); configure Light/Dark bubble palettes, appropriate effect flags, and all 22 natural multilingual captions (keep `{sec}`/`{tps}`, <= 36 chars each).
 6. Self-check & PR: visually inspect rendered wallpapers and sprite frames, run `node scripts/build-registry.mjs --check` until 0 errors, confirm `author.url` and `i18n`, then fork and open a PR.
 ```
 
@@ -77,7 +77,7 @@ themes/<your-github-handle>/<theme-slug>/
 }
 ```
 
-#### Example `meta.json` (`en` / `zh-CN` only)
+#### Example `meta.json` (multilingual & optional localized wallpapers)
 
 ```json
 {
@@ -85,19 +85,27 @@ themes/<your-github-handle>/<theme-slug>/
     "en": {
       "displayName": "My Theme",
       "description": "Short English description for your theme.",
-      "labels": { "light": "My Theme", "dark": "My Theme" }
+      "labels": { "light": "My Theme", "dark": "My Theme" },
+      "wallpapers": {
+        "light": { "home": "assets/home-light.en.svg" },
+        "dark": { "home": "assets/home-dark.en.svg" }
+      }
     },
     "zh-CN": {
       "displayName": "我的主题",
       "description": "一句简短自然的中文说明。",
-      "labels": { "light": "我的主题", "dark": "我的主题" }
+      "labels": { "light": "我的主题", "dark": "我的主题" },
+      "wallpapers": {
+        "light": { "home": "assets/home-light.svg" },
+        "dark": { "home": "assets/home-dark.svg" }
+      }
     }
   },
   "tags": ["dual", "light", "dark"]
 }
 ```
 
-> Only `en` and `zh-CN` locale keys are accepted by CI; Chinese fields are optional (English is used as fallback).
+> CI accepts 10 standard BCP 47 locale keys (`en`, `zh-CN`, `zh-TW`, `ja`, `ko`, `fr`, `de`, `es`, `pt-BR`, `ru`). Only `en` is required; all other locales and `wallpapers` overrides are optional and fall back per field (`zh-TW` → `zh-CN` → `en`; others → `en`).
 
 ---
 
