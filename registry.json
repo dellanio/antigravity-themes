@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-24T03:44:54.073Z",
+  "generated_at": "2026-12-24T03:45:11.665Z",
   "repository": "https://github.com/yuzhiqiang1993/antigravity-themes",
   "available_locales": [
     "zh-CN"
@@ -45,13 +45,14 @@
       "github": "msynannan",
       "url": "https://github.com/msynannan",
       "avatar_url": "https://avatars.githubusercontent.com/msynannan?s=64",
-      "theme_count": 1,
+      "theme_count": 2,
       "downloads": 13,
       "likes": 6,
       "favorites": 0,
-      "score": 191,
+      "score": 351,
       "themes": [
-        "forest-calico-c9be0801"
+        "forest-calico-c9be0801",
+        "neon-night-city-8b53c14a"
       ]
     },
     {
@@ -1535,6 +1536,102 @@
             "sidebar": "#e6dec7ee",
             "primary": "#226a3e",
             "foreground": "#2b2319"
+          }
+        }
+      ]
+    },
+    {
+      "id": "neon-night-city-8b53c14a",
+      "uid": "msynannan/neon-night-city",
+      "slug": "neon-night-city",
+      "author_key": "msynannan",
+      "source_path": "themes/msynannan/neon-night-city",
+      "name": "neon-night-city-8b53c14a",
+      "display_name": "Neon Night City",
+      "display_name_zh": "霓虹夜城",
+      "description": "Neon rainy rooftops and lunar cliffs with a 3-stage pixel crew: dual-gunner, monowire netrunner, and cyber sprinter.",
+      "description_zh": "霓虹雨夜天台与白昼月面悬崖，配三阶赛博像素小队：双枪炮手、单分子线黑客与残影冲刺接力登场。",
+      "i18n": {
+        "en": {
+          "displayName": "Neon Night City",
+          "description": "Neon rainy rooftops and lunar cliffs with a 3-stage pixel crew: dual-gunner, monowire netrunner, and cyber sprinter.",
+          "labels": {
+            "dark": "Neon Night City",
+            "light": "Neon Night City"
+          }
+        },
+        "zh-CN": {
+          "displayName": "霓虹夜城",
+          "description": "霓虹雨夜天台与白昼月面悬崖，配三阶赛博像素小队：双枪炮手、单分子线黑客与残影冲刺接力登场。",
+          "labels": {
+            "dark": "霓虹夜城",
+            "light": "霓虹夜城"
+          }
+        }
+      },
+      "version": "1.0.0",
+      "author": {
+        "name": "msynannan",
+        "url": "https://github.com/msynannan",
+        "github": "msynannan",
+        "avatar": "https://avatars.githubusercontent.com/msynannan?s=64"
+      },
+      "homepage": "https://github.com/yuzhiqiang1993/antigravity-themes/tree/main/themes/msynannan/neon-night-city",
+      "repository": "https://github.com/yuzhiqiang1993/antigravity-themes",
+      "tags": [
+        "dual",
+        "dark",
+        "light",
+        "cyberpunk",
+        "neon",
+        "pixel-art",
+        "animated",
+        "pet"
+      ],
+      "has_light": true,
+      "has_dark": true,
+      "has_wallpaper": true,
+      "has_composer_pet": true,
+      "cover_path": "themes/msynannan/neon-night-city/assets/home-light.svg",
+      "cover_rendering": "auto",
+      "cover_background": "#f3f4f8",
+      "cover_light_path": "themes/msynannan/neon-night-city/assets/home-light.svg",
+      "cover_light_background": "#f3f4f8",
+      "cover_dark_path": "themes/msynannan/neon-night-city/assets/home-dark.svg",
+      "cover_dark_background": "#0b0f19",
+      "archive_path": "dist/neon-night-city-8b53c14a.agtheme",
+      "sha256": "73484e90bc20456fa08fa1d4838a549400de6be38b10e3b98e1ee35c21eb3596",
+      "size_bytes": 635247,
+      "downloads": 0,
+      "published_at": "2026-12-24T03:44:58.000Z",
+      "updated_at": "2026-12-24T03:44:58.000Z",
+      "variants": [
+        {
+          "id": "neon-night-city-dark-8b53c14a",
+          "label": "Neon Night City",
+          "label_zh": "霓虹夜城",
+          "mode": "dark",
+          "has_wallpaper": true,
+          "preview": {
+            "background": "#0b0f19",
+            "surface": "#121829",
+            "sidebar": "#070b14ee",
+            "primary": "#f0dc3a",
+            "foreground": "#e4ecfa"
+          }
+        },
+        {
+          "id": "neon-night-city-light-8b53c14a",
+          "label": "Neon Night City",
+          "label_zh": "霓虹夜城",
+          "mode": "light",
+          "has_wallpaper": true,
+          "preview": {
+            "background": "#f3f4f8",
+            "surface": "#fafbfef4",
+            "sidebar": "#e8eaf2ee",
+            "primary": "#b81d5e",
+            "foreground": "#211d30"
           }
         }
       ]

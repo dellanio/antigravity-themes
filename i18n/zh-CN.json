@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "locale": "zh-CN",
-  "generated_at": "2026-12-24T03:44:54.073Z",
+  "generated_at": "2026-12-24T03:45:11.665Z",
   "themes": {
     "dellanio/spacetime": {
       "displayName": "时空 Spacetime",
@@ -33,6 +33,14 @@
       "labels": {
         "dark": "幽林三花",
         "light": "幽林三花"
+      }
+    },
+    "msynannan/neon-night-city": {
+      "displayName": "霓虹夜城",
+      "description": "霓虹雨夜天台与白昼月面悬崖，配三阶赛博像素小队：双枪炮手、单分子线黑客与残影冲刺接力登场。",
+      "labels": {
+        "dark": "霓虹夜城",
+        "light": "霓虹夜城"
       }
     },
     "yuzhiqiang1993/abyssal-biolume": {
