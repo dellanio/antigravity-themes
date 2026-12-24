@@ -2,7 +2,7 @@
   "name": "forest-calico",
   "displayName": "Forest Calico",
   "description": "Morning sun and moonlight drift across a mossy bridge with a 3-stage pixel calico—evolving from a sprout-topped kitten to a chubby belly-rolling cat and a cloaked lantern elder who leads kitten subagents and resets after compacting.",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "author": {
     "name": "msynannan",
     "url": "https://github.com/msynannan"
@@ -36,6 +36,7 @@
     "narrowSize": 34,
     "facing": "left",
     "groundOffsetY": 9,
+    "poseDebounceMs": 400,
     "palette": {
       "light": {
         "water": "#d9873b",
@@ -59,6 +60,7 @@
       "zh-CN": {
         "sleep": "缩成小毛团打盹…",
         "typing": "咪？要一起探险嘛？",
+        "waiting": "竖起小耳朵等回信…",
         "thinking": "歪歪头认真想…",
         "deepThinking": "小脑瓜努力转 · {sec}s",
         "idea": "咪呀！我想明白啦",
@@ -83,6 +85,7 @@
       "en": {
         "sleep": "Curled in a tiny ball…",
         "typing": "Mew? Adventure time?",
+        "waiting": "Ears perked, waiting…",
         "thinking": "Tilting head to think…",
         "deepThinking": "Tiny brain · {sec}s",
         "idea": "Mew! I figured it out!",
@@ -119,6 +122,7 @@
             "stageUp": "吃胖长铃铛啦，交给我",
             "sleep": "翻肚皮蜷着打盹…",
             "typing": "喵？要开工啦？",
+            "waiting": "甩甩尾巴等回话…",
             "thinking": "眯眼想想…",
             "deepThinking": "翻个身深想 · {sec}s",
             "idea": "唔，想到了，慢慢干",
@@ -144,6 +148,7 @@
             "stageUp": "Bell earned, I got this",
             "sleep": "Belly-up napping…",
             "typing": "Meow? Time to work?",
+            "waiting": "Swishing tail, waiting…",
             "thinking": "Half-asleep thinking…",
             "deepThinking": "Deep nap-think · {sec}s",
             "idea": "Ooh, got it, on it",
@@ -180,6 +185,7 @@
             "stageUp": "提灯亮了，小的们跟我走",
             "sleep": "守着暖灯小憩片刻…",
             "typing": "嗯，说说这次的大事",
+            "waiting": "静候林间回音…",
             "thinking": "提灯细照，容我想想…",
             "deepThinking": "林间静思 · {sec}s",
             "idea": "看清了，按这条路走",
@@ -205,6 +211,7 @@
             "stageUp": "Lantern lit—follow me",
             "sleep": "Resting by the lantern…",
             "typing": "Speak. What's the quest?",
+            "waiting": "Listening for an echo…",
             "thinking": "Shedding light on it…",
             "deepThinking": "Forest counsel · {sec}s",
             "idea": "Path is clear. Move.",
