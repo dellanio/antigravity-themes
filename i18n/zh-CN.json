@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "locale": "zh-CN",
-  "generated_at": "2026-12-24T07:24:32.386Z",
+  "generated_at": "2026-12-24T07:58:54.369Z",
   "themes": {
     "dellanio/spacetime": {
       "displayName": "时空 Spacetime",
@@ -61,7 +61,7 @@
     },
     "yuzhiqiang1993/dev-evolution": {
       "displayName": "码农进化论",
-      "description": "日夜双色写码工位，背后 PM 和 QA 轮流施压。从新人一路熬成老炮，发量见底，实力拉满。",
+      "description": "左边产品改需求，右边测试提 Bug。从初出茅庐到独当一面，技术越来越强，头发越来越少。",
       "labels": {
         "dark": "码农进化论",
         "light": "码农进化论"

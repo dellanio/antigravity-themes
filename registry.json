@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-24T07:24:32.386Z",
+  "generated_at": "2026-12-24T07:58:54.370Z",
   "repository": "https://github.com/yuzhiqiang1993/antigravity-themes",
   "available_locales": [
     "zh-CN"
@@ -1645,12 +1645,12 @@
       "name": "dev-evolution-972f8faf",
       "display_name": "Dev Evolution",
       "display_name_zh": "码农进化论",
-      "description": "Day & night coding desk with PM and QA hovering behind. Grind from rookie to veteran: hairline gone, skills maxed.",
-      "description_zh": "日夜双色写码工位，背后 PM 和 QA 轮流施压。从新人一路熬成老炮，发量见底，实力拉满。",
+      "description": "The PM changes the specs on your left. QA files bugs on your right. From rookie to pro, you gain skills and lose hair.",
+      "description_zh": "左边产品改需求，右边测试提 Bug。从初出茅庐到独当一面，技术越来越强，头发越来越少。",
       "i18n": {
         "en": {
           "displayName": "Dev Evolution",
-          "description": "Day & night coding desk with PM and QA hovering behind. Grind from rookie to veteran: hairline gone, skills maxed.",
+          "description": "The PM changes the specs on your left. QA files bugs on your right. From rookie to pro, you gain skills and lose hair.",
           "labels": {
             "dark": "Dev Evolution",
             "light": "Dev Evolution"
@@ -1658,14 +1658,14 @@
         },
         "zh-CN": {
           "displayName": "码农进化论",
-          "description": "日夜双色写码工位，背后 PM 和 QA 轮流施压。从新人一路熬成老炮，发量见底，实力拉满。",
+          "description": "左边产品改需求，右边测试提 Bug。从初出茅庐到独当一面，技术越来越强，头发越来越少。",
           "labels": {
             "dark": "码农进化论",
             "light": "码农进化论"
           }
         }
       },
-      "version": "1.0.7",
+      "version": "1.0.8",
       "author": {
         "name": "yuzhiqiang1993",
         "url": "https://github.com/yuzhiqiang1993",
@@ -1695,14 +1695,14 @@
       "cover_dark_path": "themes/yuzhiqiang1993/dev-evolution/assets/home-dark.svg",
       "cover_dark_background": "#16181d",
       "archive_path": "dist/dev-evolution-972f8faf.agtheme",
-      "sha256": "b7ae20c0b6b25f55e77fc820701c95c52a879d210cd06723dff6a2c8168e25b5",
-      "size_bytes": 529767,
+      "sha256": "ce53413a6357f421e7543b64ba53583ddf7ed041786ff2549b7932b885f0917c",
+      "size_bytes": 596322,
       "downloads": 6,
       "recent_downloads": 6,
       "likes": 2,
       "favorites": 2,
       "published_at": "2026-12-22T08:28:58.000Z",
-      "updated_at": "2026-12-23T10:31:57.000Z",
+      "updated_at": "2026-12-24T07:54:26.000Z",
       "variants": [
         {
           "id": "dev-evolution-dark-972f8faf",
