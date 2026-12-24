@@ -1,66 +1,34 @@
 <div align="center">
 
-<a href="https://yuzhiqiang1993.github.io/antigravity-themes/">
+<a href="https://yuzhiqiang1993.github.io/antigravity-themes/#yuzhiqiang1993/dev-evolution">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="docs/media/hero-banner-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="docs/media/hero-banner-light.svg">
-    <img src="docs/media/hero-banner-dark.svg" width="100%" alt="Antigravity Themes — Antigravity App 社区主题库">
+    <img src="docs/media/hero-banner-dark.svg" width="100%" alt="Antigravity Themes — Antigravity App 官方社区主题库与互动精灵注册表">
   </picture>
 </a>
 
 # Antigravity Themes
 
-**Antigravity App 官方社区主题库** — 纯声明式主题包，一键换上日夜双色配色、动态 SVG 壁纸与零 JS 输入框互动精灵。
+**Antigravity App 官方社区主题库** — 一套 `.agtheme` 纯声明式包，直接换上日夜双色配色、18 色代码高亮、动态 SVG 壁纸和零 JS 输入框互动精灵。
 
 [English](README.md) · **简体中文**
 
-[在线主题广场](https://yuzhiqiang1993.github.io/antigravity-themes/) · [怎么用](#安装) · [码农进化论](#码农进化论) · [主题画廊](#主题画廊) · [投稿](#投稿) · [创作者](#创作者) · [Antigravity Studio](https://github.com/yuzhiqiang1993/antigravity-studio)
+[**在线试玩「码农进化论」**](https://yuzhiqiang1993.github.io/antigravity-themes/#yuzhiqiang1993/dev-evolution) · [30 秒安装](#安装) · [全部 18 套主题](#主题画廊) · [投稿主题](#投稿) · [创作者](#创作者) · [Antigravity Studio](https://github.com/yuzhiqiang1993/antigravity-studio)
 
 </div>
 
 https://github.com/user-attachments/assets/bcd7dd99-fa3d-4079-85f9-09326bc74687
 
 <p align="center">
-  <sub>▲ 约 2 分钟中文语音讲解：看懂仓库作用，并以 <a href="https://yuzhiqiang1993.github.io/antigravity-themes/#yuzhiqiang1993/dev-evolution"><b>「码农进化论」</b></a> 演示日夜工位、PM/QA 围观吐槽与三阶发量进化</sub>
+  <sub>▲ 中文语音导览：2 分钟看懂仓库怎么用，以及 <a href="https://yuzhiqiang1993.github.io/antigravity-themes/#yuzhiqiang1993/dev-evolution"><b>「码农进化论」</b></a> 的日夜工位、PM/QA 吐槽与三阶发量进化</sub>
 </p>
-
-## 这是什么？
-
-- **纯主题包，开箱即用**：原生兼容 Antigravity 插件格式（`.agtheme`），零脚本无侵入；一套包同时更新日夜双色界面、18 项代码语法高亮与动态 SVG 壁纸。
-- **护眼，也更好玩**：CI 强校验 WCAG AA 对比度与 SVG 安全红线；搭配 [Antigravity Studio](https://github.com/yuzhiqiang1993/antigravity-studio) 开启 **Composer HUD** 后，输入框上沿的互动精灵会随思考、工具调用、子代理与报错实时演戏。
-- **开源共创生态**：不用写前端代码，按 [AGENTS.md](AGENTS.md) 让 AI 协助打包提 PR，CI 自动生成对比度预览卡，合入即全网发版并登上创作者榜。
-
-<a name="安装主题"></a>
-
-## 安装
-
-不用折腾环境，30 秒就能用上：
-
-### 方式一：Antigravity Studio 一键装（推荐，解锁互动精灵）
-
-1. 在 [Antigravity Studio](https://github.com/yuzhiqiang1993/antigravity-studio) 打开 **应用定制 → 外观主题 → 主题广场**，选好主题点 **安装**（也可点 **预览编辑** 改配色/壁纸并导出 `.agtheme`）。
-2. 到 **已安装** 点 **立即应用**；开启 **Composer HUD** 即可在输入框上沿激活互动精灵。
-
-### 方式二：让 AI 助手一句话装好
-
-直接发给 Antigravity（或任何可读写本地文件的编码助手），它会按 [AGENTS.md](AGENTS.md) 自动校验 SHA-256 并安装：
-
-```text
-读一下 https://github.com/yuzhiqiang1993/antigravity-themes 的 AGENTS.md，帮我安装「码农进化论」（或推荐一套暗色主题）。
-```
-
-<details>
-<summary>方式三：手动下载 <code>.agtheme</code> 解压安装</summary>
-
-1. 从下方[主题画廊](#主题画廊)或[在线主题广场](https://yuzhiqiang1993.github.io/antigravity-themes/)下载 `.agtheme`，对照 [registry.json](registry.json) 核对 `sha256`（如 `shasum -a 256 dev-evolution-*.agtheme`），不一致就停。
-2. 当作 ZIP 解压到 `~/.gemini/config/plugins/<id>/`（`<id>` 为去掉 `.agtheme` 的文件名，使 `plugin.json` 直接位于该目录下）。
-3. 在 Antigravity App 的 **设置 → 外观 → 预设** 选中即可。
-
-</details>
 
 <a name="码农进化论"></a>
 
-## 招牌示例：码农进化论 (`dev-evolution`)
+## 招牌主题：码农进化论 (`dev-evolution` v1.0.9)
+
+> 左边产品改需求，右边测试提 Bug。从初出茅庐到独当一面，技术越来越强，头发越来越少。
 
 <table>
   <tr>
@@ -68,35 +36,94 @@ https://github.com/user-attachments/assets/bcd7dd99-fa3d-4079-85f9-09326bc74687
       <a href="https://yuzhiqiang1993.github.io/antigravity-themes/#yuzhiqiang1993/dev-evolution">
         <img src="themes/yuzhiqiang1993/dev-evolution/assets/home-light.svg" width="100%" alt="码农进化论白天写码工位"/>
       </a><br/>
-      <sub><b>☀️ 白天模式</b> — 云白清爽工位，PM 举着 PRD 催改「五彩斑斓的黑」</sub>
+      <sub><b>白天工位</b>：云白护眼底色。PM 刚发誓「确定了，再改我就是狗」，下一秒「汪。再加个导出功能」；码农回一句「你还挺守信用」</sub>
     </td>
     <td width="50%" align="center" valign="top">
       <a href="https://yuzhiqiang1993.github.io/antigravity-themes/#yuzhiqiang1993/dev-evolution">
         <img src="themes/yuzhiqiang1993/dev-evolution/assets/home-dark.svg" width="100%" alt="码农进化论深夜加班工位"/>
       </a><br/>
-      <sub><b>🌙 深夜模式</b> — 深墨护眼 + 暖黄台灯光束，QA 拿着放大镜随时抓 P0</sub>
+      <sub><b>深夜加班</b>：深墨底色 + 暖黄台灯光束。QA 贴脸连环追问「偶尔闪退，你排查一下」「还有个 P0 没修」</sub>
     </td>
   </tr>
 </table>
 
-- **三阶上下文进化**：`0–39%` **新人**（浓密黑发 + 珍珠奶茶）→ `40–69%` **骨干**（三根毛 + 冰美式 + 1:1 子代理小队）→ `70%+` **老炮**（格子衫 + 保温杯 + **报错假发弹飞**：“……别动，我扶下假发”）。
-- **直达体验**：[在线实时试玩码农进化论 →](https://yuzhiqiang1993.github.io/antigravity-themes/#yuzhiqiang1993/dev-evolution) · [查看源码](themes/yuzhiqiang1993/dev-evolution) · [零 JS 互动精灵开发规范](docs/COMPOSER_PET_SPEC.md)
+<details>
+<summary>点开看 Chat 聊天页：PM 与 QA 退到两侧围观，中间留出纯净 18 色代码阅读区</summary>
+<br/>
+<table>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <img src="themes/yuzhiqiang1993/dev-evolution/assets/chat-light.svg" width="100%" alt="码农进化论白天聊天背景"/><br/>
+      <sub><b>白天 Chat</b>：左右围观「顺手加个功能，一行代码吧？」「刚提测？已经崩了」，中间无遮挡</sub>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <img src="themes/yuzhiqiang1993/dev-evolution/assets/chat-dark.svg" width="100%" alt="码农进化论深夜聊天背景"/><br/>
+      <sub><b>深夜 Chat</b>：柔和深色护眼背景，正文与代码块对比度全部通过 WCAG AA 校验</sub>
+    </td>
+  </tr>
+</table>
+</details>
+
+这套主题把本仓库的几项核心能力全用上了，全程零 JavaScript：
+
+| 上下文进度 | 互动精灵形态 | 台词与交互彩蛋 |
+| :---: | :--- | :--- |
+| `0% – 39%` | **Lv.1 初出茅庐**（浓密黑发 + 珍珠奶茶） | 上来很客气：「你说，我听着呢」「我可真是个小天才」 |
+| `40% – 69%` | **Lv.2 独当一面**（三根毛 + 冰美式） | 「还得靠我兜底」，派发子代理时 1:1 刷出迷你分身排队跟跑 |
+| `70%+` | **Lv.3 技术老炮**（格子衫 + 保温杯） | 「起开，我来」；一旦接口报错，直接**原地弹飞假发**并冒出一句 `……别动，我扶下假发` |
+
+除了上面这套发量进化机制，Home 工位的书架上还埋了 Antigravity Studio 紫色小章鱼和几个项目彩蛋；点进在线页可以直接切白天/黑夜、Home/Chat 和四个精灵状态现场试玩。
+
+👉 **[去宣传页直接试玩码农进化论 →](https://yuzhiqiang1993.github.io/antigravity-themes/#yuzhiqiang1993/dev-evolution)** · [看源码怎么写的](themes/yuzhiqiang1993/dev-evolution) · [零 JS 互动精灵规范](docs/COMPOSER_PET_SPEC.md)
+
+## 这个仓库用来干什么
+
+给 Antigravity App 管一套靠谱、好装、能社区共创的官方主题源。所有主题都是纯静态声明式的 `.agtheme` 原生包，不含任何脚本，提交时由 CI 自动卡死 WCAG AA 对比度和 SVG 安全红线。
+
+普通用户挑顺眼的换就行；装了 [Antigravity Studio](https://github.com/yuzhiqiang1993/antigravity-studio) 并打开 **Composer HUD** 后，输入框上沿还会自动跑起主题自带的互动精灵，实时跟着思考、工具调用、子代理派发和报错切动作。想做自己的主题也不用写前端，把需求丢给 AI 按 [AGENTS.md](AGENTS.md) 提 PR，合入即全网发版。
 
 <details>
-<summary>查看真实 Antigravity App 宿主实录（小章爱划水 · 状态联动 &amp; 1:1 子代理小队）</summary>
+<summary>看看更多宿主实录：小章爱划水的实时状态联动 &amp; 1:1 子代理小队</summary>
 <br/>
 <table>
   <tr>
     <td width="50%" align="center">
       <img src="docs/media/pet-states.webp" width="100%" alt="像素小章鱼随思考、调工具与输出速率实时切换状态"/><br/>
-      <sub><b>跟着对话节奏实时演戏</b> — 思考发呆、想通开干、调工具、飙速输出</sub>
+      <sub><b>实时跟着对话节奏演戏</b>：思考发呆、想通开干、调工具、飙速输出</sub>
     </td>
     <td width="50%" align="center">
       <img src="docs/media/pet-subagent.webp" width="100%" alt="派发子代理时 1:1 冒出迷你像素小章鱼排队巡逻"/><br/>
-      <sub><b>子代理 1:1 组队跟游</b> — 零 JS，一张精灵图 + 几行 JSON 即可接入</sub>
+      <sub><b>子代理 1:1 跟队</b>：一张精灵图加几行 JSON 即可接入，完全零 JS</sub>
     </td>
   </tr>
 </table>
+</details>
+
+<a name="安装主题"></a>
+<a name="安装"></a>
+
+## 30 秒安装
+
+### 方式一：Antigravity Studio 一键装（推荐，解锁互动精灵）
+
+1. 打开 [Antigravity Studio](https://github.com/yuzhiqiang1993/antigravity-studio)，进 **应用定制 → 外观主题 → 主题广场**，找到 **码农进化论**（或其他主题）点 **安装**；也可以点 **预览编辑** 改配色和壁纸再导出 `.agtheme`。
+2. 切到 **已安装** 点 **立即应用**，顺手打开 **Composer HUD**，输入框上沿的互动精灵就会立刻上线。
+
+### 方式二：发一句话让 AI 助手装好
+
+直接复制下面这句发给 Antigravity（或任何能读写本地文件的编码助手），它会按 [AGENTS.md](AGENTS.md) 下载、校验 SHA-256 并解压到位：
+
+```text
+读一下 https://github.com/yuzhiqiang1993/antigravity-themes 的 AGENTS.md，帮我安装「码农进化论」（或者按暗色护眼风格帮我推荐一套）。
+```
+
+<details>
+<summary>方式三：手动下载 <code>.agtheme</code> 核对校验并解压</summary>
+
+1. 从下方[主题画廊](#主题画廊)或[在线主题广场](https://yuzhiqiang1993.github.io/antigravity-themes/)下载 `.agtheme`，对照 [registry.json](registry.json) 核对 `sha256`（例如 `shasum -a 256 dev-evolution-*.agtheme`），摘要不对立刻停止。
+2. 当作 ZIP 解压到 `~/.gemini/config/plugins/<id>/`（`<id>` 为去掉 `.agtheme` 的文件名，确保 `plugin.json` 直接在该目录下一层）。
+3. 在 Antigravity App 里进 **设置 → 外观 → 预设** 选中即可。
+
 </details>
 
 ## 主题画廊

@@ -1,45 +1,113 @@
 <div align="center">
 
-<a href="https://yuzhiqiang1993.github.io/antigravity-themes/">
+<a href="https://yuzhiqiang1993.github.io/antigravity-themes/#yuzhiqiang1993/dev-evolution">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="docs/media/hero-banner-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="docs/media/hero-banner-light.svg">
-    <img src="docs/media/hero-banner-dark.svg" width="100%" alt="Antigravity Themes — Community Theme Registry for Antigravity App">
+    <img src="docs/media/hero-banner-dark.svg" width="100%" alt="Antigravity Themes — Community Theme &amp; Interactive Sprite Registry for Antigravity App">
   </picture>
 </a>
 
 # Antigravity Themes
 
-**Official community theme registry for Antigravity App** — pure declarative packs with Light & Dark palettes, animated SVG wallpapers, and zero-JS interactive Composer Sprites.
+**Official community theme registry for Antigravity App** — one declarative `.agtheme` pack updates Light & Dark UI colors, 18 syntax tokens, animated SVG wallpapers, and zero-JS interactive Composer Sprites.
 
 **English** · [简体中文](README.zh-CN.md)
 
-[Theme Showcase](https://yuzhiqiang1993.github.io/antigravity-themes/) · [How to Use](#install) · [Dev Evolution](#dev-evolution) · [Gallery](#theme-gallery) · [Contribute](#contribute) · [Creators](#creators) · [Antigravity Studio](https://github.com/yuzhiqiang1993/antigravity-studio/blob/main/README.en.md)
+[**Play Dev Evolution Live**](https://yuzhiqiang1993.github.io/antigravity-themes/#yuzhiqiang1993/dev-evolution) · [Install in 30s](#install) · [All 18 Themes](#theme-gallery) · [Contribute](#contribute) · [Creators](#creators) · [Antigravity Studio](https://github.com/yuzhiqiang1993/antigravity-studio/blob/main/README.en.md)
 
 </div>
 
 https://github.com/user-attachments/assets/adf1aef3-bc00-415b-bb73-827fc4805a6a
 
 <p align="center">
-  <sub>▲ 2-minute narrated tour featuring <a href="https://yuzhiqiang1993.github.io/antigravity-themes/#yuzhiqiang1993/dev-evolution"><b>Dev Evolution</b></a>: day/night desk wipe, PM &amp; QA hecklers, and 3-stage hairline evolution</sub>
+  <sub>▲ 2-minute narrated tour: what this registry does, spotlighting <a href="https://yuzhiqiang1993.github.io/antigravity-themes/#yuzhiqiang1993/dev-evolution"><b>Dev Evolution</b></a>—day/night desk banter, PM &amp; QA hecklers, and 3-stage hairline evolution</sub>
 </p>
 
-## What is this?
+<a name="dev-evolution"></a>
 
-- **Pure native packs, zero scripts**: Standard Antigravity plugin archives (`.agtheme`) containing Light & Dark UI colors, 18 Prism syntax tokens, and animated SVG wallpapers—validated by CI for WCAG AA contrast and SVG safety.
-- **Interactive Composer Sprites (zero JS)**: Pair with [Antigravity Studio](https://github.com/yuzhiqiang1993/antigravity-studio/blob/main/README.en.md) to bring interactive sprites (creatures or humanoids) above your prompt bar that react live to thinking, tools, subagents, and errors.
-- **Open creator ecosystem**: No frontend code needed. Let an AI agent package and open a PR via [AGENTS.md](AGENTS.md)—CI posts a contrast preview card, publishes on merge, and ranks you on the creator wall.
+## Flagship Showcase: Dev Evolution (`dev-evolution` v1.0.9)
+
+> The PM changes the specs on your left. QA files bugs on your right. From rookie to pro, you gain skills and lose hair.
+
+<table>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <a href="https://yuzhiqiang1993.github.io/antigravity-themes/#yuzhiqiang1993/dev-evolution">
+        <img src="themes/yuzhiqiang1993/dev-evolution/assets/home-light.en.svg" width="100%" alt="Dev Evolution Light Mode Desk"/>
+      </a><br/>
+      <sub><b>Day Shift</b>: crisp paper workspace while PM swears specs are locked—then barks for one more export feature</sub>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="https://yuzhiqiang1993.github.io/antigravity-themes/#yuzhiqiang1993/dev-evolution">
+        <img src="themes/yuzhiqiang1993/dev-evolution/assets/home-dark.en.svg" width="100%" alt="Dev Evolution Dark Mode Late-Night Desk"/>
+      </a><br/>
+      <sub><b>Late Night</b>: deep slate + warm desk lamp while QA drops P0 alerts and random crashes from the right</sub>
+    </td>
+  </tr>
+</table>
+
+<details>
+<summary>Peek at the Chat view: PM &amp; QA heckle from the margins while keeping a clean 18-token reading column</summary>
+<br/>
+<table>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <img src="themes/yuzhiqiang1993/dev-evolution/assets/chat-light.en.svg" width="100%" alt="Dev Evolution Light Mode Chat Background"/><br/>
+      <sub><b>Light Chat</b>: sideline commentary on both flanks, zero clutter behind your code blocks</sub>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <img src="themes/yuzhiqiang1993/dev-evolution/assets/chat-dark.en.svg" width="100%" alt="Dev Evolution Dark Mode Chat Background"/><br/>
+      <sub><b>Dark Chat</b>: low-glare reading canvas with CI-verified WCAG AA contrast across text and code</sub>
+    </td>
+  </tr>
+</table>
+</details>
+
+Everything in this theme runs with zero JavaScript:
+
+| Context Fill | Interactive Sprite Stage | Live Captions & Easter Eggs |
+| :---: | :--- | :--- |
+| `0% – 39%` | **Lv.1 Junior** (full hair + bubble tea) | Optimistic rookie energy: *“Go ahead, I'm listening”* / *“I'm a literal genius”* |
+| `40% – 69%` | **Lv.2 Mid** (3 strands + iced coffee) | *“Carrying again”* — spawns 1:1 mini clones whenever subagents launch |
+| `70%+` | **Lv.3 Senior** (plaid shirt + thermos) | *“Move, I've got it”* — **pops his wig off on API error**: *“…Freeze, catch my wig”* |
+
+Look closely at the Home desk shelves and you’ll also spot the purple Antigravity Studio octopus and a handful of project Easter eggs. Open the live showcase to switch Light/Dark, Home/Chat, and all four sprite states right in your browser.
+
+👉 **[Play Dev Evolution on the Live Showcase →](https://yuzhiqiang1993.github.io/antigravity-themes/#yuzhiqiang1993/dev-evolution)** · [Read the source](themes/yuzhiqiang1993/dev-evolution) · [Composer Sprite Spec](docs/COMPOSER_PET_SPEC.en.md)
+
+## What this registry is for
+
+A clean, community-built theme index for Antigravity App. Every theme ships as a declarative `.agtheme` archive with zero scripts, checked by CI for WCAG AA contrast and SVG safety before it can merge.
+
+Install any pack as-is for dual-mode UI colors, 18 Prism syntax tokens, and animated SVG wallpapers. Pair it with [Antigravity Studio](https://github.com/yuzhiqiang1993/antigravity-studio/blob/main/README.en.md) (**Composer HUD**) and bundled interactive sprites patrol above your prompt bar, reacting live to thinking, tools, subagents, and errors. Want to publish your own? Point an AI coding agent at [AGENTS.md](AGENTS.md) and let it open a PR.
+
+<details>
+<summary>More real-host recordings: Octo’s on Break reacting live &amp; spawning a 1:1 subagent squad</summary>
+<br/>
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <img src="docs/media/pet-states.webp" width="100%" alt="Pixel octopus reacting live to thinking, tools, and streaming"/><br/>
+      <sub><b>Reacts live to every turn</b>: thinking, idea spark, tool calls, and turbo streaming</sub>
+    </td>
+    <td width="50%" align="center">
+      <img src="docs/media/pet-subagent.webp" width="100%" alt="Mini pixel octopus squad following active subagents"/><br/>
+      <sub><b>1:1 subagent squad</b>: one sprite sheet + a few JSON lines, zero JavaScript</sub>
+    </td>
+  </tr>
+</table>
+</details>
 
 <a name="install-a-theme"></a>
+<a name="install"></a>
 
-## Install
-
-Ready in 30 seconds:
+## Install in 30 seconds
 
 ### 1. With Antigravity Studio (recommended, unlocks Composer Sprites)
 
-1. Open [Antigravity Studio](https://github.com/yuzhiqiang1993/antigravity-studio/blob/main/README.en.md) → **Customize → Themes → Discover**, pick a theme, and click **Install** (or **Preview & Tune** to remix and export `.agtheme`).
-2. Click **Apply Now** under **Installed**, then turn on **Composer HUD** to activate bundled interactive sprites.
+1. Open [Antigravity Studio](https://github.com/yuzhiqiang1993/antigravity-studio/blob/main/README.en.md) → **Customize → Themes → Discover**, pick **Dev Evolution** (or any pack), and click **Install** (or **Preview & Tune** to remix colors/wallpapers and export `.agtheme`).
+2. Click **Apply Now** under **Installed**, then switch on **Composer HUD** to wake up the interactive sprite above your prompt bar.
 
 ### 2. Let an AI agent install it
 
@@ -56,47 +124,6 @@ Read AGENTS.md in https://github.com/yuzhiqiang1993/antigravity-themes and insta
 2. Extract the ZIP to `~/.gemini/config/plugins/<id>/` (`<id>` is the filename without `.agtheme`, with `plugin.json` directly inside).
 3. Select it in Antigravity App under **Settings → Appearance → Preset**.
 
-</details>
-
-<a name="dev-evolution"></a>
-
-## Featured: Dev Evolution (`dev-evolution`)
-
-<table>
-  <tr>
-    <td width="50%" align="center" valign="top">
-      <a href="https://yuzhiqiang1993.github.io/antigravity-themes/#yuzhiqiang1993/dev-evolution">
-        <img src="themes/yuzhiqiang1993/dev-evolution/assets/home-light.svg" width="100%" alt="Dev Evolution Light Mode Desk"/>
-      </a><br/>
-      <sub><b>☀️ Light Mode</b> — Crisp paper desk while PM waves a PRD asking for “colorful black”</sub>
-    </td>
-    <td width="50%" align="center" valign="top">
-      <a href="https://yuzhiqiang1993.github.io/antigravity-themes/#yuzhiqiang1993/dev-evolution">
-        <img src="themes/yuzhiqiang1993/dev-evolution/assets/home-dark.svg" width="100%" alt="Dev Evolution Dark Mode Late-Night Desk"/>
-      </a><br/>
-      <sub><b>🌙 Dark Mode</b> — Deep slate + warm desk lamp while QA hunts for P0 bugs</sub>
-    </td>
-  </tr>
-</table>
-
-- **3-stage context evolution**: `0–39%` **Junior** (full hair + bubble tea) → `40–69%` **Mid** (3 strands + iced coffee + 1:1 subagent squad) → `70%+` **Senior** (plaid shirt + thermos + **wig pops off on error**: *“…Freeze, catch my wig”*).
-- **Explore**: [Try Dev Evolution live →](https://yuzhiqiang1993.github.io/antigravity-themes/#yuzhiqiang1993/dev-evolution) · [View source](themes/yuzhiqiang1993/dev-evolution) · [Composer Sprite Spec](docs/COMPOSER_PET_SPEC.en.md)
-
-<details>
-<summary>See real Antigravity App recordings (Octo’s on Break · Live states &amp; 1:1 subagent squad)</summary>
-<br/>
-<table>
-  <tr>
-    <td width="50%" align="center">
-      <img src="docs/media/pet-states.webp" width="100%" alt="Pixel octopus reacting live to thinking, tools, and streaming"/><br/>
-      <sub><b>Reacts live to every coding turn</b> — thinking, idea spark, tool calls, and turbo streaming</sub>
-    </td>
-    <td width="50%" align="center">
-      <img src="docs/media/pet-subagent.webp" width="100%" alt="Mini pixel octopus squad following active subagents"/><br/>
-      <sub><b>1:1 subagent squad</b> — spawns mini companions whenever subagents launch (zero JS, pure JSON + sprite)</sub>
-    </td>
-  </tr>
-</table>
 </details>
 
 ## Theme gallery

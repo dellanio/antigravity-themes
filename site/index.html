@@ -212,39 +212,112 @@
       padding: 0 24px;
     }
 
-    /* Compact architectural hero */
+    /* Flagship Hero starring Dev Evolution */
     .hero {
-      padding: 36px 0 30px;
-      text-align: center;
+      padding: 28px 0 36px;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 0.94fr) minmax(0, 1.24fr);
+      gap: 36px;
+      align-items: center;
+    }
+
+    .hero-left {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      text-align: left;
+      min-width: 0;
+    }
+
+    .hero-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: var(--text-sm);
+      font-weight: 600;
+      color: var(--ui-accent);
+      background: color-mix(in srgb, var(--ui-accent) 11%, transparent);
+      border: 1px solid color-mix(in srgb, var(--ui-accent) 28%, transparent);
+      margin-bottom: 14px;
+    }
+
+    .hero-eyebrow i {
+      width: 7px;
+      height: 7px;
+      border-radius: 999px;
+      background: var(--ui-accent);
+      display: inline-block;
     }
 
     .hero h1 {
-      margin: 0 auto;
-      max-width: 18ch;
-      font-size: clamp(2.15rem, 4.2vw, 3.45rem);
-      font-weight: 750;
-      line-height: 1.07;
+      margin: 0;
+      font-size: clamp(2rem, 3.35vw, 2.95rem);
+      font-weight: 800;
+      line-height: 1.12;
       letter-spacing: -0.035em;
     }
 
+    .hero-accent {
+      display: block;
+      margin-top: 6px;
+      color: var(--ui-accent);
+      font-size: clamp(1.35rem, 2.25vw, 1.95rem);
+      font-weight: 700;
+      letter-spacing: -0.025em;
+    }
+
     .hero-copy {
-      margin: 14px auto 0;
-      max-width: 56ch;
+      margin: 14px 0 0;
+      max-width: 52ch;
       font-size: var(--text-base);
       color: var(--ui-muted);
+      line-height: 1.62;
+    }
+
+    .hero-pills {
+      margin-top: 16px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .hero-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 5px 11px;
+      border-radius: 8px;
+      font-size: var(--text-sm);
+      font-weight: 550;
+      background: var(--ui-surface);
+      border: 1px solid var(--ui-border);
+      color: var(--ui-text);
     }
 
     .hero-actions {
       margin-top: 22px;
       display: flex;
       align-items: center;
-      justify-content: center;
-      gap: 18px;
+      gap: 12px;
       flex-wrap: wrap;
     }
 
+    .hero-sublinks {
+      margin-top: 14px;
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+      font-size: var(--text-sm);
+    }
+
     .text-link {
-      font-size: var(--text-base);
+      font-size: var(--text-sm);
       font-weight: 550;
       color: var(--ui-accent);
       text-decoration: none;
@@ -252,6 +325,373 @@
     }
 
     .text-link:hover { text-decoration: underline; text-underline-offset: 4px; }
+
+    /* Interactive Dev Evolution Flagship Stage */
+    .flagship-card {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      min-width: 0;
+    }
+
+    .flagship-win {
+      border-radius: 15px;
+      overflow: hidden;
+      border: 1px solid var(--ui-border-strong);
+      box-shadow: var(--ui-shadow);
+      background: #ffffff;
+      color: #1a1d24;
+      display: flex;
+      flex-direction: column;
+      transition: border-color 180ms var(--ease-out), box-shadow 180ms var(--ease-out);
+    }
+
+    html[data-mode="dark"] .flagship-win {
+      background: #16181d;
+      color: #dce1e8;
+    }
+
+    .flagship-win.is-error {
+      border-color: #f87171;
+      box-shadow: 0 24px 60px rgba(248, 113, 113, 0.24), 0 0 0 1px rgba(248, 113, 113, 0.4);
+    }
+
+    .flagship-bar {
+      height: 36px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 0 12px;
+      font-size: 12px;
+      font-weight: 600;
+      background: #f2f4f8;
+      border-bottom: 1px solid #dfe1e5;
+      color: #475569;
+    }
+
+    html[data-mode="dark"] .flagship-bar {
+      background: #101216;
+      border-bottom-color: #2b303c;
+      color: #94a3b8;
+    }
+
+    .flagship-bar > span {
+      min-width: 0;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    .flagship-scene-tabs {
+      display: inline-flex;
+      gap: 2px;
+      padding: 2px;
+      border-radius: 7px;
+      background: rgba(15, 23, 42, 0.07);
+      flex-shrink: 0;
+    }
+
+    html[data-mode="dark"] .flagship-scene-tabs {
+      background: rgba(255, 255, 255, 0.08);
+    }
+
+    .flagship-scene-tabs button {
+      border: 0;
+      background: transparent;
+      padding: 3px 9px;
+      border-radius: 5px;
+      font-size: 11.5px;
+      font-weight: 600;
+      color: inherit;
+      opacity: 0.72;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+
+    .flagship-scene-tabs button[aria-pressed="true"] {
+      opacity: 1;
+      background: #2e6be6;
+      color: #ffffff;
+    }
+
+    html[data-mode="dark"] .flagship-scene-tabs button[aria-pressed="true"] {
+      background: #5fb8a8;
+      color: #0d1c1a;
+    }
+
+    .flagship-stage {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      min-height: 332px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      align-items: center;
+      padding: 14px 18px 14px;
+    }
+
+    .flagship-wp {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center top;
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .flagship-wp.home-fade {
+      -webkit-mask-image: linear-gradient(to bottom, #000 0%, #000 58%, rgba(0,0,0,0.45) 78%, transparent 96%);
+      mask-image: linear-gradient(to bottom, #000 0%, #000 58%, rgba(0,0,0,0.45) 78%, transparent 96%);
+    }
+
+    .flagship-wp.chat-fit {
+      object-position: center bottom;
+    }
+
+    .flagship-chat-snippet {
+      position: relative;
+      z-index: 2;
+      width: min(370px, 66%);
+      margin: 22px 0 auto;
+      border-radius: 10px;
+      padding: 10px 12px;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      line-height: 1.55;
+      background: rgba(255, 255, 255, 0.92);
+      border: 1px solid #d3d5db;
+      color: #1a1d24;
+      box-shadow: 0 8px 24px rgba(15, 23, 42, 0.08);
+      text-align: left;
+    }
+
+    html[data-mode="dark"] .flagship-chat-snippet {
+      background: rgba(29, 32, 39, 0.92);
+      border-color: #3c4352;
+      color: #dce1e8;
+      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.42);
+    }
+
+    .flagship-composer-area {
+      position: relative;
+      z-index: 3;
+      width: min(460px, 100%);
+      padding-top: 66px;
+    }
+
+    .flagship-sprite-rail {
+      position: absolute;
+      left: 6px;
+      right: 6px;
+      bottom: 50px;
+      height: 82px;
+      pointer-events: none;
+      display: flex;
+      align-items: flex-end;
+      justify-content: center;
+      gap: 14px;
+    }
+
+    .flagship-actor {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      transition: transform 180ms var(--ease-out);
+    }
+
+    .flagship-actor.shake {
+      animation: flagShake 360ms ease;
+    }
+
+    @keyframes flagShake {
+      0%, 100% { transform: translateX(0); }
+      20% { transform: translateX(-6px) translateY(-5px); }
+      40% { transform: translateX(6px) translateY(-2px); }
+      60% { transform: translateX(-4px); }
+      80% { transform: translateX(3px); }
+    }
+
+    .flagship-bubble {
+      margin-bottom: 3px;
+      padding: 3px 10px;
+      border-radius: 999px;
+      font-size: 11.5px;
+      font-weight: 700;
+      white-space: nowrap;
+      background: #ffffff;
+      color: #1a1d24;
+      border: 1.5px solid #2e6be6;
+      box-shadow: 0 4px 14px rgba(15, 23, 42, 0.14);
+    }
+
+    html[data-mode="dark"] .flagship-bubble {
+      background: #1d2027;
+      color: #dce1e8;
+      border-color: #5fb8a8;
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.42);
+    }
+
+    .flagship-bubble.is-err {
+      background: #fef2f2;
+      color: #b91c1c;
+      border-color: #ef4444;
+    }
+
+    html[data-mode="dark"] .flagship-bubble.is-err {
+      background: #3b1316;
+      color: #fecaca;
+      border-color: #f87171;
+    }
+
+    .flagship-bubble.is-sub {
+      font-size: 10px;
+      padding: 2px 7px;
+      border-color: #60a5fa;
+      opacity: 0.92;
+    }
+
+    .flagship-sprite-clip {
+      width: 58px;
+      height: 58px;
+      overflow: hidden;
+      position: relative;
+      flex-shrink: 0;
+    }
+
+    .flagship-sprite-clip.is-sub {
+      width: 40px;
+      height: 40px;
+    }
+
+    .flagship-sprite-img {
+      display: block;
+      max-width: none;
+    }
+
+    .flagship-sprite-img.anim {
+      animation: petSteps 0.95s steps(8, end) infinite;
+    }
+
+    .flagship-prompt {
+      border-radius: 12px;
+      padding: 9px 12px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      font-size: 12px;
+      background: rgba(255, 255, 255, 0.96);
+      border: 1.5px solid #d3d5db;
+      color: #64748b;
+      box-shadow: 0 8px 24px rgba(15, 23, 42, 0.10);
+    }
+
+    html[data-mode="dark"] .flagship-prompt {
+      background: rgba(24, 28, 35, 0.96);
+      border-color: #434b5c;
+      color: #8b95a5;
+      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.46);
+    }
+
+    .flagship-prompt-meta {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 600;
+      color: #2e6be6;
+    }
+
+    html[data-mode="dark"] .flagship-prompt-meta {
+      color: #7ad1c1;
+    }
+
+    .flagship-controls {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+      padding: 8px 10px;
+      border-radius: 12px;
+      background: var(--ui-surface);
+      border: 1px solid var(--ui-border);
+    }
+
+    .stage-pills {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    .stage-pill {
+      border: 1px solid var(--ui-border);
+      background: var(--ui-surface-2);
+      color: var(--ui-muted);
+      padding: 5px 10px;
+      border-radius: 8px;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background-color 150ms var(--ease-out), color 150ms var(--ease-out), border-color 150ms var(--ease-out);
+    }
+
+    .stage-pill:hover { color: var(--ui-text); border-color: var(--ui-border-strong); }
+
+    .stage-pill[aria-pressed="true"] {
+      background: color-mix(in srgb, var(--ui-accent) 16%, transparent);
+      border-color: var(--ui-accent);
+      color: var(--ui-accent);
+    }
+
+    .stage-pill.is-err-btn[aria-pressed="true"] {
+      background: rgba(239, 68, 68, 0.16);
+      border-color: #ef4444;
+      color: #ef4444;
+    }
+
+    .ctx-badge {
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      font-weight: 650;
+      color: var(--ui-muted);
+      white-space: nowrap;
+    }
+
+    /* Modal multi-stage switcher */
+    .modal-stage-bar {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 2px;
+      border-radius: 8px;
+      background: var(--ui-surface-2);
+      border: 1px solid var(--ui-border);
+    }
+
+    .modal-stage-bar button {
+      border: 0;
+      background: transparent;
+      padding: 4px 8px;
+      border-radius: 6px;
+      font-size: 12px;
+      font-weight: 550;
+      color: var(--ui-muted);
+      cursor: pointer;
+    }
+
+    .modal-stage-bar button[aria-pressed="true"] {
+      background: var(--ui-surface);
+      color: var(--ui-text);
+      box-shadow: 0 1px 2px rgba(0, 0, 0, 0.08);
+    }
 
     /* Catalog toolbar */
     .catalog-section {
@@ -1236,6 +1676,8 @@
     }
 
     @media (max-width: 1024px) {
+      .hero-grid { grid-template-columns: minmax(0, 1fr); gap: 24px; }
+      .hero-left { align-items: flex-start; }
       .gallery-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
       .nav-links { display: none; }
     }
@@ -1246,9 +1688,12 @@
       .top-controls { gap: 6px; }
       .top-controls .seg button { padding: 4px 8px; }
       .container { padding: 0 14px; }
-      .hero { padding: 22px 0 20px; }
-      .hero h1 { font-size: clamp(1.7rem, 6.8vw, 2.2rem); max-width: 100%; }
-      .hero-actions { gap: 12px; }
+      .hero { padding: 18px 0 24px; }
+      .hero h1 { font-size: clamp(1.65rem, 6.8vw, 2.15rem); }
+      .hero-actions { gap: 10px; }
+      .flagship-stage { min-height: 270px; padding: 10px 10px 12px; }
+      .flagship-chat-snippet { width: 82%; font-size: 10px; }
+      .flagship-controls { padding: 8px; }
       .gallery-grid { grid-template-columns: minmax(0, 1fr); gap: 20px; }
       .search-box { max-width: none; width: 100%; flex-basis: 100%; }
       .toolbar-left { flex-basis: 100%; }
@@ -1301,11 +1746,62 @@
   <main id="top">
     <section class="hero">
       <div class="container">
-        <h1 id="heroTitle">Themes built for Antigravity</h1>
-        <p class="hero-copy" id="heroCopy">Loading community themes...</p>
-        <div class="hero-actions">
-          <button type="button" class="btn btn-primary btn-lg" id="btnHeroInstall">Copy AI install prompt</button>
-          <a class="text-link" href="#contribute" id="linkHeroContribute">Submit your theme via PR →</a>
+        <div class="hero-grid">
+          <div class="hero-left">
+            <div class="hero-eyebrow"><i></i><span id="heroEyebrow">Flagship Theme · Dev Evolution v1.0.8</span></div>
+            <h1>
+              <span id="heroTitle">PM on your left. QA on your right.</span>
+              <span class="hero-accent" id="heroSubTitle">Themes that bring Antigravity to life.</span>
+            </h1>
+            <p class="hero-copy" id="heroCopy">Loading community themes...</p>
+            <div class="hero-pills" id="heroPills">
+              <span class="hero-pill" id="pillDesk">3-Way Animated Desk</span>
+              <span class="hero-pill" id="pillEvo">3-Stage Hairline Evolution</span>
+              <span class="hero-pill" id="pillSprite">Zero-JS Interactive Sprites</span>
+            </div>
+            <div class="hero-actions">
+              <button type="button" class="btn btn-primary btn-lg" id="btnHeroInstall">Install Dev Evolution via AI</button>
+              <button type="button" class="btn btn-lg" id="btnHeroPreview">Full Live Preview</button>
+            </div>
+            <div class="hero-sublinks">
+              <a class="text-link" href="#catalog" id="linkHeroBrowse">Browse all themes ↓</a>
+              <a class="text-link" href="#contribute" id="linkHeroContribute">Submit your theme via PR →</a>
+            </div>
+          </div>
+
+          <div class="flagship-card">
+            <div class="flagship-win" id="flagshipWin">
+              <div class="flagship-bar">
+                <div class="traffic" aria-hidden="true"><span></span><span></span><span></span></div>
+                <span id="flagshipTitle">Antigravity · Dev Evolution</span>
+                <div class="flagship-scene-tabs" role="group" aria-label="Spotlight scene">
+                  <button type="button" id="flagTabHome" aria-pressed="true">Home</button>
+                  <button type="button" id="flagTabChat" aria-pressed="false">Chat</button>
+                </div>
+              </div>
+              <div class="flagship-stage" id="flagshipStage">
+                <img class="flagship-wp home-fade" id="flagshipWp" src="./themes/yuzhiqiang1993/dev-evolution/assets/home-dark.svg" alt="Dev Evolution live desk"/>
+                <pre class="flagship-chat-snippet" id="flagshipChatCode" hidden></pre>
+                <div class="flagship-composer-area">
+                  <div class="flagship-sprite-rail" id="flagshipSpriteRail"></div>
+                  <div class="flagship-prompt">
+                    <span id="flagshipHint">Ask anything, @ to mention…</span>
+                    <span class="flagship-prompt-meta" id="flagshipHudMeta">148 t/s · Context 15%</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="flagship-controls">
+              <div class="stage-pills" role="group" aria-label="Dev Evolution growth stages">
+                <button type="button" class="stage-pill" data-flag-stage="junior" aria-pressed="true" id="btnStageJr">Lv.1 Junior</button>
+                <button type="button" class="stage-pill" data-flag-stage="mid" aria-pressed="false" id="btnStageMid">Lv.2 Mid + Squad</button>
+                <button type="button" class="stage-pill" data-flag-stage="senior" aria-pressed="false" id="btnStageSr">Lv.3 Veteran</button>
+                <button type="button" class="stage-pill is-err-btn" data-flag-stage="error" aria-pressed="false" id="btnStageErr">Wig-Pop Gag</button>
+              </div>
+              <span class="ctx-badge" id="flagshipCtxBadge">Context 15%</span>
+            </div>
+          </div>
         </div>
       </div>
     </section>
@@ -1402,6 +1898,8 @@
           <button type="button" class="btn" id="btnNextTheme">Next →</button>
         </div>
         <div class="modal-nav">
+          <div class="modal-stage-bar" id="modalLocaleBar" hidden role="group" aria-label="Theme language"></div>
+          <div class="modal-stage-bar" id="modalStageBar" hidden role="group" aria-label="Sprite stage"></div>
           <div class="seg" role="group" aria-label="Preview mode">
             <button type="button" id="modalLight" aria-pressed="false">Light</button>
             <button type="button" id="modalDark" aria-pressed="true">Dark</button>
@@ -1513,10 +2011,27 @@
         navContribute: 'Contribute',
         light: 'Light',
         dark: 'Dark',
-        heroTitle: 'Themes built for Antigravity',
-        heroCopy: (n, c) => `${n} dual-mode themes from ${c} creators, with animated wallpapers, WCAG AA palettes, and optional interactive sprites. Click any card for a live preview.`,
-        heroInstall: 'Copy AI install prompt',
+        heroEyebrow: 'Flagship Theme · Dev Evolution v1.0.9',
+        heroTitle: 'PM on your left. QA on your right.',
+        heroSubTitle: 'Themes that bring Antigravity to life.',
+        heroCopy: (n, c) => `From rookie to veteran: gain skills, lose hair. ${n} dual-mode themes from ${c} creators — animated SVG desks, WCAG AA syntax, and zero-JS interactive sprites.`,
+        pillDesk: '3-Way Animated Desk',
+        pillEvo: '3-Stage Hairline Evolution',
+        pillSprite: 'Zero-JS Composer Sprites',
+        heroInstall: 'Copy AI install prompt (Dev Evolution)',
+        heroPreview: 'Full live preview',
+        heroBrowse: (n) => `Browse all ${n} themes ↓`,
         heroContribute: 'Submit via PR →',
+        flagTitle: 'Antigravity · Dev Evolution',
+        flagHome: 'Home Desk',
+        flagChat: 'Chat View',
+        flagHint: 'Ask anything, @ to mention…',
+        btnStageJr: 'Lv.1 Junior',
+        btnStageMid: 'Lv.2 Mid + Squad',
+        btnStageSr: 'Lv.3 Veteran',
+        btnStageErr: 'Wig-Pop Gag',
+        modalStageBase: 'Lv.1',
+        modalStageErr: 'Error',
         search: 'Search themes, tags, or authors...',
         scopeAll: 'All',
         scopeCommunity: 'Community',
@@ -1578,10 +2093,27 @@
         navContribute: '投稿',
         light: '浅色',
         dark: '暗色',
-        heroTitle: '给 Antigravity 换一套好屏',
-        heroCopy: (n, c) => `已收录 ${c} 位创作者的 ${n} 套日夜双模式主题，自带动态壁纸、WCAG AA 高可读配色与可选互动精灵，点击任意卡片即可实时预览。`,
-        heroInstall: '复制 AI 安装指令',
+        heroEyebrow: '旗舰招牌主题 · 码农进化论 v1.0.9',
+        heroTitle: '左边改需求，右边提 Bug',
+        heroSubTitle: '给 Antigravity 换一套会演戏的主题',
+        heroCopy: (n, c) => `从初出茅庐到独当一面，技术越来越强，头发越来越少。已收录 ${c} 位创作者的 ${n} 套日夜双模式主题，零 JS 互动精灵搭配 Studio 即开即演。`,
+        pillDesk: '日夜双工位三人互怼',
+        pillEvo: '三阶发量进化 · 1:1 子代理',
+        pillSprite: '零 JS 互动精灵 · WCAG AA',
+        heroInstall: '复制 AI 安装「码农进化论」指令',
+        heroPreview: '全屏实时预览',
+        heroBrowse: (n) => `逛逛全部 ${n} 套主题 ↓`,
         heroContribute: '用 AI 提 PR 投稿 →',
+        flagTitle: 'Antigravity · 码农进化论',
+        flagHome: 'Home 工位',
+        flagChat: 'Chat 围观',
+        flagHint: '随时提问，@ 可提及，/ 可执行操作…',
+        btnStageJr: 'Lv.1 新人',
+        btnStageMid: 'Lv.2 骨干 + 子代理',
+        btnStageSr: 'Lv.3 老炮',
+        btnStageErr: '报错弹假发',
+        modalStageBase: '初阶',
+        modalStageErr: '报错',
         search: '搜索主题名、标签或作者…',
         scopeAll: '全部',
         scopeCommunity: '社区作品',
@@ -1652,8 +2184,72 @@
       page: 1,
       activeUid: '',
       scene: 'home',
+      modalStage: 'base',
+      modalLocale: '',
+      flagScene: 'home',
+      flagStage: 'junior',
       packCache: new Map(),
     };
+
+    const LOCALE_LABELS = {
+      en: 'EN',
+      'zh-CN': '简中',
+      'zh-TW': '繁中',
+      ja: '日本語',
+      ko: '한국어',
+      fr: 'FR',
+      de: 'DE',
+      es: 'ES',
+      'pt-BR': 'PT',
+      ru: 'RU',
+    };
+
+    function localeFallbackChain(rawLocale) {
+      const loc = String(rawLocale || '').trim();
+      if (loc === 'zh-TW') return ['zh-TW', 'zh-CN', 'en'];
+      if (loc === 'zh-CN' || loc === 'zh') return ['zh-CN', 'en'];
+      if (loc && loc !== 'en') return [loc, 'en'];
+      return ['en'];
+    }
+
+    function resolveLocalizedWallpaper(i18n, variantId, mode, slot, fallbackSrc, targetLocale) {
+      if (i18n && typeof i18n === 'object') {
+        for (const loc of localeFallbackChain(targetLocale)) {
+          const wps = i18n[loc]?.wallpapers;
+          if (!wps || typeof wps !== 'object') continue;
+          const hit = (variantId && wps[variantId]?.[slot]) || wps[mode]?.[slot] || wps['*']?.[slot];
+          if (hit) return String(hit);
+        }
+      }
+      return fallbackSrc || '';
+    }
+
+    function resolveLocalizedCaption(pet, stageObj, key, targetLocale) {
+      for (const loc of localeFallbackChain(targetLocale)) {
+        const stVal = stageObj?.captions?.[loc]?.[key];
+        if (stVal) return stVal;
+        const baseVal = pet?.captions?.[loc]?.[key];
+        if (baseVal) return baseVal;
+      }
+      return '';
+    }
+
+    function collectThemeLocales(theme, manifest) {
+      const set = new Set();
+      const addKeys = (obj) => {
+        if (!obj || typeof obj !== 'object') return;
+        for (const k of Object.keys(obj)) {
+          if (LOCALE_LABELS[k]) set.add(k);
+        }
+      };
+      addKeys(theme?.i18n);
+      addKeys(manifest?.i18n);
+      addKeys(manifest?.composerPet?.captions);
+      if (Array.isArray(manifest?.composerPet?.stages)) {
+        for (const st of manifest.composerPet.stages) addKeys(st?.captions);
+      }
+      return Object.keys(LOCALE_LABELS).filter((k) => set.has(k));
+    }
 
     const $ = (id) => document.getElementById(id);
 
@@ -1763,9 +2359,10 @@
           return na.localeCompare(nb, state.lang === 'zh' ? 'zh-CN' : 'en');
         });
       } else {
-        // Featured: showcase flagship + fresh arrivals + community creations near top, then hot themes
+        // Featured: prioritize Dev Evolution flagship, Studio mascot, fresh community arrivals, then hot themes
         list = [...list].sort((a, b) => {
           const rankTier = (th) => {
+            if (th.slug === 'dev-evolution') return 4;
             if (th.slug === 'antigravity-studio') return 3;
             if (!isOfficialTheme(th) && isFreshNew(th)) return 2;
             if (!isOfficialTheme(th) || isFreshNew(th)) return 1;
@@ -1800,10 +2397,26 @@
       $('btnEn').setAttribute('aria-pressed', String(state.lang === 'en'));
       $('btnZh').setAttribute('aria-pressed', String(state.lang === 'zh'));
 
+      $('heroEyebrow').textContent = t.heroEyebrow;
       $('heroTitle').textContent = t.heroTitle;
+      $('heroSubTitle').textContent = t.heroSubTitle;
       $('heroCopy').textContent = t.heroCopy(state.themes.length, Math.max(1, state.contributors.length));
+      $('pillDesk').textContent = t.pillDesk;
+      $('pillEvo').textContent = t.pillEvo;
+      $('pillSprite').textContent = t.pillSprite;
       $('btnHeroInstall').textContent = t.heroInstall;
+      $('btnHeroPreview').textContent = t.heroPreview;
+      $('linkHeroBrowse').textContent = t.heroBrowse(state.themes.length || 18);
       $('linkHeroContribute').textContent = t.heroContribute;
+      $('flagshipTitle').textContent = t.flagTitle;
+      $('flagTabHome').textContent = t.flagHome;
+      $('flagTabChat').textContent = t.flagChat;
+      $('flagshipHint').textContent = t.flagHint;
+      $('btnStageJr').textContent = t.btnStageJr;
+      $('btnStageMid').textContent = t.btnStageMid;
+      $('btnStageSr').textContent = t.btnStageSr;
+      $('btnStageErr').textContent = t.btnStageErr;
+      renderFlagshipSpotlight();
 
       $('searchInput').placeholder = t.search;
       $('scopeAll').textContent = t.scopeAll;
@@ -1877,14 +2490,18 @@
     }
 
     function pickCardCover(th) {
+      const targetLocale = state.lang === 'zh' ? 'zh-CN' : 'en';
+      const srcPrefix = String(th.source_path || '').replace(/\/+$/, '');
+      const locWp = resolveLocalizedWallpaper(th.i18n, '', state.mode, 'home', '', targetLocale);
+      const locSrc = locWp && srcPrefix ? `${srcPrefix}/${locWp.replace(/^\.?\//, '')}` : '';
       if (state.mode === 'dark') {
         return {
-          src: th.cover_dark_path || th.cover_path || '',
+          src: locSrc || th.cover_dark_path || th.cover_path || '',
           bg: th.cover_dark_background || th.cover_background || '#101622',
         };
       }
       return {
-        src: th.cover_light_path || th.cover_path || '',
+        src: locSrc || th.cover_light_path || th.cover_path || '',
         bg: th.cover_light_background || th.cover_background || '#f6f7f9',
       };
     }
@@ -2062,6 +2679,114 @@
       ].join('\n');
     }
 
+    function renderFlagshipSpotlight() {
+      const mode = state.mode;
+      const isDark = mode === 'dark';
+      const isZh = state.lang === 'zh';
+      const scene = state.flagScene;
+      const st = state.flagStage;
+
+      $('flagTabHome').setAttribute('aria-pressed', String(scene === 'home'));
+      $('flagTabChat').setAttribute('aria-pressed', String(scene === 'chat'));
+      document.querySelectorAll('[data-flag-stage]').forEach((b) => {
+        b.setAttribute('aria-pressed', String(b.dataset.flagStage === st));
+      });
+
+      const base = './themes/yuzhiqiang1993/dev-evolution/assets/';
+      const wpSuffix = isZh ? '.svg' : '.en.svg';
+      const wpEl = $('flagshipWp');
+      const codeEl = $('flagshipChatCode');
+      if (scene === 'home') {
+        wpEl.src = `${base}home-${mode}${wpSuffix}`;
+        wpEl.className = 'flagship-wp home-fade';
+        codeEl.hidden = true;
+      } else {
+        wpEl.src = `${base}chat-${mode}${wpSuffix}`;
+        wpEl.className = 'flagship-wp chat-fit';
+        codeEl.hidden = false;
+        const kw = isDark ? '#db8f86' : '#0033b3';
+        const fn = isDark ? '#82b8e8' : '#00627a';
+        const str = isDark ? '#8cc796' : '#067d17';
+        const cmt = isDark ? '#8b95a5' : '#6b7280';
+        codeEl.innerHTML = isZh
+          ? `<span style="color:${kw}">async function</span> <span style="color:${fn}">shipBeforeOffWork</span>() {\n  <span style="color:${kw}">return</span> <span style="color:${str}">"本地好好的，先清缓存"</span>;\n  <span style="color:${cmt}">// PM &amp; QA 正在左右两侧实时围观</span>\n}`
+          : `<span style="color:${kw}">async function</span> <span style="color:${fn}">shipBeforeOffWork</span>() {\n  <span style="color:${kw}">return</span> <span style="color:${str}">"Works on my machine"</span>;\n  <span style="color:${cmt}">// PM &amp; QA heckling live on both sides</span>\n}`;
+      }
+
+      const suffix = isDark ? '-dark.png' : '.png';
+      const stagesCfg = {
+        junior: {
+          sprite: `${base}coder-junior${suffix}`,
+          row: 1, col: 0, anim: true, sub: false, err: false,
+          pct: '15%',
+          meta: isZh ? '148 t/s · 上下文 15%' : '148 t/s · Context 15%',
+          ctxBadge: isZh ? '发量 100% · 上下文 15%' : 'Hair 100% · 15%',
+          bubble: isZh ? '感觉自己无敌了 · 148 t/s' : 'Unstoppable · 148 t/s',
+        },
+        mid: {
+          sprite: `${base}coder-mid${suffix}`,
+          row: 2, col: 0, anim: true, sub: true, err: false,
+          pct: '55%',
+          meta: isZh ? '2 个子代理并行 · 55%' : '2 Subagents · 55%',
+          ctxBadge: isZh ? '三根毛 · 上下文 55%' : '3 Strands · 55%',
+          bubble: isZh ? '还得靠我兜底' : 'Carrying again',
+        },
+        senior: {
+          sprite: `${base}coder-senior${suffix}`,
+          row: 1, col: 0, anim: true, sub: false, err: false,
+          pct: '85%',
+          meta: isZh ? '160 t/s · 上下文 85%' : '160 t/s · Context 85%',
+          ctxBadge: isZh ? '发量 1% · 老炮上线' : 'Hair 1% · Veteran',
+          bubble: isZh ? '这就叫专业 · 160 t/s' : 'Pure pro work · 160 t/s',
+        },
+        error: {
+          sprite: `${base}coder-senior${suffix}`,
+          row: 3, col: 1, anim: false, sub: false, err: true,
+          pct: '88%',
+          meta: isZh ? 'HTTP 500 · 假发彩蛋！' : 'HTTP 500 · Wig Pop!',
+          ctxBadge: isZh ? '🚨 报错触发假发弹飞' : '🚨 Wig Popped Off!',
+          bubble: isZh ? '……别动，我扶下假发' : '…Freeze, catch my wig',
+        },
+      };
+      const cfg = stagesCfg[st] || stagesCfg.junior;
+      $('flagshipWin').classList.toggle('is-error', cfg.err);
+      $('flagshipHudMeta').textContent = cfg.meta;
+      $('flagshipCtxBadge').textContent = cfg.ctxBadge;
+
+      const size = 58;
+      const sheetW = size * 8;
+      const sheetH = size * 5;
+      const ml = cfg.anim ? 0 : -(cfg.col * size);
+      const mt = -(cfg.row * size);
+
+      let html = `
+        <div class="flagship-actor${cfg.err ? ' shake' : ''}">
+          <span class="flagship-bubble${cfg.err ? ' is-err' : ''}">${escapeHtml(cfg.bubble)}</span>
+          <div class="flagship-sprite-clip">
+            <img class="flagship-sprite-img${cfg.anim ? ' anim' : ''}" src="${cfg.sprite}" alt="Dev Evolution Sprite"
+                 style="width:${sheetW}px;height:${sheetH}px;margin-left:${ml}px;margin-top:${mt}px"/>
+          </div>
+        </div>
+      `;
+      if (cfg.sub) {
+        const subSz = 40;
+        const subLabels = isZh ? ['子代理 #1', '子代理 #2'] : ['Subagent #1', 'Subagent #2'];
+        const subSprites = [`${base}coder-mid${suffix}`, `${base}coder-junior${suffix}`];
+        for (let i = 0; i < 2; i++) {
+          html += `
+            <div class="flagship-actor">
+              <span class="flagship-bubble is-sub">${subLabels[i]}</span>
+              <div class="flagship-sprite-clip is-sub">
+                <img class="flagship-sprite-img anim" src="${subSprites[i]}" alt="${subLabels[i]}"
+                     style="width:${subSz * 8}px;height:${subSz * 5}px;margin-top:${-(2 * subSz)}px;animation-delay:${-0.25 * (i + 1)}s"/>
+              </div>
+            </div>
+          `;
+        }
+      }
+      $('flagshipSpriteRail').innerHTML = html;
+    }
+
     function renderPet(stageEl, theme, manifest, mode) {
       const pet = manifest?.composerPet;
       if (!pet || typeof pet !== 'object') {
@@ -2069,47 +2794,64 @@
         stageEl.innerHTML = '';
         return;
       }
+      const stages = Array.isArray(pet.stages) ? pet.stages : [];
+      const activeStageKey = state.modalStage || 'base';
+      const isErrMode = activeStageKey === 'error';
+      const targetStageObj = isErrMode
+        ? (stages[stages.length - 1] || null)
+        : stages.find((s) => s.id === activeStageKey) || null;
+      const srcObj = targetStageObj || pet;
       const spriteRel = mode === 'light'
-        ? (pet.spriteLight || pet.sprite)
-        : (pet.spriteDark || pet.sprite);
+        ? (srcObj.spriteLight || srcObj.sprite || pet.spriteLight || pet.sprite)
+        : (srcObj.spriteDark || srcObj.sprite || pet.spriteDark || pet.sprite);
       if (!spriteRel) {
         stageEl.hidden = true;
         stageEl.innerHTML = '';
         return;
       }
-      const layout = String(pet.sheetLayout || '').toLowerCase();
-      const isDual = !pet.spriteLight && !pet.spriteDark && (layout === 'dual-8x8' || layout === 'dual-10x8');
+      const layout = String(srcObj.sheetLayout || pet.sheetLayout || '').toLowerCase();
+      const isDual = !srcObj.spriteLight && !srcObj.spriteDark && !pet.spriteLight && !pet.spriteDark && (layout === 'dual-8x8' || layout === 'dual-10x8');
       const rowsPerMode = (layout === 'single-5x8' || layout === 'dual-10x8') ? 5 : 4;
-      const size = Number(pet.displaySize) || 44;
+      const size = Number(srcObj.displaySize || pet.displaySize) || 44;
       const cols = 8;
       const rows = isDual ? rowsPerMode * 2 : rowsPerMode;
-      const rowIndex = isDual && mode === 'dark' ? rowsPerMode + 1 : 1;
+      const targetRow = isErrMode ? 3 : 1;
+      const rowIndex = isDual && mode === 'dark' ? rowsPerMode + targetRow : targetRow;
       const sheetW = size * cols;
       const sheetH = size * rows;
       const offsetY = -(rowIndex * size);
+      const offsetX = isErrMode ? -size : 0;
       const pal = pet.palette?.[mode] || (mode === 'dark'
         ? { paper: '#102944', ink: '#acf4ff' }
         : { paper: '#f4faff', ink: '#1259a4' });
-      const capDict = pet.captions?.[state.lang === 'zh' ? 'zh-CN' : 'en'] || {};
-      const caption = (capDict.replyTurbo || (state.lang === 'zh' ? '飙速输出 · {tps}' : 'Turbo · {tps}')).replace('{tps}', '128 t/s');
+      const langKey = state.modalLocale || (state.lang === 'zh' ? 'zh-CN' : 'en');
+      const caption = isErrMode
+        ? (resolveLocalizedCaption(pet, targetStageObj, 'errGeneric', langKey) || (langKey.startsWith('zh') ? '出错了' : 'Request failed'))
+        : (
+            resolveLocalizedCaption(pet, targetStageObj, 'replyTurbo', langKey) ||
+            resolveLocalizedCaption(pet, targetStageObj, 'stageUp', langKey) ||
+            (langKey.startsWith('zh') ? '飙速输出 · {tps}' : 'Turbo · {tps}')
+          ).replace('{tps}', '128 t/s');
       const src = `./${theme.source_path}/${String(spriteRel).replace(/^\.?\//, '')}`;
-      const pixelStyle = pet.rendering === 'auto' ? '' : 'image-rendering:pixelated;';
+      const pixelStyle = (srcObj.rendering || pet.rendering) === 'auto' ? '' : 'image-rendering:pixelated;';
       const flipCls = String(pet.facing || 'left').toLowerCase() === 'right' ? 'pet-sprite-flip face-right' : 'pet-sprite-flip';
+      const bubbleStyle = isErrMode
+        ? 'background:#3b1316;color:#fecaca;border-color:#f87171;'
+        : `background:${escapeHtml(pal.paper)};color:${escapeHtml(pal.ink)};`;
 
       stageEl.hidden = false;
       stageEl.innerHTML = `
-        <div class="pet-walker">
+        <div class="pet-walker" style="${isErrMode ? 'animation:none;left:36%;' : ''}">
           <div class="pet-sprite-box" style="width:${size}px;height:${size}px">
-            <div class="${flipCls}">
+            <div class="${flipCls}" style="${isErrMode ? 'animation:none;' : ''}">
               <img class="pet-sprite-sheet" src="${escapeHtml(src)}" alt="${escapeHtml(pet.name || theme.display_name)}"
-                   style="width:${sheetW}px;height:${sheetH}px;margin-top:${offsetY}px;${pixelStyle}"/>
+                   style="width:${sheetW}px;height:${sheetH}px;margin-left:${offsetX}px;margin-top:${offsetY}px;${isErrMode ? 'animation:none;' : ''}${pixelStyle}"/>
             </div>
           </div>
-          <span class="pet-bubble" style="background:${escapeHtml(pal.paper)};color:${escapeHtml(pal.ink)}">${escapeHtml(caption)}</span>
+          <span class="pet-bubble" style="${bubbleStyle}">${escapeHtml(caption)}</span>
         </div>
       `;
 
-      // Auto-detect 4x8 / 5x8 / 8x8 / 10x8 from actual sprite dimensions
       const img = stageEl.querySelector('.pet-sprite-sheet');
       img.addEventListener('load', () => {
         if (img.naturalWidth <= 0) return;
@@ -2117,10 +2859,10 @@
         if (frame <= 0) return;
         const totalRows = Math.round(img.naturalHeight / frame);
         if (![4, 5, 8, 10].includes(totalRows)) return;
-        const detectedDual = !pet.spriteLight && !pet.spriteDark && totalRows >= 8;
+        const detectedDual = !srcObj.spriteLight && !srcObj.spriteDark && !pet.spriteLight && !pet.spriteDark && totalRows >= 8;
         const rpm = detectedDual ? totalRows / 2 : totalRows;
         img.style.height = `${size * totalRows}px`;
-        img.style.marginTop = `${-(detectedDual && mode === 'dark' ? rpm + 1 : 1) * size}px`;
+        img.style.marginTop = `${-(detectedDual && mode === 'dark' ? rpm + targetRow : targetRow) * size}px`;
       }, { once: true });
     }
 
@@ -2197,6 +2939,38 @@
       const syn = doc?.syntax || {};
       const wp = doc?.wallpapers || {};
 
+      // 动态渲染主题自身支持的多语言切换（如多语种壁纸或 3+ 语种），默认跟随页面语言
+      const mergedI18n = { ...(theme.i18n || {}), ...(pack.manifest?.i18n || {}) };
+      const packLocales = collectThemeLocales(theme, pack.manifest);
+      const preferredLoc = state.lang === 'zh' ? 'zh-CN' : 'en';
+      if (!state.modalLocale || !packLocales.includes(state.modalLocale)) {
+        state.modalLocale = packLocales.includes(preferredLoc) ? preferredLoc : (packLocales[0] || preferredLoc);
+      }
+      const hasLocaleWallpapers = packLocales.some((loc) => Boolean(mergedI18n[loc]?.wallpapers));
+      const localeBar = $('modalLocaleBar');
+      if (packLocales.length > 1 && (hasLocaleWallpapers || packLocales.length > 2)) {
+        localeBar.hidden = false;
+        localeBar.innerHTML = packLocales
+          .map((loc) => `<button type="button" data-mloc="${escapeHtml(loc)}" aria-pressed="${state.modalLocale === loc}">${escapeHtml(LOCALE_LABELS[loc] || loc)}</button>`)
+          .join('');
+        localeBar.querySelectorAll('button').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            state.modalLocale = btn.dataset.mloc;
+            renderPreviewModal();
+          });
+        });
+      } else {
+        localeBar.hidden = true;
+        localeBar.innerHTML = '';
+      }
+
+      const activeLoc = state.modalLocale || preferredLoc;
+      const locTitle = localeFallbackChain(activeLoc).map((l) => mergedI18n[l]?.displayName).find(Boolean) || title;
+      const locDesc = localeFallbackChain(activeLoc).map((l) => mergedI18n[l]?.description).find(Boolean) || desc;
+      $('windowTitle').textContent = `Antigravity · ${locTitle} (${state.mode === 'light' ? t.light : t.dark})`;
+      $('detailTitle').textContent = locTitle;
+      $('detailDesc').textContent = locDesc;
+
       applyPreviewPalette(frame, seeds, state.mode);
 
       $('dotSuccess').style.background = seeds.success || '#22c55e';
@@ -2206,26 +2980,54 @@
       const wpLayer = $('wpLayer');
       const base = `./${theme.source_path}/`;
       const norm = (p) => String(p || '').replace(/^\.?\//, '');
+      const homeSrc = resolveLocalizedWallpaper(mergedI18n, doc?.id, state.mode, 'home', wp.home?.src, activeLoc);
+      const chatSrc = resolveLocalizedWallpaper(mergedI18n, doc?.id, state.mode, 'chat', wp.chat?.src, activeLoc);
+      const colSrc = resolveLocalizedWallpaper(mergedI18n, doc?.id, state.mode, 'chatColumn', wp.chatColumn?.src, activeLoc);
       if (state.scene === 'home') {
-        if (wp.home?.src) {
-          const px = wp.home.rendering === 'pixelated' ? ' wp-pixelated' : '';
-          wpLayer.innerHTML = `<img class="wp-home${px}" src="${escapeHtml(base + norm(wp.home.src))}" alt="" style="opacity:${Number(wp.home.opacity ?? 1)}"/>`;
+        if (homeSrc) {
+          const px = wp.home?.rendering === 'pixelated' ? ' wp-pixelated' : '';
+          wpLayer.innerHTML = `<img class="wp-home${px}" src="${escapeHtml(base + norm(homeSrc))}" alt="" style="opacity:${Number(wp.home?.opacity ?? 1)}"/>`;
         } else {
           wpLayer.innerHTML = '';
         }
       } else {
         let html = '';
-        if (wp.chat?.src) {
-          const px = wp.chat.rendering === 'pixelated' ? ' wp-pixelated' : '';
-          html += `<img class="wp-chat${px}" src="${escapeHtml(base + norm(wp.chat.src))}" alt="" style="opacity:${Number(wp.chat.opacity ?? 0.65)}"/>`;
+        if (chatSrc) {
+          const px = wp.chat?.rendering === 'pixelated' ? ' wp-pixelated' : '';
+          html += `<img class="wp-chat${px}" src="${escapeHtml(base + norm(chatSrc))}" alt="" style="opacity:${Number(wp.chat?.opacity ?? 0.65)}"/>`;
         }
-        if (wp.chatColumn?.src) {
-          html += `<img class="wp-column" src="${escapeHtml(base + norm(wp.chatColumn.src))}" alt="" style="opacity:${Number(wp.chatColumn.opacity ?? 0.92)}"/>`;
+        if (colSrc) {
+          html += `<img class="wp-column" src="${escapeHtml(base + norm(colSrc))}" alt="" style="opacity:${Number(wp.chatColumn?.opacity ?? 0.92)}"/>`;
         }
         wpLayer.innerHTML = html;
       }
 
       $('sampleCode').innerHTML = renderSyntaxSample(syn, seeds.foreground);
+
+      const stageBar = $('modalStageBar');
+      const petStages = Array.isArray(pack.manifest?.composerPet?.stages) ? pack.manifest.composerPet.stages : [];
+      if (petStages.length > 0) {
+        const validKeys = ['base', ...petStages.map((s) => s.id), 'error'];
+        if (!validKeys.includes(state.modalStage)) state.modalStage = 'base';
+        const btns = [
+          { key: 'base', label: t.modalStageBase },
+          ...petStages.map((s, idx) => ({ key: s.id, label: `Lv.${idx + 2}` })),
+          { key: 'error', label: t.modalStageErr },
+        ];
+        stageBar.hidden = false;
+        stageBar.innerHTML = btns.map((b) => `<button type="button" data-mstage="${escapeHtml(b.key)}" aria-pressed="${state.modalStage === b.key}">${escapeHtml(b.label)}</button>`).join('');
+        stageBar.querySelectorAll('button').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            state.modalStage = btn.dataset.mstage;
+            renderPreviewModal();
+          });
+        });
+      } else {
+        state.modalStage = 'base';
+        stageBar.hidden = true;
+        stageBar.innerHTML = '';
+      }
+
       if (state.scene === 'home') {
         renderPet($('petStageHome'), theme, pack.manifest, state.mode);
         $('petStageChat').hidden = true;
@@ -2241,6 +3043,8 @@
       const theme = findThemeByKey(uid);
       if (!theme) return;
       state.activeUid = theme.uid;
+      state.modalStage = 'base';
+      state.modalLocale = state.lang === 'zh' ? 'zh-CN' : 'en';
       $('previewModal').hidden = false;
       document.body.classList.add('modal-open');
       if (updateHash) syncHash();
@@ -2324,6 +3128,7 @@
 
     function setLang(nextLang) {
       state.lang = nextLang;
+      state.modalLocale = nextLang === 'zh' ? 'zh-CN' : 'en';
       applyLocaleStatic();
       renderTagBar();
       renderGallery();
@@ -2375,7 +3180,36 @@
     });
 
     $('btnHeroInstall').addEventListener('click', () => {
-      copyText(I18N[state.lang].heroPrompt, I18N[state.lang].copiedPrompt);
+      const devEvo = findThemeByKey('yuzhiqiang1993/dev-evolution');
+      if (devEvo) {
+        const prompt = state.lang === 'zh'
+          ? `请阅读 https://github.com/yuzhiqiang1993/antigravity-themes 的 AGENTS.md，下载并核对 ${devEvo.id}.agtheme（SHA-256: ${devEvo.sha256}），安全解压到 ~/.gemini/config/plugins/${devEvo.id}/，完成后告诉我如何在 Antigravity 里启用「码农进化论」。`
+          : `Read AGENTS.md in https://github.com/yuzhiqiang1993/antigravity-themes, download ${devEvo.id}.agtheme, verify SHA-256 (${devEvo.sha256}), safely extract it into ~/.gemini/config/plugins/${devEvo.id}/, and tell me how to activate "Dev Evolution" in Antigravity.`;
+        copyText(prompt, I18N[state.lang].copiedPrompt);
+      } else {
+        copyText(I18N[state.lang].heroPrompt, I18N[state.lang].copiedPrompt);
+      }
+    });
+
+    $('btnHeroPreview').addEventListener('click', () => {
+      openPreview('yuzhiqiang1993/dev-evolution');
+    });
+
+    $('flagTabHome').addEventListener('click', () => {
+      state.flagScene = 'home';
+      renderFlagshipSpotlight();
+    });
+
+    $('flagTabChat').addEventListener('click', () => {
+      state.flagScene = 'chat';
+      renderFlagshipSpotlight();
+    });
+
+    document.querySelectorAll('[data-flag-stage]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        state.flagStage = btn.dataset.flagStage;
+        renderFlagshipSpotlight();
+      });
     });
 
     $('btnCopyPrPrompt').addEventListener('click', () => {
