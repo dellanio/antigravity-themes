@@ -26,7 +26,7 @@ https://github.com/user-attachments/assets/c91ee7b4-44ab-4c8b-9be5-0ff338923e95
 
 <a name="dev-evolution"></a>
 
-## Flagship Showcase: Dev Evolution (`dev-evolution` v1.0.9)
+## Flagship Showcase: Dev Evolution (`dev-evolution` v1.0.10)
 
 > The PM changes the specs on your left. QA files bugs on your right. From rookie to pro, you gain skills and lose hair.
 
@@ -36,7 +36,7 @@ https://github.com/user-attachments/assets/c91ee7b4-44ab-4c8b-9be5-0ff338923e95
       <a href="https://yuzhiqiang1993.github.io/antigravity-themes/#yuzhiqiang1993/dev-evolution">
         <img src="themes/yuzhiqiang1993/dev-evolution/assets/home-light.en.svg" width="100%" alt="Dev Evolution Light Mode Desk"/>
       </a><br/>
-      <sub><b>Day Shift</b>: crisp paper workspace while PM swears specs are locked—then barks for one more export feature</sub>
+      <sub><b>Day Shift</b>: crisp paper workspace while PM swears scope is 100% frozen—then sneaks in CSV export</sub>
     </td>
     <td width="50%" align="center" valign="top">
       <a href="https://yuzhiqiang1993.github.io/antigravity-themes/#yuzhiqiang1993/dev-evolution">
@@ -53,11 +53,11 @@ https://github.com/user-attachments/assets/c91ee7b4-44ab-4c8b-9be5-0ff338923e95
 <table>
   <tr>
     <td width="50%" align="center" valign="top">
-      <img src="themes/yuzhiqiang1993/dev-evolution/assets/chat-light.en.svg" width="100%" alt="Dev Evolution Light Mode Chat Background"/><br/>
+      <img src="themes/yuzhiqiang1993/dev-evolution/assets/chat-light.en.svg" width="100%" height="260" alt="Dev Evolution Light Mode Chat Background"/><br/>
       <sub><b>Light Chat</b>: sideline commentary on both flanks, zero clutter behind your code blocks</sub>
     </td>
     <td width="50%" align="center" valign="top">
-      <img src="themes/yuzhiqiang1993/dev-evolution/assets/chat-dark.en.svg" width="100%" alt="Dev Evolution Dark Mode Chat Background"/><br/>
+      <img src="themes/yuzhiqiang1993/dev-evolution/assets/chat-dark.en.svg" width="100%" height="260" alt="Dev Evolution Dark Mode Chat Background"/><br/>
       <sub><b>Dark Chat</b>: low-glare reading canvas with CI-verified WCAG AA contrast across text and code</sub>
     </td>
   </tr>

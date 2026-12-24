@@ -157,8 +157,9 @@ themes/<github-handle>/<theme-slug>/
   - `.webp`, `.png`, `.jpg`, `.jpeg` (`<= 4 MiB`): file magic bytes must match extension. No `.gif`.
 - **Slot composition guidance**:
   - `home` (`1600x900`, `preserveAspectRatio="xMidYMid slice"`): Antigravity applies a vertical fade mask (`100%` at `0-12%`, `60%` at `35%`, `25%` at `55%`, `0%` at `85-100%`). Put hero artwork in the upper half (`y: 40-420`) and leave breathing room around the centered greeting & composer.
-  - `chat` (`1600x900`): Keep subtle and low-contrast — prose and thinking rows sit directly on top with no opaque bubbles.
+  - `chat` (`1600x900` or responsive Fluid SVG without root `viewBox`): Keep subtle and low-contrast — prose and thinking rows sit directly on top with no opaque bubbles. For side-flanking artwork (like characters around the bottom composer), prefer a Fluid SVG (`width="100%" height="100%"` with `vw`/CSS `@media`) and optionally declare `:root{--ag-col-half:384px}` so Antigravity Studio automatically syncs the column half-width (`384px` default vs `512px` wide) when the user changes **Conversation Width**, keeping flanking artwork cleanly centered in the free margin and hidden on narrow panes.
   - `chatColumn` (`800x900`, `preserveAspectRatio="none"`): Rendered with `object-fill` across the reading column; use stretch-safe horizontal gradients to cushion text readability without distorting geometry.
+  - **Optional contrast-aware opacity**: Any wallpaper slot in `themes/*.json` may declare optional `opacityDefault` and `opacityStrong` (`(0, 1]`). Keep `opacity` equal to `opacityDefault` for vanilla Antigravity; Antigravity Studio automatically switches `opacity` between `opacityDefault` and `opacityStrong` whenever the user toggles **Settings → Appearance → Contrast** (`Default` vs `Strong`).
 
 ### 3.5 Optional Declarative Interactive Sprite (`composerPet` in `plugin.json`)
 

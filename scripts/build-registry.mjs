@@ -1425,6 +1425,14 @@ function parseThemeCandidate(candidate, studioStats, existingMeta, fallbackNowIs
             variantRendering = wp[slot].rendering === 'pixelated' ? 'pixelated' : 'auto';
           }
         }
+        for (const opKey of ['opacity', 'opacityDefault', 'opacityStrong']) {
+          if (wp[slot][opKey] !== undefined) {
+            const val = wp[slot][opKey];
+            if (typeof val !== 'number' || !Number.isFinite(val) || val <= 0 || val > 1) {
+              errors.push(`${fileName}: wallpapers.${slot}.${opKey} must be a number in (0, 1]`);
+            }
+          }
+        }
       }
     }
 

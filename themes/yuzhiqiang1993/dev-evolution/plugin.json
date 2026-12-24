@@ -2,7 +2,7 @@
   "name": "dev-evolution",
   "displayName": "Dev Evolution",
   "description": "The PM changes the specs on your left. QA files bugs on your right. From rookie to pro, you gain skills and lose hair.",
-  "version": "1.0.9",
+  "version": "1.0.10",
   "author": {
     "name": "yuzhiqiang1993",
     "url": "https://github.com/yuzhiqiang1993"
@@ -123,13 +123,13 @@
         "toolFallback": "Let me tinker a bit…",
         "working": "Got it, on it now",
         "retrying": "Blipped, retrying…",
-        "errQuota": "Out of quota, boss pay up",
+        "errQuota": "Quota's dry, need credits",
         "errRate": "Rate limited, taking five",
         "errCtx": "Context maxed, compact it",
         "errAuth": "Sign-in failed, try again",
         "errBusy": "Server's slacking…",
-        "errNet": "Offline? Check the cord",
-        "errGeneric": "Fine on my box, not on me"
+        "errNet": "Offline? Blame the Wi-Fi",
+        "errGeneric": "Works on my machine."
       }
     },
     "stages": [
@@ -174,7 +174,7 @@
             "thinking": "Chill, thinking…",
             "deepThinking": "Tracing the logic · {sec}s",
             "idea": "Got it, I'll fix this",
-            "replying": "Writing, rushing won't help",
+            "replying": "Coding. Hovering won't help",
             "replySpeed": "Rock solid · {tps}",
             "replyTurbo": "I'm a genius · {tps}",
             "waitConfirm": "Take a look and confirm",
@@ -188,7 +188,7 @@
             "errRate": "429 again, backend folded",
             "errCtx": "Context full, time to trim",
             "errAuth": "Auth failed, check access",
-            "errBusy": "They're busy, give it a sec",
+            "errBusy": "Upstream's jammed, hold on",
             "errNet": "Network error. Proxy issue?",
             "errGeneric": "Request died, check logs"
           }
@@ -230,7 +230,7 @@
           "en": {
             "stageUp": "Move, I've got it",
             "sleep": "Resting eyes",
-            "typing": "Skip fluff, get to it",
+            "typing": "Skip the fluff, TL;DR?",
             "waiting": "Upstream's busy, wait…",
             "thinking": "Shh, I'm thinking",
             "deepThinking": "Let me think · {sec}s",
@@ -245,7 +245,7 @@
             "toolFallback": "I'll take a look myself",
             "working": "I'm on it. Don't rush me",
             "retrying": "API hiccup, retrying",
-            "errQuota": "No quota, going home",
+            "errQuota": "Out of quota. Logging off",
             "errRate": "Throttled, wait",
             "errCtx": "Context maxed, compact",
             "errAuth": "Please sign in again",

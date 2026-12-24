@@ -26,7 +26,7 @@ https://github.com/user-attachments/assets/921e2a15-8be1-4875-a59c-1d4b73d20c22
 
 <a name="码农进化论"></a>
 
-## 招牌主题：码农进化论 (`dev-evolution` v1.0.9)
+## 招牌主题：码农进化论 (`dev-evolution` v1.0.10)
 
 > 左边产品改需求，右边测试提 Bug。从初出茅庐到独当一面，技术越来越强，头发越来越少。
 
@@ -53,11 +53,11 @@ https://github.com/user-attachments/assets/921e2a15-8be1-4875-a59c-1d4b73d20c22
 <table>
   <tr>
     <td width="50%" align="center" valign="top">
-      <img src="themes/yuzhiqiang1993/dev-evolution/assets/chat-light.svg" width="100%" alt="码农进化论白天聊天背景"/><br/>
-      <sub><b>白天 Chat</b>：左右围观「顺手加个功能，一行代码吧？」「刚提测？已经崩了」，中间无遮挡</sub>
+      <img src="themes/yuzhiqiang1993/dev-evolution/assets/chat-light.svg" width="100%" height="260" alt="码农进化论白天聊天背景"/><br/>
+      <sub><b>白天 Chat</b>：左右围观「顺手加个功能，一行代码吧？」「代码提交了吗？我要打包了」，中间无遮挡</sub>
     </td>
     <td width="50%" align="center" valign="top">
-      <img src="themes/yuzhiqiang1993/dev-evolution/assets/chat-dark.svg" width="100%" alt="码农进化论深夜聊天背景"/><br/>
+      <img src="themes/yuzhiqiang1993/dev-evolution/assets/chat-dark.svg" width="100%" height="260" alt="码农进化论深夜聊天背景"/><br/>
       <sub><b>深夜 Chat</b>：柔和深色护眼背景，正文与代码块对比度全部通过 WCAG AA 校验</sub>
     </td>
   </tr>
