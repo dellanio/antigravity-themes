@@ -1,0 +1,62 @@
+{
+  "id": "neon-night-city-dark",
+  "label": "Neon Night City",
+  "mode": "dark",
+  "seeds": {
+    "background": "#0b0f19",
+    "foreground": "#e4ecfa",
+    "primary": "#f0dc3a",
+    "primaryForeground": "#0a0d14",
+    "codeForeground": "#63e6df",
+    "sidebar": "#070b14ee",
+    "card": "#121829",
+    "homeGlow": "#f0dc3a1c",
+    "border": "#2a3b608c",
+    "cardBorder": "#3a52768c",
+    "link": "#68d6f8",
+    "success": "#5ce0a8",
+    "warning": "#f0dc3a",
+    "error": "#f25c7f",
+    "sidebarStrong": "#05080ff6",
+    "cardStrong": "#182136",
+    "borderStrong": "#446094bd",
+    "cardBorderStrong": "#5375adb8"
+  },
+  "syntax": {
+    "comment": "#7c86a8",
+    "punctuation": "#9da7c7",
+    "property": "#68d6f8",
+    "deleted": "#f25c7f",
+    "inserted": "#5ce0a8",
+    "tag": "#f06292",
+    "constant": "#be95f5",
+    "number": "#f5b041",
+    "string": "#5ce0a8",
+    "attrName": "#68d6f8",
+    "builtin": "#63e6df",
+    "operator": "#f06292",
+    "variable": "#e4ecfa",
+    "attrValue": "#f0dc3a",
+    "keyword": "#f06292",
+    "function": "#f0dc3a",
+    "className": "#63e6df",
+    "regex": "#f28b50"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/home-dark.svg",
+      "rendering": "auto",
+      "opacity": 0.96
+    },
+    "chat": {
+      "src": "assets/chat-dark.svg",
+      "rendering": "auto",
+      "opacity": 0.86
+    },
+    "chatColumn": {
+      "src": "assets/chat-column-dark.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

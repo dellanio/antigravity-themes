@@ -1,0 +1,261 @@
+{
+  "name": "neon-night-city",
+  "displayName": "Neon Night City",
+  "description": "Neon rainy rooftops and lunar cliffs with a 3-stage pixel crew: dual-gunner, monowire netrunner, and cyber sprinter.",
+  "version": "1.0.0",
+  "author": {
+    "name": "msynannan",
+    "url": "https://github.com/msynannan"
+  },
+  "tags": [
+    "dual",
+    "dark",
+    "light",
+    "cyberpunk",
+    "neon",
+    "pixel-art",
+    "animated",
+    "pet"
+  ],
+  "i18n": {
+    "en": {
+      "displayName": "Neon Night City",
+      "description": "Neon rainy rooftops and lunar cliffs with a 3-stage pixel crew: dual-gunner, monowire netrunner, and cyber sprinter.",
+      "labels": {
+        "light": "Neon Night City",
+        "dark": "Neon Night City"
+      }
+    },
+    "zh-CN": {
+      "displayName": "霓虹夜城",
+      "description": "霓虹雨夜天台与白昼月面悬崖，配三阶赛博像素小队：双枪炮手、单分子线黑客与残影冲刺接力登场。",
+      "labels": {
+        "light": "霓虹夜城",
+        "dark": "霓虹夜城"
+      }
+    }
+  },
+  "composerPet": {
+    "version": 1,
+    "name": "Night City Crew",
+    "sprite": "assets/neon-gunner-pet.png",
+    "sheetLayout": "single-5x8",
+    "rendering": "auto",
+    "displaySize": 52,
+    "narrowSize": 40,
+    "facing": "left",
+    "groundOffsetY": 9,
+    "waitingPose": "walk",
+    "poseDebounceMs": 550,
+    "palette": {
+      "light": {
+        "water": "#0c6980",
+        "glint": "#b81d5e",
+        "paper": "#fafbfe",
+        "ink": "#211d30"
+      },
+      "dark": {
+        "water": "#63e6df",
+        "glint": "#f0dc3a",
+        "paper": "#121829",
+        "ink": "#e4ecfa"
+      }
+    },
+    "effects": {
+      "ripple": false,
+      "bubbles": false,
+      "subagentSquad": true
+    },
+    "stationaryPoses": [
+      "tool"
+    ],
+    "captions": {
+      "zh-CN": {
+        "sleep": "抱枪打盹中…",
+        "typing": "嘿！要干票大的？",
+        "waiting": "枪已上膛，等回话…",
+        "thinking": "嘶，让我琢磨下…",
+        "deepThinking": "脑机推演 · {sec}s",
+        "idea": "搞定！上膛开干！",
+        "replying": "双枪连发输出中…",
+        "replySpeed": "火力倾泻 · {tps}",
+        "replyTurbo": "火力全开 · {tps}",
+        "waitConfirm": "喂！快点确认呀！",
+        "compacting": "清弹壳，压下记忆…",
+        "switching": "换个弹匣继续冲…",
+        "switched": "满弹装填，接着干！",
+        "toolFallback": "抄家伙拆解中…",
+        "working": "夜之城跑单中…",
+        "retrying": "卡壳了，拉栓重来！",
+        "errQuota": "弹药额度打光啦！",
+        "errRate": "射太猛限流了 (429)",
+        "errCtx": "脑插槽塞满啦！",
+        "errAuth": "黑墙拦住啦！",
+        "errBusy": "夜之城网络塞车中",
+        "errNet": "信号断在巨企高塔了",
+        "errGeneric": "啧，义体短路了！"
+      },
+      "en": {
+        "sleep": "Napping on my guns…",
+        "typing": "Hey! Ready for a gig?",
+        "waiting": "Guns up, waiting…",
+        "thinking": "Hold on, thinking…",
+        "deepThinking": "Overclocking · {sec}s",
+        "idea": "Locked & loaded!",
+        "replying": "Dual-blasting reply…",
+        "replySpeed": "Firing away · {tps}",
+        "replyTurbo": "Full-auto · {tps}",
+        "waitConfirm": "Yo! Hit confirm!",
+        "compacting": "Clearing shells…",
+        "switching": "Swapping mags…",
+        "switched": "Reloaded, rolling!",
+        "toolFallback": "Cracking a tool…",
+        "working": "Running a gig…",
+        "retrying": "Jammed, retrying!",
+        "errQuota": "Out of ammo!",
+        "errRate": "Overheated (429)",
+        "errCtx": "Chip slots full!",
+        "errAuth": "Blocked by Blackwall",
+        "errBusy": "Net traffic jammed",
+        "errNet": "Signal lost in Net",
+        "errGeneric": "Tch, chrome glitched"
+      }
+    },
+    "stages": [
+      {
+        "id": "netrunner",
+        "minContextPct": 40,
+        "sprite": "assets/neon-netrunner-pet.png",
+        "sheetLayout": "single-5x8",
+        "displaySize": 54,
+        "narrowSize": 42,
+        "groundOffsetY": 9,
+        "stationaryPoses": [
+          "think",
+          "tool"
+        ],
+        "captions": {
+          "zh-CN": {
+            "stageUp": "黑客接入，我来接管",
+            "sleep": "离线潜行，小憩中…",
+            "typing": "要潜入哪片子网？",
+            "waiting": "监听深网回包中…",
+            "thinking": "穿透冰墙推演中…",
+            "deepThinking": "深网追踪 · {sec}s",
+            "idea": "找到漏洞，切入",
+            "replying": "全息流写入中…",
+            "replySpeed": "高速解码 · {tps}",
+            "replyTurbo": "单分子线满载 · {tps}",
+            "waitConfirm": "通道已开，请确认",
+            "compacting": "抹除痕迹，重置…",
+            "switching": "绕道切换节点…",
+            "switched": "新节点就绪，继续",
+            "toolFallback": "单分子线介入中…",
+            "working": "静默改写协议中…",
+            "retrying": "触发追踪，换路由",
+            "errQuota": "算力配额耗尽了",
+            "errRate": "冰墙限速了 (429)",
+            "errCtx": "缓存溢出，快清理",
+            "errAuth": "黑墙拦截了密钥",
+            "errBusy": "骨干网拥堵中…",
+            "errNet": "深网连接断开了",
+            "errGeneric": "信号畸变，查日志"
+          },
+          "en": {
+            "stageUp": "Netrunner in. My turn",
+            "sleep": "Jacked out, resting…",
+            "typing": "Which subnet next?",
+            "waiting": "Listening for uplink…",
+            "thinking": "Tracing past ICE…",
+            "deepThinking": "Deep scan · {sec}s",
+            "idea": "Breach found. Diving in",
+            "replying": "Streaming holo data…",
+            "replySpeed": "Decoding · {tps}",
+            "replyTurbo": "Monowire max · {tps}",
+            "waitConfirm": "Port open, confirm",
+            "compacting": "Wiping traces…",
+            "switching": "Rerouting proxy…",
+            "switched": "Fresh node, resuming",
+            "toolFallback": "Slicing in with wire…",
+            "working": "Rewriting subnet…",
+            "retrying": "ICE pinged, rerouting",
+            "errQuota": "Compute quota dry",
+            "errRate": "ICE throttled (429)",
+            "errCtx": "Buffer full, purge it",
+            "errAuth": "Blackwall blocked key",
+            "errBusy": "Net backbone busy",
+            "errNet": "Dropped from Net",
+            "errGeneric": "Signal glitch, check log"
+          }
+        }
+      },
+      {
+        "id": "sandevistan",
+        "minContextPct": 70,
+        "sprite": "assets/neon-sandevistan-pet.png",
+        "sheetLayout": "single-5x8",
+        "displaySize": 56,
+        "narrowSize": 44,
+        "groundOffsetY": 9,
+        "stationaryPoses": [
+          "think",
+          "tool"
+        ],
+        "captions": {
+          "zh-CN": {
+            "stageUp": "斯安威斯坦，启动！",
+            "sleep": "裹紧黄夹克歇会儿…",
+            "typing": "大的来了？我顶上！",
+            "waiting": "蓄力待发，等信号…",
+            "thinking": "放慢时间看破绽…",
+            "deepThinking": "时停推演 · {sec}s",
+            "idea": "看穿了！全速突破！",
+            "replying": "义体全开输出中…",
+            "replySpeed": "残影疾驰 · {tps}",
+            "replyTurbo": "斯安威斯坦 · {tps}",
+            "waitConfirm": "搞定，点确认冲月球！",
+            "compacting": "降频散热，回归初阶…",
+            "switching": "切换备用能源核心…",
+            "switched": "满电重启，接着干！",
+            "toolFallback": "义体超频突破中…",
+            "working": "全速推进委托中…",
+            "retrying": "没事，硬抗再来！",
+            "errQuota": "义体能源见底了！",
+            "errRate": "跑太快限流了 (429)",
+            "errCtx": "神经满载，快压缩！",
+            "errAuth": "巨企安保锁权了",
+            "errBusy": "服务器跟不上节奏",
+            "errNet": "夜之城链路断了",
+            "errGeneric": "义体过载，稳住查！"
+          },
+          "en": {
+            "stageUp": "Sandevistan on—go!",
+            "sleep": "Resting in my jacket…",
+            "typing": "Big gig? I got this!",
+            "waiting": "Charged, waiting…",
+            "thinking": "Slowing time down…",
+            "deepThinking": "Time-stop · {sec}s",
+            "idea": "Opening spotted—go!",
+            "replying": "Full chrome output…",
+            "replySpeed": "Afterimage · {tps}",
+            "replyTurbo": "Sandevistan · {tps}",
+            "waitConfirm": "Done! Confirm to Moon!",
+            "compacting": "Cooling down, reset…",
+            "switching": "Swapping power cell…",
+            "switched": "Back at 100%, roll!",
+            "toolFallback": "Overclocking tool…",
+            "working": "Pushing at full tilt…",
+            "retrying": "Shook it off, again!",
+            "errQuota": "Chrome battery dry!",
+            "errRate": "Too fast! (429)",
+            "errCtx": "Neural load maxed!",
+            "errAuth": "Corp ICE locked auth",
+            "errBusy": "Server can't keep up",
+            "errNet": "Uplink lost in city",
+            "errGeneric": "Overload! Check logs"
+          }
+        }
+      }
+    ]
+  }
+}
