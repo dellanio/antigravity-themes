@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-25T09:25:22.072Z",
+  "generated_at": "2026-12-25T12:53:30.624Z",
   "repository": "https://github.com/yuzhiqiang1993/antigravity-themes",
   "available_locales": [
     "zh-CN"
@@ -17,9 +17,9 @@
       "avatar_url": "https://avatars.githubusercontent.com/yuzhiqiang1993?s=64",
       "theme_count": 13,
       "downloads": 65,
-      "likes": 10,
+      "likes": 11,
       "favorites": 5,
-      "score": 1835,
+      "score": 1838,
       "themes": [
         "antigravity-studio-4a215d63",
         "sakura-washi-ca7795f4",
@@ -46,10 +46,10 @@
       "url": "https://github.com/msynannan",
       "avatar_url": "https://avatars.githubusercontent.com/msynannan?s=64",
       "theme_count": 3,
-      "downloads": 18,
+      "downloads": 19,
       "likes": 8,
       "favorites": 1,
-      "score": 524,
+      "score": 525,
       "themes": [
         "celestial-moon-gate-74595d18",
         "forest-calico-c9be0801",
@@ -175,7 +175,7 @@
       "size_bytes": 127759,
       "downloads": 20,
       "recent_downloads": 20,
-      "likes": 6,
+      "likes": 7,
       "favorites": 1,
       "published_at": "2026-12-21T01:24:23.000Z",
       "updated_at": "2026-12-22T05:45:21.000Z",
@@ -1505,7 +1505,8 @@
       "archive_path": "dist/celestial-moon-gate-74595d18.agtheme",
       "sha256": "5760693d5d83459832f7aab52166f131f893bf3687e460b498ee4e0776edd292",
       "size_bytes": 1135437,
-      "downloads": 0,
+      "downloads": 1,
+      "recent_downloads": 1,
       "published_at": "2026-12-25T09:24:56.000Z",
       "updated_at": "2026-12-25T09:24:56.000Z",
       "variants": [
