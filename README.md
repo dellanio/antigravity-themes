@@ -176,9 +176,9 @@ Issue submissions skip automated CI checks and preview cards. Only if you cannot
 | :---: | :--- | ---: | ---: |
 | 1 | [Octo’s on Break](dist/antigravity-studio-4a215d63.agtheme) | 20 | 5 |
 | 2 | [Forest Calico](dist/forest-calico-c9be0801.agtheme) | 14 | 7 |
-| 3 | [Dev Evolution](dist/dev-evolution-972f8faf.agtheme) | 7 | 2 |
+| 3 | [Dev Evolution](dist/dev-evolution-972f8faf.agtheme) | 8 | 2 |
 | 4 | [Shiba on Duty](dist/shiba-on-duty-24370ed5.agtheme) | 4 | 2 |
-| 5 | [Sakura Washi](dist/sakura-washi-ca7795f4.agtheme) | 7 | 0 |
+| 5 | [Dragon Palace Azure](dist/dragon-palace-azure-629003d8.agtheme) | 3 | 3 |
 <!-- AUTO:HOT_EN:END -->
 
 ## Creators
@@ -186,8 +186,8 @@ Issue submissions skip automated CI checks and preview cards. Only if you cannot
 <!-- AUTO:CREATORS_EN:START -->
 <table>
   <tr>
-    <td align="center" width="150"><a href="https://github.com/msynannan"><img src="https://avatars.githubusercontent.com/msynannan?s=128" width="58" height="58" alt="@msynannan"/><br/><sub><b>@msynannan</b></sub></a><br/><sub>🥇 #1 · 357 pts</sub></td>
-    <td align="center" width="150"><a href="https://github.com/lyh4123"><img src="https://avatars.githubusercontent.com/lyh4123?s=128" width="58" height="58" alt="@lyh4123"/><br/><sub><b>@lyh4123</b></sub></a><br/><sub>🥈 #2 · 169 pts</sub></td>
+    <td align="center" width="150"><a href="https://github.com/msynannan"><img src="https://avatars.githubusercontent.com/msynannan?s=128" width="58" height="58" alt="@msynannan"/><br/><sub><b>@msynannan</b></sub></a><br/><sub>🥇 #1 · 359 pts</sub></td>
+    <td align="center" width="150"><a href="https://github.com/lyh4123"><img src="https://avatars.githubusercontent.com/lyh4123?s=128" width="58" height="58" alt="@lyh4123"/><br/><sub><b>@lyh4123</b></sub></a><br/><sub>🥈 #2 · 172 pts</sub></td>
     <td align="center" width="150"><a href="https://github.com/dellanio"><img src="https://avatars.githubusercontent.com/dellanio?s=128" width="58" height="58" alt="@dellanio"/><br/><sub><b>@dellanio</b></sub></a><br/><sub>🥉 #3 · 129 pts</sub></td>
     <td align="center" width="150"><a href="https://github.com/kkenny0"><img src="https://avatars.githubusercontent.com/kkenny0?s=128" width="58" height="58" alt="@kkenny0"/><br/><sub><b>@kkenny0</b></sub></a><br/><sub>#4 · 127 pts</sub></td>
   </tr>
@@ -195,8 +195,8 @@ Issue submissions skip automated CI checks and preview cards. Only if you cannot
 
 | Rank | Creator | Themes | Installs | Likes | Score | Highlights |
 | :--- | :--- | :---: | :---: | :---: | :---: | :--- |
-| 1 | [@msynannan](https://github.com/msynannan) | 2 | 14 | 7 | 357 | `forest-calico`, `neon-night-city` |
-| 2 | [@lyh4123](https://github.com/lyh4123) | 1 | 3 | 2 | 169 | `dragon-palace-azure` |
+| 1 | [@msynannan](https://github.com/msynannan) | 2 | 16 | 7 | 359 | `forest-calico`, `neon-night-city` |
+| 2 | [@lyh4123](https://github.com/lyh4123) | 1 | 3 | 3 | 172 | `dragon-palace-azure` |
 | 3 | [@dellanio](https://github.com/dellanio) | 1 | 4 | 0 | 129 | `spacetime` |
 | 4 | [@kkenny0](https://github.com/kkenny0) | 1 | 2 | 0 | 127 | `kami-theme` |
 

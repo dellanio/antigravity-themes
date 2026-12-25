@@ -178,9 +178,9 @@ Issue 投稿不触发自动校验与预览卡，且后续升级版本较麻烦�
 | :---: | :--- | ---: | ---: |
 | 1 | [小章爱划水](dist/antigravity-studio-4a215d63.agtheme) | 20 | 5 |
 | 2 | [幽林三花](dist/forest-calico-c9be0801.agtheme) | 14 | 7 |
-| 3 | [码农进化论](dist/dev-evolution-972f8faf.agtheme) | 7 | 2 |
+| 3 | [码农进化论](dist/dev-evolution-972f8faf.agtheme) | 8 | 2 |
 | 4 | [柴犬值班](dist/shiba-on-duty-24370ed5.agtheme) | 4 | 2 |
-| 5 | [樱雪和纸](dist/sakura-washi-ca7795f4.agtheme) | 7 | 0 |
+| 5 | [龙宫小青龙](dist/dragon-palace-azure-629003d8.agtheme) | 3 | 3 |
 <!-- AUTO:HOT_ZH:END -->
 
 <a name="创作者贡献墙与排行榜"></a>
@@ -190,8 +190,8 @@ Issue 投稿不触发自动校验与预览卡，且后续升级版本较麻烦�
 <!-- AUTO:CREATORS_ZH:START -->
 <table>
   <tr>
-    <td align="center" width="150"><a href="https://github.com/msynannan"><img src="https://avatars.githubusercontent.com/msynannan?s=128" width="58" height="58" alt="@msynannan"/><br/><sub><b>@msynannan</b></sub></a><br/><sub>🥇 #1 · 357 分</sub></td>
-    <td align="center" width="150"><a href="https://github.com/lyh4123"><img src="https://avatars.githubusercontent.com/lyh4123?s=128" width="58" height="58" alt="@lyh4123"/><br/><sub><b>@lyh4123</b></sub></a><br/><sub>🥈 #2 · 169 分</sub></td>
+    <td align="center" width="150"><a href="https://github.com/msynannan"><img src="https://avatars.githubusercontent.com/msynannan?s=128" width="58" height="58" alt="@msynannan"/><br/><sub><b>@msynannan</b></sub></a><br/><sub>🥇 #1 · 359 分</sub></td>
+    <td align="center" width="150"><a href="https://github.com/lyh4123"><img src="https://avatars.githubusercontent.com/lyh4123?s=128" width="58" height="58" alt="@lyh4123"/><br/><sub><b>@lyh4123</b></sub></a><br/><sub>🥈 #2 · 172 分</sub></td>
     <td align="center" width="150"><a href="https://github.com/dellanio"><img src="https://avatars.githubusercontent.com/dellanio?s=128" width="58" height="58" alt="@dellanio"/><br/><sub><b>@dellanio</b></sub></a><br/><sub>🥉 #3 · 129 分</sub></td>
     <td align="center" width="150"><a href="https://github.com/kkenny0"><img src="https://avatars.githubusercontent.com/kkenny0?s=128" width="58" height="58" alt="@kkenny0"/><br/><sub><b>@kkenny0</b></sub></a><br/><sub>#4 · 127 分</sub></td>
   </tr>
@@ -199,8 +199,8 @@ Issue 投稿不触发自动校验与预览卡，且后续升级版本较麻烦�
 
 | 排名 | 创作者 | 主题 | 安装 | 点赞 | 积分 | 代表作 |
 | :--- | :--- | :---: | :---: | :---: | :---: | :--- |
-| 1 | [@msynannan](https://github.com/msynannan) | 2 | 14 | 7 | 357 | `forest-calico`, `neon-night-city` |
-| 2 | [@lyh4123](https://github.com/lyh4123) | 1 | 3 | 2 | 169 | `dragon-palace-azure` |
+| 1 | [@msynannan](https://github.com/msynannan) | 2 | 16 | 7 | 359 | `forest-calico`, `neon-night-city` |
+| 2 | [@lyh4123](https://github.com/lyh4123) | 1 | 3 | 3 | 172 | `dragon-palace-azure` |
 | 3 | [@dellanio](https://github.com/dellanio) | 1 | 4 | 0 | 129 | `spacetime` |
 | 4 | [@kkenny0](https://github.com/kkenny0) | 1 | 2 | 0 | 127 | `kami-theme` |
 
