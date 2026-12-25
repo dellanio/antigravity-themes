@@ -1,0 +1,66 @@
+{
+  "id": "celestial-moon-gate-light",
+  "label": "Celestial Moon Gate",
+  "mode": "light",
+  "seeds": {
+    "background": "#f7f3ea",
+    "foreground": "#221c18",
+    "primary": "#b52a38",
+    "primaryForeground": "#fffaf2",
+    "codeForeground": "#136b5d",
+    "sidebar": "#efe8dbee",
+    "card": "#fdfbf5f5",
+    "homeGlow": "#e3a84f26",
+    "border": "#b5987075",
+    "cardBorder": "#b894638c",
+    "link": "#1a5b8c",
+    "success": "#1b6e4e",
+    "warning": "#9c5608",
+    "error": "#bf2438",
+    "sidebarStrong": "#e6dccbf6",
+    "cardStrong": "#ffffff",
+    "borderStrong": "#8f7147b5",
+    "cardBorderStrong": "#8a683bc4"
+  },
+  "syntax": {
+    "comment": "#6e6357",
+    "punctuation": "#594f45",
+    "property": "#1e6078",
+    "deleted": "#bf2438",
+    "inserted": "#1b6e4e",
+    "tag": "#a82848",
+    "constant": "#6f3da6",
+    "number": "#6f3da6",
+    "string": "#1b6e4e",
+    "attrName": "#8c4a12",
+    "builtin": "#136b5d",
+    "operator": "#853856",
+    "variable": "#221c18",
+    "attrValue": "#1b6e4e",
+    "keyword": "#b52a38",
+    "function": "#1a5b8c",
+    "className": "#9a5408",
+    "regex": "#b04512"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/home-light.svg",
+      "rendering": "pixelated",
+      "opacity": 1,
+      "opacityDefault": 1,
+      "opacityStrong": 1
+    },
+    "chat": {
+      "src": "assets/chat-light.svg",
+      "rendering": "pixelated",
+      "opacity": 0.82,
+      "opacityDefault": 0.82,
+      "opacityStrong": 0.94
+    },
+    "chatColumn": {
+      "src": "assets/chat-column-light.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

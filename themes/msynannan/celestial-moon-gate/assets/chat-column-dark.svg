@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 900" preserveAspectRatio="none">
+<defs>
+  <linearGradient id="colSheet" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#0a111f" stop-opacity="0"/>
+    <stop offset="1.4%" stop-color="#0a111f" stop-opacity="0.90"/>
+    <stop offset="3.2%" stop-color="#0a111f" stop-opacity="0.985"/>
+    <stop offset="96.8%" stop-color="#0a111f" stop-opacity="0.985"/>
+    <stop offset="98.6%" stop-color="#0a111f" stop-opacity="0.90"/>
+    <stop offset="100%" stop-color="#0a111f" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="goldHair" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#f0c467" stop-opacity="0"/>
+    <stop offset="8%" stop-color="#f0c467" stop-opacity="0.28"/>
+    <stop offset="50%" stop-color="#8ce5f5" stop-opacity="0.18"/>
+    <stop offset="92%" stop-color="#f0c467" stop-opacity="0.28"/>
+    <stop offset="100%" stop-color="#f0c467" stop-opacity="0"/>
+  </linearGradient>
+</defs>
+<rect width="800" height="900" fill="url(#colSheet)"/>
+<rect x="14.4" y="0" width="0.9" height="900" fill="url(#goldHair)"/>
+<rect x="784.7" y="0" width="0.9" height="900" fill="url(#goldHair)"/>
+</svg>

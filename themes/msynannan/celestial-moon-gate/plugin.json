@@ -1,0 +1,267 @@
+{
+  "name": "celestial-moon-gate",
+  "displayName": "Celestial Moon Gate",
+  "description": "Sunlit Southern Heavenly Gate by day and starry Guanghan Moon Palace with drifting golden osmanthus by night, featuring dual 3-stage evolving celestial sprites (Heavenly Soldier → King Zengzhang → Pagoda King Li Jing; Moon Bunny → Jade Rabbit → Goddess Chang'e).",
+  "version": "1.0.0",
+  "author": {
+    "name": "msynannan",
+    "url": "https://github.com/msynannan"
+  },
+  "tags": [
+    "dual",
+    "dark",
+    "light",
+    "chinese-myth",
+    "pixel-art",
+    "animated",
+    "moon",
+    "pet"
+  ],
+  "i18n": {
+    "en": {
+      "displayName": "Celestial Moon Gate",
+      "description": "Sunlit Southern Heavenly Gate by day and starry Guanghan Moon Palace with drifting golden osmanthus by night, featuring dual 3-stage evolving celestial sprites (Heavenly Soldier → King Zengzhang → Pagoda King Li Jing; Moon Bunny → Jade Rabbit → Goddess Chang'e).",
+      "labels": {
+        "light": "Celestial Moon Gate",
+        "dark": "Celestial Moon Gate"
+      }
+    },
+    "zh-CN": {
+      "displayName": "天阙广寒",
+      "description": "白昼为朝霞云海南天门（巡门小天兵→南方增长天王→托塔李天王三阶演进），入夜化作星河桂雨广寒宫（灵韵小月兔→广寒仙兔→广寒嫦娥三阶演进），鎏金卷轴阅读列兼顾沉浸与护眼。",
+      "labels": {
+        "light": "天阙广寒",
+        "dark": "天阙广寒"
+      }
+    }
+  },
+  "composerPet": {
+    "version": 1,
+    "name": "Celestial Gate & Moon Spirits",
+    "spriteLight": "assets/pet-light-s1-soldier.webp",
+    "spriteDark": "assets/pet-dark-s1-bunny.webp",
+    "sheetLayout": "single-5x8",
+    "rendering": "auto",
+    "displaySize": 52,
+    "narrowSize": 40,
+    "facing": "left",
+    "groundOffsetY": 8,
+    "stationaryPoses": [
+      "think",
+      "tool"
+    ],
+    "palette": {
+      "light": {
+        "water": "#d99b3c",
+        "glint": "#b52a38",
+        "paper": "#fdfbf5",
+        "ink": "#221c18"
+      },
+      "dark": {
+        "water": "#7cd6ff",
+        "glint": "#f0c467",
+        "paper": "#111c2e",
+        "ink": "#efeae0"
+      }
+    },
+    "effects": {
+      "ripple": false,
+      "bubbles": false,
+      "subagentSquad": true
+    },
+    "captions": {
+      "zh-CN": {
+        "sleep": "云端小憩打个盹…",
+        "typing": "仙友，今日游哪处仙境？",
+        "waiting": "静候仙友回音中…",
+        "thinking": "歪头观星琢磨中…",
+        "deepThinking": "掐指推演星轨 · {sec}s",
+        "idea": "灵光一现，开干！",
+        "replying": "踏云疾书回传中…",
+        "replySpeed": "轻云飞墨 · {tps}",
+        "replyTurbo": "御风踏云 · {tps}",
+        "waitConfirm": "仙友请点个确认呀！",
+        "compacting": "整理小锦囊卷轴…",
+        "switching": "换朵祥云接着跑…",
+        "switched": "新云就位，继续冲！",
+        "toolFallback": "运转法器施法中…",
+        "working": "初阶当值巡游中…",
+        "retrying": "手滑了，再来一次！",
+        "errQuota": "仙界灵气见底啦",
+        "errRate": "御风太快限流啦 (429)",
+        "errCtx": "小锦囊塞满啦",
+        "errAuth": "仙门令牌过期啦",
+        "errBusy": "云海排队拥堵中",
+        "errNet": "云雾断了千里音",
+        "errGeneric": "小法诀走火，查日志"
+      },
+      "en": {
+        "sleep": "Napping on a cloud…",
+        "typing": "Where to today, immortal?",
+        "waiting": "Awaiting your word…",
+        "thinking": "Stargazing & pondering…",
+        "deepThinking": "Tracing starlight · {sec}s",
+        "idea": "Spark of insight, go!",
+        "replying": "Cloud-scribing reply…",
+        "replySpeed": "Swift cloud ink · {tps}",
+        "replyTurbo": "Riding the wind · {tps}",
+        "waitConfirm": "Need your seal here!",
+        "compacting": "Tidying scroll pouch…",
+        "switching": "Hopping clouds…",
+        "switched": "Fresh cloud, onward!",
+        "toolFallback": "Channeling relic arts…",
+        "working": "On celestial patrol…",
+        "retrying": "Slipped, trying again!",
+        "errQuota": "Celestial spirit empty",
+        "errRate": "Cloud speed limit (429)",
+        "errCtx": "Scroll pouch is full",
+        "errAuth": "Realm token expired",
+        "errBusy": "Cloud sea is crowded",
+        "errNet": "Lost in the cloud sea",
+        "errGeneric": "Spell fizzled, check log"
+      }
+    },
+    "stages": [
+      {
+        "id": "celestial-warden",
+        "minTurns": 5,
+        "minContextPct": 35,
+        "spriteLight": "assets/pet-light-s2-zengzhang.webp",
+        "spriteDark": "assets/pet-dark-s2-jaderabbit.webp",
+        "sheetLayout": "single-5x8",
+        "rendering": "auto",
+        "displaySize": 56,
+        "narrowSize": 44,
+        "groundOffsetY": 8,
+        "stationaryPoses": [
+          "think",
+          "tool"
+        ],
+        "captions": {
+          "zh-CN": {
+            "stageUp": "仙阶进阶！护法灵尊驾到",
+            "sleep": "踏云打坐养神中…",
+            "typing": "此番有何要务交代？",
+            "waiting": "静候天音回传…",
+            "thinking": "观星凝神细推演…",
+            "deepThinking": "灵韵深度参悟 · {sec}s",
+            "idea": "豁然开朗，出手！",
+            "replying": "仙光流墨疾书中…",
+            "replySpeed": "御风驰云 · {tps}",
+            "replyTurbo": "仙诀疾行 · {tps}",
+            "waitConfirm": "仙印已备，请君确认",
+            "compacting": "收束星卷凝练灵气…",
+            "switching": "移星换斗切仙轨…",
+            "switched": "星轨续接，再启程！",
+            "toolFallback": "催动灵宝施法中…",
+            "working": "奉旨运转仙阵中…",
+            "retrying": "重掐仙诀再试一次",
+            "errQuota": "仙府灵力告罄",
+            "errRate": "天轨限速暂歇 (429)",
+            "errCtx": "乾坤卷轴已满载",
+            "errAuth": "玉符鉴权已失效",
+            "errBusy": "仙阙信道繁忙中",
+            "errNet": "星河传音中断了",
+            "errGeneric": "阵法异动，请查日志"
+          },
+          "en": {
+            "stageUp": "Ascended! Warden arrived",
+            "sleep": "Meditating on a cloud…",
+            "typing": "What mission awaits?",
+            "waiting": "Awaiting celestial reply…",
+            "thinking": "Contemplating the stars…",
+            "deepThinking": "Deep divination · {sec}s",
+            "idea": "All clear—taking action!",
+            "replying": "Radiant ink flowing…",
+            "replySpeed": "Cloud-striding · {tps}",
+            "replyTurbo": "Celestial surge · {tps}",
+            "waitConfirm": "Seal ready, please confirm",
+            "compacting": "Condensing star scrolls…",
+            "switching": "Shifting star lanes…",
+            "switched": "Star lane aligned, go!",
+            "toolFallback": "Invoking sacred arts…",
+            "working": "Maintaining the array…",
+            "retrying": "Recasting celestial art",
+            "errQuota": "Celestial aura depleted",
+            "errRate": "Star lane throttled (429)",
+            "errCtx": "Sacred scroll at capacity",
+            "errAuth": "Jade seal auth failed",
+            "errBusy": "Celestial relay is busy",
+            "errNet": "Starlight link broken",
+            "errGeneric": "Array fault, check logs"
+          }
+        }
+      },
+      {
+        "id": "supreme-deity",
+        "minTurns": 12,
+        "minContextPct": 65,
+        "spriteLight": "assets/pet-light-s3-lijing.webp",
+        "spriteDark": "assets/pet-dark-s3-change.webp",
+        "sheetLayout": "single-5x8",
+        "rendering": "auto",
+        "displaySize": 60,
+        "narrowSize": 48,
+        "groundOffsetY": 7,
+        "stationaryPoses": [
+          "think",
+          "tool"
+        ],
+        "captions": {
+          "zh-CN": {
+            "stageUp": "九霄亲临！至尊大仙压阵",
+            "sleep": "卧云听风闭目养神…",
+            "typing": "大事当前，但说无妨",
+            "waiting": "静观星海候回音…",
+            "thinking": "凝眸观星定乾坤…",
+            "deepThinking": "紫微星海推演 · {sec}s",
+            "idea": "天机已明，即刻成事！",
+            "replying": "仙辉挥毫落玉简…",
+            "replySpeed": "御霄凌云 · {tps}",
+            "replyTurbo": "仙光万丈 · {tps}",
+            "waitConfirm": "大局已定，请君拍板",
+            "compacting": "化繁为简，归元藏经…",
+            "switching": "另辟星途再续天机…",
+            "switched": "星垣重明，继续推进",
+            "toolFallback": "亲祭仙宝显神通…",
+            "working": "亲自主持大局中…",
+            "retrying": "无妨，再祭法诀重演",
+            "errQuota": "灵渊见底，该补灵石",
+            "errRate": "九霄限流，稍候片刻",
+            "errCtx": "万卷已满，宜先凝炼",
+            "errAuth": "仙印失效，请重验令",
+            "errBusy": "九重天阁正忙，略候",
+            "errNet": "天海断讯，且查云路",
+            "errGeneric": "天象有变，请阅玉简"
+          },
+          "en": {
+            "stageUp": "Deity descends! Hold steady",
+            "sleep": "Resting amid the clouds…",
+            "typing": "Speak your grand design",
+            "waiting": "Watching the starry tide…",
+            "thinking": "Weighing cosmic destiny…",
+            "deepThinking": "Imperial oracle · {sec}s",
+            "idea": "Destiny clear—enacting!",
+            "replying": "Inscribing royal decree…",
+            "replySpeed": "Sovereign pace · {tps}",
+            "replyTurbo": "Radiant decree · {tps}",
+            "waitConfirm": "All set—awaiting your nod",
+            "compacting": "Distilling royal archives…",
+            "switching": "Opening new star gate…",
+            "switched": "Stars realigned, proceed",
+            "toolFallback": "Invoking sacred relic…",
+            "working": "Overseeing the grand task…",
+            "retrying": "Calmly invoking once more",
+            "errQuota": "Spirit well exhausted",
+            "errRate": "Nine Heavens limit (429)",
+            "errCtx": "Archives full, condense",
+            "errAuth": "Royal seal invalidated",
+            "errBusy": "High Court busy, hold on",
+            "errNet": "Sky link severed, check",
+            "errGeneric": "Omen shifted, check logs"
+          }
+        }
+      }
+    ]
+  }
+}

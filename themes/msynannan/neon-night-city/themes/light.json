@@ -46,12 +46,16 @@
     "home": {
       "src": "assets/home-light.svg",
       "rendering": "auto",
-      "opacity": 0.96
+      "opacity": 0.96,
+      "opacityDefault": 0.96,
+      "opacityStrong": 1
     },
     "chat": {
       "src": "assets/chat-light.svg",
       "rendering": "auto",
-      "opacity": 0.86
+      "opacity": 0.86,
+      "opacityDefault": 0.86,
+      "opacityStrong": 1
     },
     "chatColumn": {
       "src": "assets/chat-column-light.svg",

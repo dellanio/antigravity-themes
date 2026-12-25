@@ -1,8 +1,8 @@
 {
   "name": "neon-night-city",
   "displayName": "Neon Night City",
-  "description": "Neon rainy rooftops and lunar cliffs with a 3-stage pixel crew: dual-gunner, monowire netrunner, and cyber sprinter.",
-  "version": "1.0.0",
+  "description": "Unofficial cyberpunk tribute: rainy neon rooftops, lunar cliffs, and a 3-stage pixel crew—gunner, netrunner & sprinter.",
+  "version": "1.0.1",
   "author": {
     "name": "msynannan",
     "url": "https://github.com/msynannan"
@@ -20,7 +20,7 @@
   "i18n": {
     "en": {
       "displayName": "Neon Night City",
-      "description": "Neon rainy rooftops and lunar cliffs with a 3-stage pixel crew: dual-gunner, monowire netrunner, and cyber sprinter.",
+      "description": "Unofficial cyberpunk tribute: rainy neon rooftops, lunar cliffs, and a 3-stage pixel crew—gunner, netrunner & sprinter.",
       "labels": {
         "light": "Neon Night City",
         "dark": "Neon Night City"
@@ -28,7 +28,7 @@
     },
     "zh-CN": {
       "displayName": "霓虹夜城",
-      "description": "霓虹雨夜天台与白昼月面悬崖，配三阶赛博像素小队：双枪炮手、单分子线黑客与残影冲刺接力登场。",
+      "description": "非官方赛博致敬：霓虹雨夜天台与白昼月面悬崖，配三阶像素小队双枪炮手、黑客与残影冲刺接力登场。",
       "labels": {
         "light": "霓虹夜城",
         "dark": "霓虹夜城"
