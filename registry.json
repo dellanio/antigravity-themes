@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-25T04:00:39.156Z",
+  "generated_at": "2026-12-25T09:25:22.072Z",
   "repository": "https://github.com/yuzhiqiang1993/antigravity-themes",
   "available_locales": [
     "zh-CN"
@@ -17,9 +17,9 @@
       "avatar_url": "https://avatars.githubusercontent.com/yuzhiqiang1993?s=64",
       "theme_count": 13,
       "downloads": 65,
-      "likes": 9,
+      "likes": 10,
       "favorites": 5,
-      "score": 1832,
+      "score": 1835,
       "themes": [
         "antigravity-studio-4a215d63",
         "sakura-washi-ca7795f4",
@@ -45,12 +45,13 @@
       "github": "msynannan",
       "url": "https://github.com/msynannan",
       "avatar_url": "https://avatars.githubusercontent.com/msynannan?s=64",
-      "theme_count": 2,
-      "downloads": 16,
-      "likes": 7,
+      "theme_count": 3,
+      "downloads": 18,
+      "likes": 8,
       "favorites": 1,
-      "score": 359,
+      "score": 524,
       "themes": [
+        "celestial-moon-gate-74595d18",
         "forest-calico-c9be0801",
         "neon-night-city-8b53c14a"
       ]
@@ -174,7 +175,7 @@
       "size_bytes": 127759,
       "downloads": 20,
       "recent_downloads": 20,
-      "likes": 5,
+      "likes": 6,
       "favorites": 1,
       "published_at": "2026-12-21T01:24:23.000Z",
       "updated_at": "2026-12-22T05:45:21.000Z",
@@ -1443,6 +1444,102 @@
       ]
     },
     {
+      "id": "celestial-moon-gate-74595d18",
+      "uid": "msynannan/celestial-moon-gate",
+      "slug": "celestial-moon-gate",
+      "author_key": "msynannan",
+      "source_path": "themes/msynannan/celestial-moon-gate",
+      "name": "celestial-moon-gate-74595d18",
+      "display_name": "Celestial Moon Gate",
+      "display_name_zh": "天阙广寒",
+      "description": "Sunlit Southern Heavenly Gate by day and starry Guanghan Moon Palace with drifting golden osmanthus by night, featuring dual 3-stage evolving celestial sprites (Heavenly Soldier → King Zengzhang → Pagoda King Li Jing; Moon Bunny → Jade Rabbit → Goddess Chang'e).",
+      "description_zh": "白昼为朝霞云海南天门（巡门小天兵→南方增长天王→托塔李天王三阶演进），入夜化作星河桂雨广寒宫（灵韵小月兔→广寒仙兔→广寒嫦娥三阶演进），鎏金卷轴阅读列兼顾沉浸与护眼。",
+      "i18n": {
+        "en": {
+          "displayName": "Celestial Moon Gate",
+          "description": "Sunlit Southern Heavenly Gate by day and starry Guanghan Moon Palace with drifting golden osmanthus by night, featuring dual 3-stage evolving celestial sprites (Heavenly Soldier → King Zengzhang → Pagoda King Li Jing; Moon Bunny → Jade Rabbit → Goddess Chang'e).",
+          "labels": {
+            "dark": "Celestial Moon Gate",
+            "light": "Celestial Moon Gate"
+          }
+        },
+        "zh-CN": {
+          "displayName": "天阙广寒",
+          "description": "白昼为朝霞云海南天门（巡门小天兵→南方增长天王→托塔李天王三阶演进），入夜化作星河桂雨广寒宫（灵韵小月兔→广寒仙兔→广寒嫦娥三阶演进），鎏金卷轴阅读列兼顾沉浸与护眼。",
+          "labels": {
+            "dark": "天阙广寒",
+            "light": "天阙广寒"
+          }
+        }
+      },
+      "version": "1.0.0",
+      "author": {
+        "name": "msynannan",
+        "url": "https://github.com/msynannan",
+        "github": "msynannan",
+        "avatar": "https://avatars.githubusercontent.com/msynannan?s=64"
+      },
+      "homepage": "https://github.com/yuzhiqiang1993/antigravity-themes/tree/main/themes/msynannan/celestial-moon-gate",
+      "repository": "https://github.com/yuzhiqiang1993/antigravity-themes",
+      "tags": [
+        "dual",
+        "dark",
+        "light",
+        "chinese-myth",
+        "pixel-art",
+        "animated",
+        "moon",
+        "pet"
+      ],
+      "has_light": true,
+      "has_dark": true,
+      "has_wallpaper": true,
+      "has_composer_pet": true,
+      "cover_path": "themes/msynannan/celestial-moon-gate/assets/home-light.svg",
+      "cover_rendering": "pixelated",
+      "cover_background": "#f7f3ea",
+      "cover_light_path": "themes/msynannan/celestial-moon-gate/assets/home-light.svg",
+      "cover_light_background": "#f7f3ea",
+      "cover_dark_path": "themes/msynannan/celestial-moon-gate/assets/home-dark.svg",
+      "cover_dark_background": "#0a111f",
+      "archive_path": "dist/celestial-moon-gate-74595d18.agtheme",
+      "sha256": "5760693d5d83459832f7aab52166f131f893bf3687e460b498ee4e0776edd292",
+      "size_bytes": 1135437,
+      "downloads": 0,
+      "published_at": "2026-12-25T09:24:56.000Z",
+      "updated_at": "2026-12-25T09:24:56.000Z",
+      "variants": [
+        {
+          "id": "celestial-moon-gate-dark-74595d18",
+          "label": "Celestial Moon Gate",
+          "label_zh": "天阙广寒",
+          "mode": "dark",
+          "has_wallpaper": true,
+          "preview": {
+            "background": "#0a111f",
+            "surface": "#111c2e",
+            "sidebar": "#060b15f2",
+            "primary": "#f0c467",
+            "foreground": "#efeae0"
+          }
+        },
+        {
+          "id": "celestial-moon-gate-light-74595d18",
+          "label": "Celestial Moon Gate",
+          "label_zh": "天阙广寒",
+          "mode": "light",
+          "has_wallpaper": true,
+          "preview": {
+            "background": "#f7f3ea",
+            "surface": "#fdfbf5f5",
+            "sidebar": "#efe8dbee",
+            "primary": "#b52a38",
+            "foreground": "#221c18"
+          }
+        }
+      ]
+    },
+    {
       "id": "forest-calico-c9be0801",
       "uid": "msynannan/forest-calico",
       "slug": "forest-calico",
@@ -1471,7 +1568,7 @@
           }
         }
       },
-      "version": "1.1.1",
+      "version": "1.1.2",
       "author": {
         "name": "msynannan",
         "url": "https://github.com/msynannan",
@@ -1502,14 +1599,14 @@
       "cover_dark_path": "themes/msynannan/forest-calico/assets/home-dark.svg",
       "cover_dark_background": "#1c2529",
       "archive_path": "dist/forest-calico-c9be0801.agtheme",
-      "sha256": "7ea18607dbf4d81dd6fe8e6689e5ead77084a6d7e5977da9032b28f7f33c2f15",
-      "size_bytes": 304141,
-      "downloads": 14,
-      "recent_downloads": 14,
-      "likes": 7,
+      "sha256": "ea8034114906237f8cdc4e86de4ec60b1be8d8028e9aa2f4a7ef7cd552c40e4b",
+      "size_bytes": 304970,
+      "downloads": 15,
+      "recent_downloads": 15,
+      "likes": 8,
       "favorites": 1,
       "published_at": "2026-12-21T12:43:32.000Z",
-      "updated_at": "2026-12-24T03:24:59.000Z",
+      "updated_at": "2026-12-25T09:24:56.000Z",
       "variants": [
         {
           "id": "forest-calico-dark-c9be0801",
@@ -1550,12 +1647,12 @@
       "name": "neon-night-city-8b53c14a",
       "display_name": "Neon Night City",
       "display_name_zh": "霓虹夜城",
-      "description": "Neon rainy rooftops and lunar cliffs with a 3-stage pixel crew: dual-gunner, monowire netrunner, and cyber sprinter.",
-      "description_zh": "霓虹雨夜天台与白昼月面悬崖，配三阶赛博像素小队：双枪炮手、单分子线黑客与残影冲刺接力登场。",
+      "description": "Unofficial cyberpunk tribute: rainy neon rooftops, lunar cliffs, and a 3-stage pixel crew—gunner, netrunner & sprinter.",
+      "description_zh": "非官方赛博致敬：霓虹雨夜天台与白昼月面悬崖，配三阶像素小队双枪炮手、黑客与残影冲刺接力登场。",
       "i18n": {
         "en": {
           "displayName": "Neon Night City",
-          "description": "Neon rainy rooftops and lunar cliffs with a 3-stage pixel crew: dual-gunner, monowire netrunner, and cyber sprinter.",
+          "description": "Unofficial cyberpunk tribute: rainy neon rooftops, lunar cliffs, and a 3-stage pixel crew—gunner, netrunner & sprinter.",
           "labels": {
             "dark": "Neon Night City",
             "light": "Neon Night City"
@@ -1563,14 +1660,14 @@
         },
         "zh-CN": {
           "displayName": "霓虹夜城",
-          "description": "霓虹雨夜天台与白昼月面悬崖，配三阶赛博像素小队：双枪炮手、单分子线黑客与残影冲刺接力登场。",
+          "description": "非官方赛博致敬：霓虹雨夜天台与白昼月面悬崖，配三阶像素小队双枪炮手、黑客与残影冲刺接力登场。",
           "labels": {
             "dark": "霓虹夜城",
             "light": "霓虹夜城"
           }
         }
       },
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": {
         "name": "msynannan",
         "url": "https://github.com/msynannan",
@@ -1601,12 +1698,12 @@
       "cover_dark_path": "themes/msynannan/neon-night-city/assets/home-dark.svg",
       "cover_dark_background": "#0b0f19",
       "archive_path": "dist/neon-night-city-8b53c14a.agtheme",
-      "sha256": "73484e90bc20456fa08fa1d4838a549400de6be38b10e3b98e1ee35c21eb3596",
-      "size_bytes": 635247,
-      "downloads": 2,
-      "recent_downloads": 2,
+      "sha256": "a92905fc6a438a61be1140c0efd0b12b7e39d14a17d573aa6a91876a5bb1d6c4",
+      "size_bytes": 635301,
+      "downloads": 3,
+      "recent_downloads": 3,
       "published_at": "2026-12-24T03:44:58.000Z",
-      "updated_at": "2026-12-24T03:44:58.000Z",
+      "updated_at": "2026-12-25T09:24:56.000Z",
       "variants": [
         {
           "id": "neon-night-city-dark-8b53c14a",
